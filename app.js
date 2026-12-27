@@ -1,0 +1,365 @@
+(() => {
+  const state = {
+    data: null,
+    activeSlot: null,
+    ytFilter: "all",
+    tgFilter: "전체",
+    searchQuery: "",
+  };
+
+  const TG_CATEGORIES = ["전체", "거시·금리", "반도체", "광통신", "미국장", "한국장", "종목·리포트"];
+
+  function escapeHtml(str) {
+    return String(str ?? "")
+      .replace(/&/g, "&amp;")
+      .replace(/</g, "&lt;")
+      .replace(/>/g, "&gt;")
+      .replace(/"/g, "&quot;");
+  }
+
+  function formatPrice(item) {
+    if (item.price === null || item.price === undefined) return "N/A";
+    const dec = Number.isInteger(item.decimals) ? item.decimals : 2;
+    const formatted = Number(item.price).toLocaleString("en-US", {
+      minimumFractionDigits: dec,
+      maximumFractionDigits: dec,
+    });
+    if (item.unit === "%") return `${formatted}%`;
+    return formatted;
+  }
+
+  function pctBadge(pct) {
+    if (pct === null || pct === undefined) {
+      return '<span class="pct flat">-</span>';
+    }
+    const num = Number(pct);
+    const cls = num > 0 ? "up" : num < 0 ? "down" : "flat";
+    const arrow = num > 0 ? "▲" : num < 0 ? "▼" : "";
+    const sign = num > 0 ? "+" : "";
+    return `<span class="pct ${cls}">${arrow} ${sign}${num.toFixed(2)}%</span>`;
+  }
+
+  function matchesSearch(text) {
+    const q = state.searchQuery.trim().toLowerCase();
+    if (!q) return true;
+    return String(text ?? "").toLowerCase().includes(q);
+  }
+
+  function renderTickerStrip() {
+    const el = document.getElementById("tickerStrip");
+    const rows = state.data?.market?.groups?.indices_macro || [];
+    el.innerHTML = rows
+      .map(
+        (r) => `
+        <div class="ticker-chip">
+          <span class="ticker-name">${escapeHtml(r.name)}</span>
+          <span class="ticker-price">${formatPrice(r)}</span>
+          ${pctBadge(r.change_pct)}
+        </div>
+      `
+      )
+      .join("");
+  }
+
+  function renderQuoteGrid(containerId, rows) {
+    const el = document.getElementById(containerId);
+    const filtered = (rows || []).filter((r) => matchesSearch(`${r.symbol} ${r.name} ${r.tag}`));
+    if (!filtered.length) {
+      el.innerHTML = '<div class="empty-state">검색 조건에 맞는 종목이 없습니다.</div>';
+      return;
+    }
+    el.innerHTML = filtered
+      .map(
+        (r) => `
+        <div class="quote-card">
+          <div class="quote-top">
+            <span class="quote-name">${escapeHtml(r.name)}</span>
+            <span class="quote-tag">${escapeHtml(r.tag || "")}</span>
+          </div>
+          <div class="quote-sym">${escapeHtml(r.symbol)}</div>
+          <div class="quote-bottom">
+            <span class="quote-price">${formatPrice(r)}</span>
+            ${pctBadge(r.change_pct)}
+          </div>
+        </div>
+      `
+      )
+      .join("");
+  }
+
+  function renderBriefing() {
+    const slotsMeta = state.data?.slots_meta || [];
+    const briefings = state.data?.briefings || {};
+    const tabsEl = document.getElementById("slotTabs");
+    const bodyEl = document.getElementById("briefingBody");
+    const dateBadge = document.getElementById("briefingDateBadge");
+
+    dateBadge.textContent = `기준일: ${state.data?.active_date_et || "-"} (ET)`;
+
+    if (!state.activeSlot) {
+      const firstPopulated = slotsMeta.find((s) => briefings[s.key]);
+      state.activeSlot = firstPopulated ? firstPopulated.key : (slotsMeta[0]?.key || "morning");
+    }
+
+    tabsEl.innerHTML = slotsMeta
+      .map((s) => {
+        const hasData = Boolean(briefings[s.key]);
+        const active = state.activeSlot === s.key ? "active" : "";
+        const dot = hasData ? "● " : "○ ";
+        return `
+          <button class="tab-btn ${active}" data-slot="${escapeHtml(s.key)}" type="button">
+            <span class="tab-title">${dot}${escapeHtml(s.label)}</span>
+            <span class="tab-sub">${escapeHtml(s.sublabel)}</span>
+          </button>
+        `;
+      })
+      .join("");
+
+    tabsEl.querySelectorAll(".tab-btn").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        state.activeSlot = btn.dataset.slot;
+        renderBriefing();
+      });
+    });
+
+    const b = briefings[state.activeSlot];
+    if (!b) {
+      const meta = slotsMeta.find((s) => s.key === state.activeSlot);
+      bodyEl.innerHTML = `
+        <div class="empty-state">
+          <strong>${escapeHtml(meta?.label || state.activeSlot)}</strong> 브리핑이 아직 생성되지 않았습니다.<br />
+          예정 시각: ${escapeHtml(meta?.sublabel || "")}
+        </div>
+      `;
+      return;
+    }
+
+    const radar = b.sector_radar || {};
+    const execItems = (b.executive_summary || []).map((x) => `<li>${escapeHtml(x)}</li>`).join("");
+    const checkItems = (b.checkpoints || []).map((x) => `<li>${escapeHtml(x)}</li>`).join("");
+
+    bodyEl.innerHTML = `
+      <div class="panel-head">
+        <h3 class="briefing-headline">${escapeHtml(b.headline || b.slot_label || "")}</h3>
+        <span class="badge badge-blue">${escapeHtml(b.model_used || "")}</span>
+      </div>
+      <div class="radar-box">
+        <div class="radar-title">관심 섹터 레이더 (지수 · 반도체 · 광통신 · 삼성전자/하이닉스)</div>
+        <div class="radar-grid">
+          <div class="radar-item"><strong>주요 지수 · 매크로</strong>${escapeHtml(radar.indices || "특이사항 없음")}</div>
+          <div class="radar-item"><strong>반도체 메인</strong>${escapeHtml(radar.semiconductors || "특이사항 없음")}</div>
+          <div class="radar-item"><strong>광통신 · AI 네트워킹</strong>${escapeHtml(radar.optical || "특이사항 없음")}</div>
+          <div class="radar-item"><strong>삼성전자 · SK하이닉스</strong>${escapeHtml(radar.kr_semi || "특이사항 없음")}</div>
+        </div>
+      </div>
+      <div class="briefing-cols">
+        <div>
+          <h4>핵심 요약</h4>
+          <ul class="bullet-list">${execItems || "<li>요약 항목이 없습니다.</li>"}</ul>
+        </div>
+        <div>
+          <h4>체크포인트</h4>
+          <ul class="bullet-list">${checkItems || "<li>등록된 체크포인트가 없습니다.</li>"}</ul>
+        </div>
+      </div>
+    `;
+  }
+
+  function renderYouTube() {
+    const filterEl = document.getElementById("ytFilters");
+    const gridEl = document.getElementById("youtubeGrid");
+    const channels = [{ key: "all", name: "전체" }, ...(state.data?.channels_meta || [])];
+
+    filterEl.innerHTML = channels
+      .map(
+        (c) => `
+        <button class="pill ${state.ytFilter === c.key ? "active" : ""}" data-ch="${escapeHtml(c.key)}" type="button">
+          ${escapeHtml(c.name)}
+        </button>
+      `
+      )
+      .join("");
+
+    filterEl.querySelectorAll(".pill").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        state.ytFilter = btn.dataset.ch;
+        renderYouTube();
+      });
+    });
+
+    const cards = (state.data?.youtube || []).filter((v) => {
+      if (state.ytFilter !== "all" && v.channel_key !== state.ytFilter) return false;
+      const blob = `${v.channel_name} ${v.title} ${(v.takeaways || []).join(" ")} ${(v.mentioned_tickers || []).join(" ")} ${v.sector_relevance || ""}`;
+      return matchesSearch(blob);
+    });
+
+    if (!cards.length) {
+      gridEl.innerHTML = '<div class="empty-state">조건에 해당하는 유튜브 요약 방송이 없습니다.</div>';
+      return;
+    }
+
+    gridEl.innerHTML = cards
+      .map((v) => {
+        const pub = v.published_at ? v.published_at.slice(0, 10) : "-";
+        const mins = v.duration_sec ? `${Math.round(v.duration_sec / 60)}분` : "";
+        const takeaways = (v.takeaways || []).map((t) => `<li>${escapeHtml(t)}</li>`).join("");
+        const tags = (v.mentioned_tickers || []).map((t) => `<span class="tag-chip">${escapeHtml(t)}</span>`).join("");
+        const statusBadge =
+          v.status === "summarized"
+            ? '<span class="badge badge-blue">요약 완료</span>'
+            : v.status === "transcript_ready"
+            ? '<span class="badge badge-warn">자막 대기</span>'
+            : '<span class="badge badge-warn">자막 생성 중</span>';
+
+        return `
+          <article class="yt-card">
+            <div class="yt-meta">
+              <span><strong>${escapeHtml(v.channel_name)}</strong> · ${escapeHtml(pub)} ${mins ? `· ${mins}` : ""}</span>
+              ${statusBadge}
+            </div>
+            <h3 class="yt-title">
+              <a href="${escapeHtml(v.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(v.title)}</a>
+            </h3>
+            ${v.sector_relevance ? `<div class="yt-relevance">${escapeHtml(v.sector_relevance)}</div>` : ""}
+            ${takeaways ? `<ul class="bullet-list">${takeaways}</ul>` : '<p class="meta-text">아직 요약 전입니다.</p>'}
+            ${tags ? `<div class="ticker-tags">${tags}</div>` : ""}
+          </article>
+        `;
+      })
+      .join("");
+  }
+
+  function renderTelegram() {
+    const filterEl = document.getElementById("tgCategoryFilters");
+    const container = document.getElementById("telegramContainer");
+
+    filterEl.innerHTML = TG_CATEGORIES.map(
+      (cat) => `
+        <button class="pill ${state.tgFilter === cat ? "active" : ""}" data-cat="${escapeHtml(cat)}" type="button">
+          ${escapeHtml(cat)}
+        </button>
+      `
+    ).join("");
+
+    filterEl.querySelectorAll(".pill").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        state.tgFilter = btn.dataset.cat;
+        renderTelegram();
+      });
+    });
+
+    const tgStatus = state.data?.telegram_status || {};
+    const digests = state.data?.telegram_digests || [];
+
+    if (!digests.length) {
+      const sched = (tgStatus.schedule_et || ["07:00", "11:00", "15:00", "19:00", "23:00"]).join(" / ");
+      const msg = tgStatus.configured
+        ? `텔레그램 '${escapeHtml(tgStatus.folder_name || "Market")}' 폴더가 연결되었습니다. 다음 수집 시각(${escapeHtml(sched)} ET)에 첫 속보 요약이 표시됩니다.`
+        : `텔레그램 '${escapeHtml(tgStatus.folder_name || "Market")}' 폴더(9개 채널) 연동 대기 중입니다. 로컬 .secrets/.env 에 API 키를 입력하고 setup_telegram.py 를 1회 실행하면 ${escapeHtml(sched)} ET 주기로 자동 요약됩니다.`;
+      container.innerHTML = `<div class="empty-state">${msg}</div>`;
+      return;
+    }
+
+    const htmlBlocks = digests
+      .map((d) => {
+        const items = (d.items || []).filter((it) => {
+          if (state.tgFilter !== "전체" && it.category !== state.tgFilter) return false;
+          return matchesSearch(`${it.title} ${it.summary} ${it.category} ${(it.sources || []).join(" ")}`);
+        });
+        if (!items.length && state.searchQuery.trim()) return "";
+
+        const itemsHtml = items
+          .map((it) => {
+            const impCls = it.importance === "high" ? "imp-high" : it.importance === "medium" ? "imp-medium" : "imp-low";
+            const impText = it.importance === "high" ? "중요" : it.importance === "medium" ? "주요" : "일반";
+            const src = (it.sources || []).join(", ");
+            const link = it.url ? ` · <a href="${escapeHtml(it.url)}" target="_blank" rel="noopener noreferrer">원문</a>` : "";
+            return `
+              <div class="tg-item">
+                <div class="tg-head">
+                  <span class="badge badge-purple">${escapeHtml(it.category || "기타")}</span>
+                  <span class="${impCls}">${impText}</span>
+                  <span class="meta-text">${escapeHtml(src)}${link}</span>
+                </div>
+                <strong>${escapeHtml(it.title || "")}</strong>
+                <p style="margin:4px 0 0;font-size:0.88rem;">${escapeHtml(it.summary || "")}</p>
+              </div>
+            `;
+          })
+          .join("");
+
+        return `
+          <div class="panel" style="margin-bottom:14px;">
+            <div class="panel-head">
+              <h3>${escapeHtml(d.date_et)} · ${escapeHtml(d.window_label)} — ${escapeHtml(d.headline || "")}</h3>
+              <span class="badge badge-blue">${escapeHtml(d.model_used || "")}</span>
+            </div>
+            ${itemsHtml || '<p class="meta-text">선택한 카테고리에 해당하는 항목이 없습니다.</p>'}
+          </div>
+        `;
+      })
+      .filter(Boolean)
+      .join("");
+
+    container.innerHTML = htmlBlocks || '<div class="empty-state">검색 조건에 맞는 텔레그램 속보가 없습니다.</div>';
+  }
+
+  function renderAll() {
+    if (!state.data) return;
+    document.getElementById("updatedMeta").textContent =
+      `업데이트: ${state.data.updated_at_et || "-"} / ${state.data.updated_at_kst || "-"}`;
+    renderTickerStrip();
+    renderQuoteGrid("semiGrid", state.data?.market?.groups?.semiconductors || []);
+    renderQuoteGrid("opticalGrid", state.data?.market?.groups?.optical || []);
+    renderBriefing();
+    renderYouTube();
+    renderTelegram();
+  }
+
+  async function loadDay(dateStr) {
+    const url = dateStr === "latest" ? "./data/latest.json" : `./data/days/${dateStr}.json`;
+    const res = await fetch(`${url}?t=${Date.now()}`);
+    if (!res.ok) throw new Error(`HTTP ${res.status}`);
+    state.data = await res.json();
+    state.activeSlot = null;
+    renderAll();
+  }
+
+  async function init() {
+    try {
+      const archRes = await fetch(`./data/archive_index.json?t=${Date.now()}`);
+      if (archRes.ok) {
+        const arch = await archRes.json();
+        const sel = document.getElementById("dateSelect");
+        sel.innerHTML = (arch.dates || [])
+          .map((d, idx) => `<option value="${idx === 0 ? "latest" : escapeHtml(d)}">${escapeHtml(d)}${idx === 0 ? " (최신)" : ""}</option>`)
+          .join("");
+        sel.addEventListener("change", () => loadDay(sel.value).catch(console.error));
+      }
+    } catch (err) {
+      console.warn("archive_index load skipped:", err);
+    }
+
+    document.getElementById("searchInput").addEventListener("input", (e) => {
+      state.searchQuery = e.target.value;
+      renderAll();
+    });
+
+    const themeBtn = document.getElementById("themeToggle");
+    themeBtn.addEventListener("click", () => {
+      const root = document.documentElement;
+      const next = root.getAttribute("data-theme") === "dark" ? "light" : "dark";
+      root.setAttribute("data-theme", next);
+      themeBtn.textContent = next === "dark" ? "라이트" : "다크";
+    });
+
+    try {
+      await loadDay("latest");
+    } catch (err) {
+      document.getElementById("briefingBody").innerHTML =
+        `<div class="empty-state">데이터를 불러오지 못했습니다: ${escapeHtml(err.message)}</div>`;
+    }
+  }
+
+  init();
+})();

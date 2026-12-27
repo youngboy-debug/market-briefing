@@ -1,0 +1,827 @@
+{
+  "active_date_et": "2026-12-27",
+  "updated_at_utc": "2026-12-27T21:20:58Z",
+  "updated_at_et": "2026-12-27 16:20 EST",
+  "updated_at_kst": "2026-12-28 06:20 KST",
+  "slots_meta": [
+    {
+      "key": "morning",
+      "label": "아침 브리핑",
+      "sublabel": "07:30 ET · 국장 마감 + 간밤 방송",
+      "timezone": "America/New_York",
+      "time": "07:30"
+    },
+    {
+      "key": "midday",
+      "label": "점심 브리핑",
+      "sublabel": "12:30 ET · 미장 중간점검",
+      "timezone": "America/New_York",
+      "time": "12:30"
+    },
+    {
+      "key": "evening",
+      "label": "저녁 브리핑",
+      "sublabel": "18:30 ET · 미장 마감 + 국장 프리뷰",
+      "timezone": "America/New_York",
+      "time": "18:30"
+    },
+    {
+      "key": "kr_afternoon",
+      "label": "한국장 14시 심화",
+      "sublabel": "14:00 KST · 한국장 오후장 점검",
+      "timezone": "Asia/Seoul",
+      "time": "14:00"
+    }
+  ],
+  "channels_meta": [
+    {
+      "key": "wepoll",
+      "name": "위폴 WePoll",
+      "handle": "@wepoll_original"
+    },
+    {
+      "key": "rsangmoo",
+      "name": "알상무",
+      "handle": "@rsangmoo"
+    },
+    {
+      "key": "moneycomics",
+      "name": "머니코믹스",
+      "handle": "@moneymoneycomics"
+    }
+  ],
+  "telegram_status": {
+    "configured": true,
+    "folder_name": "Market",
+    "schedule_et": [
+      "07:00",
+      "11:00",
+      "15:00",
+      "19:00",
+      "23:00"
+    ]
+  },
+  "market": {
+    "captured_at_utc": "2026-12-27T19:22:39Z",
+    "captured_at_et": "2026-12-27 14:22 EST",
+    "captured_at_kst": "2026-12-28 04:22 KST",
+    "slot_key": "morning",
+    "groups": {
+      "indices_macro": [
+        {
+          "symbol": "^KS11",
+          "name": "KOSPI",
+          "market": "KR",
+          "tag": "",
+          "unit": "pt",
+          "decimals": 2,
+          "currency": "KRW",
+          "price": 5246.43,
+          "prev_close": 5227.32,
+          "change": 19.11,
+          "change_pct": 0.37,
+          "as_of": "2026-12-24"
+        },
+        {
+          "symbol": "^KQ11",
+          "name": "KOSDAQ",
+          "market": "KR",
+          "tag": "",
+          "unit": "pt",
+          "decimals": 2,
+          "currency": "KRW",
+          "price": 737.23,
+          "prev_close": 742.38,
+          "change": -5.15,
+          "change_pct": -0.69,
+          "as_of": "2026-12-24"
+        },
+        {
+          "symbol": "^GSPC",
+          "name": "S&P 500",
+          "market": "US",
+          "tag": "",
+          "unit": "pt",
+          "decimals": 2,
+          "currency": "USD",
+          "price": 7430.93,
+          "prev_close": 7378.14,
+          "change": 52.79,
+          "change_pct": 0.72,
+          "as_of": "2026-12-24"
+        },
+        {
+          "symbol": "^IXIC",
+          "name": "NASDAQ",
+          "market": "US",
+          "tag": "",
+          "unit": "pt",
+          "decimals": 2,
+          "currency": "USD",
+          "price": 25187.15,
+          "prev_close": 25029.79,
+          "change": 157.363,
+          "change_pct": 0.63,
+          "as_of": "2026-12-24"
+        },
+        {
+          "symbol": "^DJI",
+          "name": "Dow Jones",
+          "market": "US",
+          "tag": "",
+          "unit": "pt",
+          "decimals": 2,
+          "currency": "USD",
+          "price": 50539.15,
+          "prev_close": 50099.24,
+          "change": 439.91,
+          "change_pct": 0.88,
+          "as_of": "2026-12-24"
+        },
+        {
+          "symbol": "^VIX",
+          "name": "VIX",
+          "market": "US",
+          "tag": "",
+          "unit": "pt",
+          "decimals": 2,
+          "currency": "USD",
+          "price": 14.82,
+          "prev_close": 15.68,
+          "change": -0.86,
+          "change_pct": -5.48,
+          "as_of": "2026-12-24"
+        },
+        {
+          "symbol": "^TNX",
+          "name": "US 10Y",
+          "market": "US",
+          "tag": "",
+          "unit": "%",
+          "decimals": 3,
+          "currency": "USD",
+          "price": 5.028,
+          "prev_close": 5.028,
+          "change": 0.0,
+          "change_pct": 0.0,
+          "as_of": "2026-12-24"
+        },
+        {
+          "symbol": "DX-Y.NYB",
+          "name": "DXY",
+          "market": "US",
+          "tag": "",
+          "unit": "pt",
+          "decimals": 2,
+          "currency": "USD",
+          "price": 106.12,
+          "prev_close": 106.26,
+          "change": -0.138,
+          "change_pct": -0.13,
+          "as_of": "2026-12-24"
+        },
+        {
+          "symbol": "KRW=X",
+          "name": "USD/KRW",
+          "market": "FX",
+          "tag": "",
+          "unit": "KRW",
+          "decimals": 1,
+          "currency": "KRW",
+          "price": 1332.8,
+          "prev_close": 1333.0,
+          "change": -0.2,
+          "change_pct": -0.02,
+          "as_of": "2026-12-27"
+        }
+      ],
+      "semiconductors": [
+        {
+          "symbol": "^SOX",
+          "name": "PHLX 반도체",
+          "market": "US",
+          "tag": "지수",
+          "unit": "",
+          "decimals": 2,
+          "currency": "USD",
+          "price": 9743.25,
+          "prev_close": 9830.08,
+          "change": -86.832,
+          "change_pct": -0.88,
+          "as_of": "2026-12-24"
+        },
+        {
+          "symbol": "SOXX",
+          "name": "SOXX ETF",
+          "market": "US",
+          "tag": "ETF",
+          "unit": "",
+          "decimals": 2,
+          "currency": "USD",
+          "price": 141.76,
+          "prev_close": 143.24,
+          "change": -1.48,
+          "change_pct": -1.03,
+          "as_of": "2026-12-24"
+        },
+        {
+          "symbol": "NVDA",
+          "name": "엔비디아",
+          "market": "US",
+          "tag": "AI GPU",
+          "unit": "",
+          "decimals": 2,
+          "currency": "USD",
+          "price": 141.83,
+          "prev_close": 140.88,
+          "change": 0.95,
+          "change_pct": 0.67,
+          "as_of": "2026-12-24"
+        },
+        {
+          "symbol": "TSM",
+          "name": "TSMC",
+          "market": "US",
+          "tag": "파운드리",
+          "unit": "",
+          "decimals": 2,
+          "currency": "USD",
+          "price": 348.11,
+          "prev_close": 351.41,
+          "change": -3.296,
+          "change_pct": -0.94,
+          "as_of": "2026-12-24"
+        },
+        {
+          "symbol": "AVGO",
+          "name": "브로드컴",
+          "market": "US",
+          "tag": "ASIC/네트워킹",
+          "unit": "",
+          "decimals": 2,
+          "currency": "USD",
+          "price": 398.38,
+          "prev_close": 400.0,
+          "change": -1.62,
+          "change_pct": -0.4,
+          "as_of": "2026-12-24"
+        },
+        {
+          "symbol": "MU",
+          "name": "마이크론",
+          "market": "US",
+          "tag": "메모리/HBM",
+          "unit": "",
+          "decimals": 2,
+          "currency": "USD",
+          "price": 760.19,
+          "prev_close": 767.49,
+          "change": -7.3,
+          "change_pct": -0.95,
+          "as_of": "2026-12-24"
+        },
+        {
+          "symbol": "AMD",
+          "name": "AMD",
+          "market": "US",
+          "tag": "AI/CPU",
+          "unit": "",
+          "decimals": 2,
+          "currency": "USD",
+          "price": 481.1,
+          "prev_close": 487.27,
+          "change": -6.173,
+          "change_pct": -1.27,
+          "as_of": "2026-12-24"
+        },
+        {
+          "symbol": "ASML",
+          "name": "ASML",
+          "market": "US",
+          "tag": "노광장비",
+          "unit": "",
+          "decimals": 2,
+          "currency": "USD",
+          "price": 1344.54,
+          "prev_close": 1371.0,
+          "change": -26.46,
+          "change_pct": -1.93,
+          "as_of": "2026-12-24"
+        },
+        {
+          "symbol": "005930.KS",
+          "name": "삼성전자",
+          "market": "KR",
+          "tag": "국내 핵심",
+          "unit": "",
+          "decimals": 0,
+          "currency": "KRW",
+          "price": 183700.0,
+          "prev_close": 180600.0,
+          "change": 3100.0,
+          "change_pct": 1.72,
+          "as_of": "2026-12-24"
+        },
+        {
+          "symbol": "000660.KS",
+          "name": "SK하이닉스",
+          "market": "KR",
+          "tag": "국내 핵심",
+          "unit": "",
+          "decimals": 0,
+          "currency": "KRW",
+          "price": 1178000.0,
+          "prev_close": 1179000.0,
+          "change": -1000.0,
+          "change_pct": -0.08,
+          "as_of": "2026-12-24"
+        }
+      ],
+      "optical": [
+        {
+          "symbol": "COHR",
+          "name": "Coherent",
+          "market": "US",
+          "tag": "광트랜시버",
+          "unit": "",
+          "decimals": 2,
+          "currency": "USD",
+          "price": 257.4,
+          "prev_close": 261.69,
+          "change": -4.29,
+          "change_pct": -1.64,
+          "as_of": "2026-12-24"
+        },
+        {
+          "symbol": "LITE",
+          "name": "Lumentum",
+          "market": "US",
+          "tag": "레이저/광부품",
+          "unit": "",
+          "decimals": 2,
+          "currency": "USD",
+          "price": 632.33,
+          "prev_close": 643.96,
+          "change": -11.629,
+          "change_pct": -1.81,
+          "as_of": "2026-12-24"
+        },
+        {
+          "symbol": "AAOI",
+          "name": "Applied Opto",
+          "market": "US",
+          "tag": "데이터센터 광모듈",
+          "unit": "",
+          "decimals": 2,
+          "currency": "USD",
+          "price": 32.19,
+          "prev_close": 32.4,
+          "change": -0.21,
+          "change_pct": -0.65,
+          "as_of": "2026-12-24"
+        },
+        {
+          "symbol": "FN",
+          "name": "Fabrinet",
+          "market": "US",
+          "tag": "광패키징/EMS",
+          "unit": "",
+          "decimals": 2,
+          "currency": "USD",
+          "price": 348.47,
+          "prev_close": 354.5,
+          "change": -6.03,
+          "change_pct": -1.7,
+          "as_of": "2026-12-24"
+        },
+        {
+          "symbol": "CIEN",
+          "name": "Ciena",
+          "market": "US",
+          "tag": "광전송장비",
+          "unit": "",
+          "decimals": 2,
+          "currency": "USD",
+          "price": 267.35,
+          "prev_close": 275.94,
+          "change": -8.593,
+          "change_pct": -3.11,
+          "as_of": "2026-12-24"
+        },
+        {
+          "symbol": "GLW",
+          "name": "Corning",
+          "market": "US",
+          "tag": "광섬유",
+          "unit": "",
+          "decimals": 2,
+          "currency": "USD",
+          "price": 107.11,
+          "prev_close": 109.22,
+          "change": -2.107,
+          "change_pct": -1.93,
+          "as_of": "2026-12-24"
+        },
+        {
+          "symbol": "ANET",
+          "name": "Arista Networks",
+          "market": "US",
+          "tag": "AI 스위칭",
+          "unit": "",
+          "decimals": 2,
+          "currency": "USD",
+          "price": 234.54,
+          "prev_close": 234.09,
+          "change": 0.45,
+          "change_pct": 0.19,
+          "as_of": "2026-12-24"
+        },
+        {
+          "symbol": "ALAB",
+          "name": "Astera Labs",
+          "market": "US",
+          "tag": "AI 인터커넥트",
+          "unit": "",
+          "decimals": 2,
+          "currency": "USD",
+          "price": 207.05,
+          "prev_close": 211.6,
+          "change": -4.55,
+          "change_pct": -2.15,
+          "as_of": "2026-12-24"
+        }
+      ]
+    }
+  },
+  "briefings": {
+    "morning": {
+      "date_et": "2026-12-27",
+      "slot_key": "morning",
+      "slot_label": "아침 브리핑",
+      "headline": "연말 산타랠리 속 지수 반등, 반도체 혼조 속 삼성전자 강세와 광통신 동반 숨고르기",
+      "executive_summary": [
+        "미국 증시는 S&P 500 7,430.93(+0.72%), 나스닥 25,187.15(+0.63%)로 반등했고 VIX는 14.82(-5.48%)까지 안정됐으나, 필라델피아 반도체 지수(-0.88%)와 광통신 종목군은 단기 숨고르기를 보였습니다.",
+        "한국 증시는 KOSPI 5,246.43(+0.37%), KOSDAQ 737.23(-0.69%)로 마감했으며, 삼성전자가 183,700원(+1.72%)으로 반등한 반면 SK하이닉스는 1,178,000원(-0.08%) 보합권에 머물렀습니다.",
+        "위폴, 알상무, 머니코믹스 방송 모두 2027년 핵심 변수로 연준 금리 경로와 달러, 미중 반도체 수출통제 대 희토류 보복 리스크, GPU에서 ASIC 및 AI 에이전트로의 주도권 확산을 지목했습니다."
+      ],
+      "sector_radar": {
+        "indices": "KOSPI 5,246.43(+0.37%), KOSDAQ 737.23(-0.69%), S&P 500 7,430.93(+0.72%), NASDAQ 25,187.15(+0.63%)로 대형 지수는 강세였고, 미 국채 10년물 5.028%, 원달러 환율 1,332.8원(-0.02%) 수준에서 안정됐습니다.",
+        "semiconductors": "PHLX 반도체(-0.88%)와 SOXX(-1.03%)가 약세를 보인 가운데 엔비디아(+0.67%)만 소폭 반등했고 ASML(-1.93%), AMD(-1.27%), 마이크론(-0.95%), TSMC(-0.94%), 브로드컴(-0.40%)은 조정을 받았습니다. 방송에서는 엔비디아 밸류에이션 매력과 브로드컴 중심 ASIC 확산이 동시에 논의됐습니다.",
+        "optical": "ANET(+0.19%)을 제외한 COHR(-1.64%), LITE(-1.81%), AAOI(-0.65%), FN(-1.70%), CIEN(-3.11%), GLW(-1.93%), ALAB(-2.15%) 등 광통신 및 AI 네트워킹 종목이 동반 하락했습니다. 위폴 바이킹스에서는 데이터센터 인프라 반등 종목으로 코히런트(COHR)와 버티브가 언급됐습니다.",
+        "kr_semi": "삼성전자는 183,700원(+1.72%)으로 18만원대 안착을 시도하며 17만~19만원 박스권 상단을 테스트 중입니다. SK하이닉스는 1,178,000원(-0.08%)으로 120만원선 돌파 시도 후 숨고르기를 보였으며, 연말 외국인 관망 속 기관(투신, 사모, 연기금) 수급이 하단을 지지했습니다."
+      },
+      "checkpoints": [
+        "미 의회를 통과한 대중 첨단 반도체 및 장비 수출제한 법안의 대통령 서명 여부와 중국의 희토류 보복 대응 수위 확인",
+        "연말 산타랠리 기간(1월 초까지) 거래량 감소 속 광통신(COHR, LITE, CIEN, ALAB)과 반도체(SOX)의 반등 탄력 점검",
+        "1월 초 CES 개막을 앞둔 AI, 로봇, 데이터센터 인프라 관련 모멘텀과 국내 2027년 경제정책방향(코스닥 개편, BDC 분리과세) 후속 수급 확인"
+      ],
+      "video_summaries": [
+        {
+          "video_id": "tJMX7egZU9A",
+          "channel_key": "wepoll",
+          "channel_name": "위폴 WePoll",
+          "title": "[바이킹스] 이미 산타는 왔었다? | 특집 원맨쇼 : 왕좌는 남고 왕만 바뀐다",
+          "url": "https://www.youtube.com/watch?v=tJMX7egZU9A",
+          "published_at": "2026-12-23T22:03:20Z",
+          "takeaways": [
+            "크리스마스 이브 조기 종료를 앞두고 미국 증시 산타랠리 흐름과 반도체, 데이터센터 전력·인프라(엔비디아, 브로드컴, AMD, 버티브, 코히런트)의 변동성 장세를 점검했습니다.",
+            "1987년 레이건 행정부의 도시바 제재 사례를 현재의 미중 반도체 통제 대 희토류 갈등과 비교하며, 2027년 시나리오를 갈등 심화형, 2000년형 AI 밸류 재평가, AI 수요 지속 및 ASIC 확산형 3가지로 제시했습니다.",
+            "AI 추론 비용 하락이 수요 확대로 이어질 경우 맞춤형 반도체(ASIC, 브로드컴)와 네오클라우드, AI 에이전트, 로봇 산업으로 주도권이 확장될 수 있다고 강조했습니다."
+          ],
+          "mentioned_tickers": [
+            "NVDA",
+            "AVGO",
+            "AMD",
+            "COHR",
+            "VRT",
+            "S&P500"
+          ],
+          "sector_relevance": "반도체(NVDA, AVGO ASIC 전환)와 데이터센터 인프라·광통신(COHR)의 2027년 시나리오를 직접 다룬 핵심 방송입니다."
+        },
+        {
+          "video_id": "ojXU_zz0fQA",
+          "channel_key": "rsangmoo",
+          "channel_name": "알상무",
+          "title": "미장은 지금 원년멤버!     [ 2026년 미장 결산 특집 ]",
+          "url": "https://www.youtube.com/watch?v=ojXU_zz0fQA",
+          "published_at": "2026-12-25T10:00:35Z",
+          "takeaways": [
+            "2026년 미국 증시를 흔든 4대 충격으로 관세 전쟁, 이란 전쟁과 유가 급등, 워시 연준 의장 체제의 금리 인상, 4분기 AI 쇼크를 꼽았습니다.",
+            "M7 부진 속 헬스케어, 필수소비재, 에너지로 순환매가 나타났으며, 엔비디아는 밸류에이션 급락 이후 분할 매수 관점에서 재검토할 구간이라는 의견이 나왔습니다.",
+            "2027년 시장을 결정할 최상위 변수로 연준의 금리 기조 전환 여부와 달러 강세를 지목했고, 미국 주식 24시간 7일 거래 확대 흐름도 짚었습니다."
+          ],
+          "mentioned_tickers": [
+            "NVDA",
+            "S&P500",
+            "DXY",
+            "삼성전자"
+          ],
+          "sector_relevance": "2026년 4분기 AI 쇼크 이후 엔비디아 밸류에이션 점검과 2027년 연준·달러 거시 환경을 정리했습니다."
+        },
+        {
+          "video_id": "iYNCyZ3GGY0",
+          "channel_key": "moneycomics",
+          "channel_name": "머니코믹스",
+          "title": "🔴 LIVE [슈카의 시황방송] 12월24일 l 자산불평등지수가 올라가고 있다",
+          "url": "https://www.youtube.com/watch?v=iYNCyZ3GGY0",
+          "published_at": "2026-12-24T05:31:24Z",
+          "takeaways": [
+            "삼성전자가 183,700원(+1.6~1.7%)으로 반등하며 17만~19만원 박스권 흐름을 이어갔고, SK하이닉스는 1,178,000원 보합으로 120만원선 저항을 확인했습니다.",
+            "미중 무역 휴전 6개월 연장 소식이 아시아 증시를 지지했으나, 미 의회의 대중 반도체 장비 제재 법안과 중국의 희토류 보복 검토가 잠재 리스크로 거론됐습니다.",
+            "연말 외국인 관망 속 기관(투신, 사모펀드, 연기금) 매수가 유입됐으며, 1월 CES를 앞두고 현대차와 LG전자가 강세를 보였습니다."
+          ],
+          "mentioned_tickers": [
+            "삼성전자",
+            "SK하이닉스",
+            "KOSPI",
+            "현대차",
+            "LG전자"
+          ],
+          "sector_relevance": "삼성전자 박스권 흐름, SK하이닉스 120만원 저항, 대중 반도체 제재 대 희토류 보복 이슈를 실시간 수급과 함께 짚었습니다."
+        },
+        {
+          "video_id": "Ijjj6KPtX8o",
+          "channel_key": "moneycomics",
+          "channel_name": "머니코믹스",
+          "title": "🔴 LIVE [슈카의 시황방송] 12월23일 l AI 모델 한정 판매, 문제와 정답을 모두 판매하려는 AI 업체들?",
+          "url": "https://www.youtube.com/watch?v=Ijjj6KPtX8o",
+          "published_at": "2026-12-23T05:31:56Z",
+          "takeaways": [
+            "연말 거래량 감소 속 코스피 5,200선, 코스닥 740선 부근에서 삼성전자와 SK하이닉스가 보합권 횡보를 이어갔습니다.",
+            "오픈AI와 앤트로픽이 반도체 설계, 보안 탐지 등에 특화된 최첨단 미공개 AI 모델을 기업당 1억 달러 이상 조건으로 제한 판매하는 방안을 검토 중이라는 이슈를 다뤘습니다.",
+            "개별 업종에서는 원전주(두산에너빌리티)와 게임주(시프트업)가 상대적 강세를 보였습니다."
+          ],
+          "mentioned_tickers": [
+            "삼성전자",
+            "SK하이닉스",
+            "두산에너빌리티",
+            "시프트업"
+          ],
+          "sector_relevance": "연말 국내 반도체 수급 정체와 AI 모델의 반도체 설계·보안 기업용 고가 판매 트렌드를 소개했습니다."
+        },
+        {
+          "video_id": "-KqwFwIWnSA",
+          "channel_key": "wepoll",
+          "channel_name": "위폴 WePoll",
+          "title": "[아마일보] 2027년 정책, 나에게 이득은? | 초고가 아파트 배달 갑질 논란 | 선택적 모병제는 필요한 정책일까",
+          "url": "https://www.youtube.com/watch?v=-KqwFwIWnSA",
+          "published_at": "2026-12-23T02:49:21Z",
+          "takeaways": [
+            "2027년 경제정책방향 중 자본시장 개편안으로 의무공개매수제, 코스닥 체질개선 및 부실기업 퇴출, 대표지수 ETF 검토, BDC 배당 분리과세가 소개됐습니다.",
+            "국내 주식 50% 이상 편입을 조건으로 하는 우리아이 자립펀드 등 장기 국내 증시 유입 정책을 점검했습니다.",
+            "정책 방향이 코스닥 혁신기업에 맞춰져 있어 소부장, 바이오, 이차전지, 로봇, 우주항공 섹터의 관심 확대 가능성을 언급했습니다."
+          ],
+          "mentioned_tickers": [
+            "KOSDAQ",
+            "리가켐바이오",
+            "에이비엘바이오"
+          ],
+          "sector_relevance": "코스닥 체질개선 및 소부장 정책 수혜 가능성을 정리했습니다(광통신 직접 언급 없음)."
+        }
+      ],
+      "generated_at_utc": "2026-12-27T19:24:19Z",
+      "model_used": "agy-initial-test"
+    }
+  },
+  "youtube": [
+    {
+      "video_id": "ojXU_zz0fQA",
+      "channel_key": "rsangmoo",
+      "channel_name": "알상무",
+      "title": "미장은 지금 원년멤버!     [ 2026년 미장 결산 특집 ]",
+      "url": "https://www.youtube.com/watch?v=ojXU_zz0fQA",
+      "published_at": "2026-12-25T10:00:35Z",
+      "duration_sec": 4669,
+      "status": "summarized",
+      "takeaways": [
+        "2026년 미국 증시를 흔든 4대 충격으로 관세 전쟁, 이란 전쟁과 유가 급등, 워시 연준 의장 체제의 금리 인상, 4분기 AI 쇼크를 꼽았습니다.",
+        "M7 부진 속 헬스케어, 필수소비재, 에너지로 순환매가 나타났으며, 엔비디아는 밸류에이션 급락 이후 분할 매수 관점에서 재검토할 구간이라는 의견이 나왔습니다.",
+        "2027년 시장을 결정할 최상위 변수로 연준의 금리 기조 전환 여부와 달러 강세를 지목했고, 미국 주식 24시간 7일 거래 확대 흐름도 짚었습니다."
+      ],
+      "mentioned_tickers": [
+        "NVDA",
+        "S&P500",
+        "DXY",
+        "삼성전자"
+      ],
+      "sector_relevance": "2026년 4분기 AI 쇼크 이후 엔비디아 밸류에이션 점검과 2027년 연준·달러 거시 환경을 정리했습니다."
+    },
+    {
+      "video_id": "iYNCyZ3GGY0",
+      "channel_key": "moneycomics",
+      "channel_name": "머니코믹스",
+      "title": "🔴 LIVE [슈카의 시황방송] 12월24일 l 자산불평등지수가 올라가고 있다",
+      "url": "https://www.youtube.com/watch?v=iYNCyZ3GGY0",
+      "published_at": "2026-12-24T05:31:24Z",
+      "duration_sec": 3858,
+      "status": "summarized",
+      "takeaways": [
+        "삼성전자가 183,700원(+1.6~1.7%)으로 반등하며 17만~19만원 박스권 흐름을 이어갔고, SK하이닉스는 1,178,000원 보합으로 120만원선 저항을 확인했습니다.",
+        "미중 무역 휴전 6개월 연장 소식이 아시아 증시를 지지했으나, 미 의회의 대중 반도체 장비 제재 법안과 중국의 희토류 보복 검토가 잠재 리스크로 거론됐습니다.",
+        "연말 외국인 관망 속 기관(투신, 사모펀드, 연기금) 매수가 유입됐으며, 1월 CES를 앞두고 현대차와 LG전자가 강세를 보였습니다."
+      ],
+      "mentioned_tickers": [
+        "삼성전자",
+        "SK하이닉스",
+        "KOSPI",
+        "현대차",
+        "LG전자"
+      ],
+      "sector_relevance": "삼성전자 박스권 흐름, SK하이닉스 120만원 저항, 대중 반도체 제재 대 희토류 보복 이슈를 실시간 수급과 함께 짚었습니다."
+    },
+    {
+      "video_id": "tJMX7egZU9A",
+      "channel_key": "wepoll",
+      "channel_name": "위폴 WePoll",
+      "title": "[바이킹스] 이미 산타는 왔었다? | 특집 원맨쇼 : 왕좌는 남고 왕만 바뀐다",
+      "url": "https://www.youtube.com/watch?v=tJMX7egZU9A",
+      "published_at": "2026-12-23T22:03:20Z",
+      "duration_sec": 5094,
+      "status": "summarized",
+      "takeaways": [
+        "크리스마스 이브 조기 종료를 앞두고 미국 증시 산타랠리 흐름과 반도체, 데이터센터 전력·인프라(엔비디아, 브로드컴, AMD, 버티브, 코히런트)의 변동성 장세를 점검했습니다.",
+        "1987년 레이건 행정부의 도시바 제재 사례를 현재의 미중 반도체 통제 대 희토류 갈등과 비교하며, 2027년 시나리오를 갈등 심화형, 2000년형 AI 밸류 재평가, AI 수요 지속 및 ASIC 확산형 3가지로 제시했습니다.",
+        "AI 추론 비용 하락이 수요 확대로 이어질 경우 맞춤형 반도체(ASIC, 브로드컴)와 네오클라우드, AI 에이전트, 로봇 산업으로 주도권이 확장될 수 있다고 강조했습니다."
+      ],
+      "mentioned_tickers": [
+        "NVDA",
+        "AVGO",
+        "AMD",
+        "COHR",
+        "VRT",
+        "S&P500"
+      ],
+      "sector_relevance": "반도체(NVDA, AVGO ASIC 전환)와 데이터센터 인프라·광통신(COHR)의 2027년 시나리오를 직접 다룬 핵심 방송입니다."
+    },
+    {
+      "video_id": "Ijjj6KPtX8o",
+      "channel_key": "moneycomics",
+      "channel_name": "머니코믹스",
+      "title": "🔴 LIVE [슈카의 시황방송] 12월23일 l AI 모델 한정 판매, 문제와 정답을 모두 판매하려는 AI 업체들?",
+      "url": "https://www.youtube.com/watch?v=Ijjj6KPtX8o",
+      "published_at": "2026-12-23T05:31:56Z",
+      "duration_sec": 3707,
+      "status": "summarized",
+      "takeaways": [
+        "연말 거래량 감소 속 코스피 5,200선, 코스닥 740선 부근에서 삼성전자와 SK하이닉스가 보합권 횡보를 이어갔습니다.",
+        "오픈AI와 앤트로픽이 반도체 설계, 보안 탐지 등에 특화된 최첨단 미공개 AI 모델을 기업당 1억 달러 이상 조건으로 제한 판매하는 방안을 검토 중이라는 이슈를 다뤘습니다.",
+        "개별 업종에서는 원전주(두산에너빌리티)와 게임주(시프트업)가 상대적 강세를 보였습니다."
+      ],
+      "mentioned_tickers": [
+        "삼성전자",
+        "SK하이닉스",
+        "두산에너빌리티",
+        "시프트업"
+      ],
+      "sector_relevance": "연말 국내 반도체 수급 정체와 AI 모델의 반도체 설계·보안 기업용 고가 판매 트렌드를 소개했습니다."
+    },
+    {
+      "video_id": "-KqwFwIWnSA",
+      "channel_key": "wepoll",
+      "channel_name": "위폴 WePoll",
+      "title": "[아마일보] 2027년 정책, 나에게 이득은? | 초고가 아파트 배달 갑질 논란 | 선택적 모병제는 필요한 정책일까",
+      "url": "https://www.youtube.com/watch?v=-KqwFwIWnSA",
+      "published_at": "2026-12-23T02:49:21Z",
+      "duration_sec": 3425,
+      "status": "summarized",
+      "takeaways": [
+        "2027년 경제정책방향 중 자본시장 개편안으로 의무공개매수제, 코스닥 체질개선 및 부실기업 퇴출, 대표지수 ETF 검토, BDC 배당 분리과세가 소개됐습니다.",
+        "국내 주식 50% 이상 편입을 조건으로 하는 우리아이 자립펀드 등 장기 국내 증시 유입 정책을 점검했습니다.",
+        "정책 방향이 코스닥 혁신기업에 맞춰져 있어 소부장, 바이오, 이차전지, 로봇, 우주항공 섹터의 관심 확대 가능성을 언급했습니다."
+      ],
+      "mentioned_tickers": [
+        "KOSDAQ",
+        "리가켐바이오",
+        "에이비엘바이오"
+      ],
+      "sector_relevance": "코스닥 체질개선 및 소부장 정책 수혜 가능성을 정리했습니다(광통신 직접 언급 없음)."
+    },
+    {
+      "video_id": "sXXDICyHqDo",
+      "channel_key": "rsangmoo",
+      "channel_name": "알상무",
+      "title": "클로드 구독 취소(디클로드)사태와 앤트로픽의 사다리 걷어차기 - 미니막수다방",
+      "url": "https://www.youtube.com/watch?v=sXXDICyHqDo",
+      "published_at": "2026-12-21T18:04:38Z",
+      "duration_sec": 542,
+      "status": "transcript_ready",
+      "takeaways": [],
+      "mentioned_tickers": [],
+      "sector_relevance": ""
+    }
+  ],
+  "telegram_digests": [
+    {
+      "date_et": "2026-12-27",
+      "window_label": "16:00 ET (24h 초기 테스트)",
+      "headline": "SK하이닉스 HBM4E 조기 양산과 삼성전자 추격, 대만 PCB·고속 광통신 수요 확대, 1월 FOMC 인상 경계",
+      "executive_summary": [
+        "SK하이닉스가 12월 27일 8단 32GB HBM4E 조기 양산 개시를 발표했고, 삼성전자는 2027년 상반기 양산·하반기 확대로 맞서며 HBM4E 주도권 경쟁이 본격화됐습니다.",
+        "대만 PCB협회(TPCA)는 AI 서버, 고속 스위치, 고속 광통신(HDI) 수요 급증으로 2027년 PCB 생산액이 전년 대비 28.1% 성장해 사상 최고치를 경신할 것으로 전망했습니다.",
+        "CME FedWatch는 2027년 1월 FOMC 25bp 금리인상 확률을 85%, 4월까지 2회 인상 가능성을 반영 중이며, 이번 주(12/28~31) 미중 반도체 수출 규제와 FOMC 의사록이 핵심 변수입니다."
+      ],
+      "sector_radar": {
+        "semiconductors": "글로벌 AI 반도체 18종목 이익 추정치가 전원 상향 복귀했으며, 엔비디아와 메모리 외에 브로드컴, 마벨, AMD 등 커스텀 ASIC 축도 4~5주 연속 상향됐습니다. ADATA 회장은 DRAM 공급 부족이 2030년까지 이어질 것으로 내다봤습니다.",
+        "optical": "대만 TPCA 전망에서 고다층 PCB는 AI 서버·고속 스위치, HDI는 고속 광통신·저궤도 위성·AI 서버향 수요 확대의 직접 수혜로 꼽혔고 일부 제품은 분기별 판가 조정으로 전환됐습니다.",
+        "kr_semi": "SK하이닉스는 1c DRAM·12nm 베이스다이·MR-MUF 기반 8단 HBM4E 조기 양산에 돌입했고, 삼성전자는 엔비디아 HBM 비중 축소(내년 43% 전망)와 AMD·ASIC 다변화 국면에서 내년 상반기 HBM4E 양산으로 주도권 탈환을 노리고 있습니다."
+      },
+      "items": [
+        {
+          "category": "반도체",
+          "importance": "high",
+          "title": "SK하이닉스 8단 32GB HBM4E 조기 양산 개시 및 삼성전자 내년 상반기 양산 예고",
+          "summary": "SK하이닉스가 1c DRAM과 12nm 베이스다이 기반 8단 HBM4E(전력효율 20% 이상 개선) 조기 양산에 들어갔으며 엔비디아 Rubin Ultra 적용도 검토 중입니다. 삼성전자는 2027년 상반기 양산 시작, 하반기 본격 확대를 계획하고 있습니다.",
+          "sources": [
+            "[하나증권 ETF] 박승진",
+            "에테르의 일본&미국 리서치",
+            "꾹쥐"
+          ],
+          "url": "https://t.me/globaletfi/23335"
+        },
+        {
+          "category": "광통신",
+          "importance": "high",
+          "title": "대만 PCB협회, 2027년 고속 광통신·AI 서버향 PCB 생산액 사상 최고치 전망",
+          "summary": "TPCA는 2027년 대만 PCB 생산액이 1.57조 대만달러(+28.1% YoY)에 달할 것으로 예상했습니다. 고다층 PCB는 AI 서버·고속 스위치, HDI는 고속 광통신·저궤도 위성 수요 확대 수혜를 받으며 판가 상승 기여도가 출하량을 웃돌 전망입니다.",
+          "sources": [
+            "에테르의 일본&미국 리서치"
+          ],
+          "url": "https://t.me/aethersemiconductor/27928"
+        },
+        {
+          "category": "거시·금리",
+          "importance": "high",
+          "title": "CME FedWatch, 2027년 1월 금리인상 확률 85% 및 상반기 2회 인상 반영",
+          "summary": "1월 26~27일 FOMC에서 25bp 인상 확률이 85%로 유지되고 있으며, 3월(58.5%) 또는 4월(95.0%) 추가 인상 후 동결 시나리오가 가격에 반영되고 있습니다.",
+          "sources": [
+            "[하나증권 ETF] 박승진"
+          ],
+          "url": "https://t.me/globaletfi/23345"
+        },
+        {
+          "category": "반도체",
+          "importance": "medium",
+          "title": "ADATA 회장, 연말 유통 호가 약세에도 DRAM 공급 부족 2030년까지 지속 전망",
+          "summary": "대형 CSP 수요가 견조한 가운데 저궤도 위성과 로봇 수요까지 더해져 저전력 DDR5 공급 부족이 이어지고 있습니다. 미국의 대중 반도체 수출통제 영향은 단기(2개월 이내) 교란에 그칠 것으로 봤습니다.",
+          "sources": [
+            "에테르의 일본&미국 리서치"
+          ],
+          "url": "https://t.me/aethersemiconductor/27931"
+        },
+        {
+          "category": "미국장",
+          "importance": "medium",
+          "title": "글로벌 이익 상향 9주 최고, 연말 로테이션 속 IT는 이익 1위·주가 부진 디커플링",
+          "summary": "미국 대형 291종목 중 이익 상향 비율이 85.9%까지 확대됐고, 엔비디아·브로드컴·마벨·AMD가 4~5주 연속 상향됐습니다. 다만 연말 순환매로 IT 섹터 주가 상승폭은 하위권에 머물렀습니다.",
+          "sources": [
+            "[하나증권 ETF] 박승진"
+          ],
+          "url": "https://t.me/globaletfi/23336"
+        },
+        {
+          "category": "미국장",
+          "importance": "medium",
+          "title": "하나증권 주간 프리뷰: 트럼프 사무직 보호 행정각서와 기업용 AI 투자 기회",
+          "summary": "해외 인력 활용 제약 시 고임금 산업 중심으로 기업용 AI 도입과 클라우드 수요가 가속화될 전망입니다. 이번 주(12/28~31) 핵심 변수는 미중 갈등, 반도체 수출 규제, FOMC 의사록입니다.",
+          "sources": [
+            "하나증권 미국주식 강재구",
+            "[하나증권 ETF] 박승진"
+          ],
+          "url": "https://t.me/hana_us_stock/11460"
+        },
+        {
+          "category": "종목·리포트",
+          "importance": "medium",
+          "title": "서학개미 주간 순매수 1위 Anthropic, 2위 Cerebras 등 AI 투자 다변화",
+          "summary": "12월 서학개미 순매수 규모가 3개월 최저 수준으로 둔화되는 가운데, 개별 종목에서는 Anthropic과 AI 추론 반도체 Cerebras가 상위권에 올랐고 지수 ETF는 레버리지 축소 흐름을 보였습니다.",
+          "sources": [
+            "[하나증권 ETF] 박승진"
+          ],
+          "url": "https://t.me/globaletfi/23344"
+        },
+        {
+          "category": "거시·금리",
+          "importance": "medium",
+          "title": "BofA, AI로 인한 화이트칼라 고용 위축이 401(k) 패시브 수급에 줄 중장기 부담 지적",
+          "summary": "미국 임금의 54%를 차지하는 화이트칼라와 대졸 신입 고용이 약화될 경우, 미국 소비와 퇴직연금 기반 증시 패시브 자금 유입이 둔화될 수 있다는 분석입니다.",
+          "sources": [
+            "[하나증권 ETF] 박승진"
+          ],
+          "url": "https://t.me/globaletfi/23339"
+        },
+        {
+          "category": "거시·금리",
+          "importance": "low",
+          "title": "미국, 쿠바 인근 플로리다에 공중급유기 최소 22대 배치 보도",
+          "summary": "AFP와 로이터는 미국 공중급유기 배치와 쿠바 인근 해상의 미 군함 목격 소식을 전하며 역내 군사적 긴장 가능성을 보도했습니다.",
+          "sources": [
+            "에테르의 일본&미국 리서치"
+          ],
+          "url": "https://t.me/aethersemiconductor/27933"
+        }
+      ],
+      "generated_at_utc": "2026-12-27T21:15:47Z",
+      "model_used": "agy-initial-test"
+    }
+  ]
+}

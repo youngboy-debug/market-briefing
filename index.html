@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="ko" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>KR · US Market Briefing Dashboard</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <span class="brand-dot"></span>
+        <div>
+          <h1>KR · US 시황 브리핑</h1>
+          <p id="updatedMeta" class="meta-text">데이터 불러오는 중...</p>
+        </div>
+      </div>
+      <div class="topbar-controls">
+        <select id="dateSelect" class="control-select" aria-label="날짜 선택"></select>
+        <input id="searchInput" type="search" class="control-search" placeholder="종목·키워드 검색 (예: 삼성전자, COHR, HBM)" />
+        <button id="themeToggle" class="control-btn" type="button" title="테마 전환">라이트</button>
+      </div>
+    </div>
+    <div id="tickerStrip" class="ticker-strip" aria-label="주요 지수 및 거시 지표"></div>
+  </header>
+
+  <main class="container">
+    <!-- Sector Focus Board -->
+    <section class="section">
+      <div class="section-header">
+        <h2>핵심 섹터 보드</h2>
+        <span class="section-sub">지수 · 반도체 메인 · 광통신 트래커</span>
+      </div>
+      <div class="sector-grid">
+        <article class="panel">
+          <div class="panel-head">
+            <h3>반도체 메인 보드</h3>
+            <span class="badge badge-blue">Semiconductors &amp; KR Core</span>
+          </div>
+          <div id="semiGrid" class="quote-grid"></div>
+        </article>
+        <article class="panel">
+          <div class="panel-head">
+            <h3>광통신 트래커</h3>
+            <span class="badge badge-purple">Optical &amp; AI Networking</span>
+          </div>
+          <div id="opticalGrid" class="quote-grid"></div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 4-Slot Daily Briefing -->
+    <section class="section">
+      <div class="section-header">
+        <h2>오늘의 정기 브리핑</h2>
+        <span id="briefingDateBadge" class="section-sub"></span>
+      </div>
+      <div id="slotTabs" class="tabs" role="tablist"></div>
+      <div id="briefingBody" class="panel briefing-panel"></div>
+    </section>
+
+    <!-- YouTube Summaries -->
+    <section class="section">
+      <div class="section-header">
+        <h2>유튜브 시황 방송 요약</h2>
+        <div id="ytFilters" class="pill-group"></div>
+      </div>
+      <div id="youtubeGrid" class="card-grid"></div>
+    </section>
+
+    <!-- Telegram 4-Hour Digest -->
+    <section class="section">
+      <div class="section-header">
+        <h2>텔레그램 Market 4시간 속보</h2>
+        <div id="tgCategoryFilters" class="pill-group"></div>
+      </div>
+      <div id="telegramContainer"></div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>개인 시황 모니터링 대시보드 · EST/KST 자동 동기화 · 정제된 요약과 공개 시세만 표시됩니다.</p>
+  </footer>
+
+  <script src="./app.js" defer></script>
+</body>
+</html>
