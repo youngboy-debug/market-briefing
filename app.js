@@ -69,15 +69,17 @@
 
     const chip = (r) => `
       <div class="ticker-chip">
-        <span class="ticker-name">${escapeHtml(r.name)}</span>
-        <span class="ticker-price">${formatPrice(r)}</span>
+        <span class="ticker-chip-left">
+          <span class="ticker-name">${escapeHtml(r.name)}</span>
+          <span class="ticker-price">${formatPrice(r)}</span>
+        </span>
         ${pctBadge(r.change_pct)}
       </div>
     `;
 
     el.innerHTML = `
-      <div class="ticker-row">${row1.map(chip).join("")}</div>
-      <div class="ticker-row">${row2.map(chip).join("")}</div>
+      <div class="ticker-row-5">${row1.map(chip).join("")}</div>
+      <div class="ticker-row-4">${row2.map(chip).join("")}</div>
     `;
   }
 
@@ -85,12 +87,13 @@
     const groups = state.data?.market?.groups || {};
     const hotEl = document.getElementById("hotStocksRibbon");
     const secEl = document.getElementById("spotlightSectorsRibbon");
+    const searching = Boolean(state.searchQuery.trim());
 
     const hotRows = (groups.hot_stocks || []).filter((r) => matchesSearch(`${r.symbol} ${r.name} ${r.tag}`));
-    hotEl.innerHTML = hotRows
+    const hotHtml = hotRows
       .map(
         (r) => `
-        <div class="ticker-chip">
+        <div class="marquee-item">
           <span class="ticker-name">${escapeHtml(formatDisplayName(r))}</span>
           <span class="ticker-price">${formatPrice(r)}</span>
           ${pctBadge(r.change_pct)}
@@ -98,9 +101,11 @@
       `
       )
       .join("");
+    hotEl.classList.toggle("paused-static", searching || !hotRows.length);
+    hotEl.innerHTML = searching ? hotHtml : hotHtml + hotHtml;
 
     const usPick = ["CIBR", "XBI", "ITA", "XLC", "XLE", "XLK", "XLF"];
-    const krPick = ["449450.KS", "091180.KS", "487240.KS"];
+    const krPick = ["449450.KS", "091180.KS", "487240.KS", "466920.KS", "244580.KS"];
     const usMap = Object.fromEntries((groups.us_sectors || []).map((r) => [r.symbol, r]));
     const krMap = Object.fromEntries((groups.kr_sectors || []).map((r) => [r.symbol, r]));
     const secList = [
@@ -108,16 +113,18 @@
       ...krPick.map((s) => krMap[s]).filter(Boolean).map((r) => ({ ...r, name: `KR ${r.name}` })),
     ].filter((r) => matchesSearch(`${r.symbol} ${r.name} ${r.tag}`));
 
-    secEl.innerHTML = secList
+    const secHtml = secList
       .map(
         (r) => `
-        <div class="ticker-chip">
+        <div class="marquee-item">
           <span class="ticker-name">${escapeHtml(r.name)} (${escapeHtml(shortSymbol(r.symbol))})</span>
           ${pctBadge(r.change_pct)}
         </div>
       `
       )
       .join("");
+    secEl.classList.toggle("paused-static", searching || !secList.length);
+    secEl.innerHTML = searching ? secHtml : secHtml + secHtml;
   }
 
   function shortSymbol(symbol) {

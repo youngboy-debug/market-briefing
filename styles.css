@@ -140,28 +140,44 @@ html[data-theme="light"] .topbar {
 .ticker-strip {
   max-width: 1180px;
   margin: 0 auto;
-  padding: 0 16px 10px;
+  padding: 0 16px 8px;
   display: flex;
   flex-direction: column;
-  gap: 6px;
+  gap: 5px;
 }
 
-.ticker-row {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 6px;
+.ticker-row-5 {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 5px;
+}
+
+.ticker-row-4 {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 5px;
 }
 
 .ticker-chip {
-  flex: 0 0 auto;
   background: var(--surface);
   border: 1px solid var(--border);
-  border-radius: 9px;
-  padding: 5px 9px;
+  border-radius: 8px;
+  padding: 4px 8px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 5px;
+  font-size: 0.77rem;
+  white-space: nowrap;
+  overflow: hidden;
+}
+
+.ticker-chip-left {
   display: flex;
   align-items: baseline;
-  gap: 6px;
-  font-size: 0.79rem;
+  gap: 5px;
+  min-width: 0;
+  overflow: hidden;
 }
 
 .ticker-name {
@@ -231,26 +247,79 @@ html[data-theme="light"] .topbar {
 .spotlight-section {
   display: flex;
   flex-direction: column;
-  gap: 8px;
-}
-
-.ribbon-block {
-  display: flex;
-  flex-direction: column;
-  gap: 5px;
-}
-
-.ribbon-label {
-  font-size: 0.75rem;
-  font-weight: 700;
-  color: var(--muted);
-  letter-spacing: 0.01em;
-}
-
-.spotlight-ribbon {
-  display: flex;
-  flex-wrap: wrap;
   gap: 6px;
+}
+
+.marquee-bar {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  height: 32px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 9px;
+  padding: 0 8px;
+  overflow: hidden;
+}
+
+.marquee-badge {
+  flex: 0 0 auto;
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: var(--accent);
+  white-space: nowrap;
+  padding-right: 8px;
+  border-right: 1px solid var(--border);
+}
+
+.marquee-badge.badge-purple-txt {
+  color: var(--purple);
+}
+
+.marquee-viewport {
+  flex: 1 1 0;
+  min-width: 0;
+  overflow: hidden;
+  -webkit-mask-image: linear-gradient(90deg, transparent, #000 3%, #000 97%, transparent);
+  mask-image: linear-gradient(90deg, transparent, #000 3%, #000 97%, transparent);
+}
+
+.marquee-track {
+  display: flex;
+  align-items: center;
+  width: max-content;
+  gap: 8px;
+  animation: marqueeFlow 48s linear infinite;
+}
+
+.marquee-track.slow {
+  animation-duration: 38s;
+}
+
+.marquee-track.paused-static {
+  animation: none;
+}
+
+.marquee-bar:hover .marquee-track {
+  animation-play-state: paused;
+}
+
+.marquee-item {
+  flex: 0 0 auto;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: var(--surface-2);
+  border: 1px solid var(--border);
+  border-radius: 7px;
+  padding: 2px 8px;
+  font-size: 0.75rem;
+  white-space: nowrap;
+}
+
+@keyframes marqueeFlow {
+  0% { transform: translate3d(0, 0, 0); }
+  100% { transform: translate3d(-50%, 0, 0); }
 }
 
 .panel {
@@ -655,6 +724,18 @@ html[data-theme="light"] .topbar {
   border-top: 1px solid var(--border);
 }
 
+html:has(body.wallpaper-mode),
+body.wallpaper-mode {
+  height: 100vh;
+  overflow: hidden;
+}
+
+body.wallpaper-mode {
+  display: flex;
+  flex-direction: column;
+  padding-bottom: 48px;
+}
+
 body.wallpaper-mode .topbar-controls,
 body.wallpaper-mode .footer,
 body.wallpaper-mode .web-only-section,
@@ -664,6 +745,7 @@ body.wallpaper-mode .section-header {
 
 body.wallpaper-mode .topbar {
   position: static;
+  flex: 0 0 auto;
   border-bottom: none;
   background: transparent;
 }
@@ -677,57 +759,101 @@ body.wallpaper-mode .container {
 }
 
 body.wallpaper-mode .topbar-inner {
-  padding-top: 8px;
-  padding-bottom: 4px;
+  padding-top: 6px;
+  padding-bottom: 3px;
 }
 
 body.wallpaper-mode .brand h1 {
-  font-size: 0.92rem;
+  font-size: 0.88rem;
 }
 
 body.wallpaper-mode .meta-text {
-  font-size: 0.72rem;
+  font-size: 0.68rem;
 }
 
 body.wallpaper-mode .ticker-strip {
   padding-bottom: 6px;
+  gap: 4px;
 }
 
 body.wallpaper-mode .ticker-chip {
-  padding: 4px 8px;
-  font-size: 0.74rem;
-  gap: 5px;
+  padding: 3px 6px;
+  font-size: 0.68rem;
+  gap: 4px;
+}
+
+body.wallpaper-mode .ticker-price {
+  font-size: 0.69rem;
 }
 
 body.wallpaper-mode .container {
-  padding-top: 4px;
-  padding-bottom: 14px;
+  flex: 1 1 0;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  padding-top: 2px;
+  padding-bottom: 4px;
 }
 
-body.wallpaper-mode .section {
-  margin-bottom: 10px;
+body.wallpaper-mode .core-section {
+  flex: 1 1 0;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 8px;
+}
+
+body.wallpaper-mode .spotlight-section {
+  flex: 0 0 auto;
+  margin-bottom: 0;
+  gap: 5px;
 }
 
 body.wallpaper-mode .sector-grid-2x2 {
-  gap: 9px;
+  flex: 1 1 0;
+  min-height: 0;
+  grid-template-rows: repeat(2, minmax(0, 1fr));
+  gap: 8px;
 }
 
-body.wallpaper-mode .panel {
-  padding: 9px 10px;
-  border-radius: 11px;
+body.wallpaper-mode .sector-grid-2x2 .panel {
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+  overflow: hidden;
+  padding: 8px 9px;
+  border-radius: 10px;
 }
 
 body.wallpaper-mode .panel-head {
+  flex: 0 0 auto;
   margin-bottom: 6px;
 }
 
 body.wallpaper-mode .panel-head h3 {
-  font-size: 0.85rem;
+  font-size: 0.84rem;
 }
 
-body.wallpaper-mode .quote-grid {
+body.wallpaper-mode .sector-grid-2x2 .quote-grid {
+  flex: 1 1 0;
+  min-height: 0;
+  overflow-y: auto;
+  align-content: start;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 5px;
+  padding-right: 3px;
+  scrollbar-width: thin;
+  scrollbar-color: var(--border) transparent;
+}
+
+body.wallpaper-mode .sector-grid-2x2 .quote-grid::-webkit-scrollbar {
+  width: 5px;
+}
+
+body.wallpaper-mode .sector-grid-2x2 .quote-grid::-webkit-scrollbar-thumb {
+  background: var(--border);
+  border-radius: 999px;
 }
 
 body.wallpaper-mode .quote-card {
@@ -737,11 +863,11 @@ body.wallpaper-mode .quote-card {
 }
 
 body.wallpaper-mode .quote-name {
-  font-size: 0.75rem;
+  font-size: 0.74rem;
 }
 
 body.wallpaper-mode .quote-sym {
-  font-size: 0.64rem;
+  font-size: 0.63rem;
 }
 
 body.wallpaper-mode .quote-price {
@@ -749,12 +875,24 @@ body.wallpaper-mode .quote-price {
 }
 
 body.wallpaper-mode .pct {
-  font-size: 0.7rem;
-  padding: 1px 5px;
+  font-size: 0.64rem;
+  padding: 1px 4px;
 }
 
-body.wallpaper-mode .ribbon-label {
-  font-size: 0.7rem;
+body.wallpaper-mode .marquee-bar {
+  height: 30px;
+}
+
+body.wallpaper-mode .marquee-item {
+  font-size: 0.72rem;
+}
+
+@media (max-width: 760px) {
+  .ticker-row-5,
+  .ticker-row-4 {
+    display: flex;
+    flex-wrap: wrap;
+  }
 }
 
 @media (max-width: 900px) {

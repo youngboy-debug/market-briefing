@@ -27,10 +27,10 @@
 
   <main class="container">
     <!-- 2x2 Core Sector Board -->
-    <section class="section">
+    <section class="section core-section">
       <div class="section-header">
         <h2>핵심 섹터 보드</h2>
-        <span class="section-sub">국내주식 · 반도체 · 광통신 · AI 전력 인프라</span>
+        <span class="section-sub">국내주식 · 반도체 · 광통신 · AI 전력 인프라 (대장주 순)</span>
       </div>
       <div class="sector-grid-2x2">
         <article class="panel">
@@ -64,15 +64,19 @@
       </div>
     </section>
 
-    <!-- Bottom Compact Spotlight Ribbons -->
+    <!-- Bottom Infinite Flowing Ticker Ribbons -->
     <section id="spotlightSection" class="section spotlight-section">
-      <div class="ribbon-block">
-        <div class="ribbon-label">핫 종목 · 빅테크</div>
-        <div id="hotStocksRibbon" class="spotlight-ribbon"></div>
+      <div class="marquee-bar">
+        <span class="marquee-badge">핫 종목 · 빅테크</span>
+        <div class="marquee-viewport">
+          <div id="hotStocksRibbon" class="marquee-track"></div>
+        </div>
       </div>
-      <div class="ribbon-block">
-        <div class="ribbon-label">주요 관심 섹터</div>
-        <div id="spotlightSectorsRibbon" class="spotlight-ribbon"></div>
+      <div class="marquee-bar">
+        <span class="marquee-badge badge-purple-txt">주요 관심 섹터</span>
+        <div class="marquee-viewport">
+          <div id="spotlightSectorsRibbon" class="marquee-track slow"></div>
+        </div>
       </div>
     </section>
 
