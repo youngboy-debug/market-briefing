@@ -67,6 +67,19 @@
       .join("");
   }
 
+  function shortSymbol(symbol) {
+    return String(symbol ?? "").replace(/\.(KS|KQ)$/i, "");
+  }
+
+  function formatDisplayName(item) {
+    const name = String(item.name ?? "").trim();
+    const sym = shortSymbol(item.symbol);
+    if (!sym || name.toUpperCase() === sym.toUpperCase()) {
+      return name || sym;
+    }
+    return `${name} (${sym})`;
+  }
+
   function renderQuoteGrid(containerId, rows) {
     const el = document.getElementById(containerId);
     const filtered = (rows || []).filter((r) => matchesSearch(`${r.symbol} ${r.name} ${r.tag}`));
@@ -79,10 +92,9 @@
         (r) => `
         <div class="quote-card">
           <div class="quote-top">
-            <span class="quote-name">${escapeHtml(r.name)}</span>
-            <span class="quote-tag">${escapeHtml(r.tag || "")}</span>
+            <span class="quote-name">${escapeHtml(formatDisplayName(r))}</span>
           </div>
-          <div class="quote-sym">${escapeHtml(r.symbol)}</div>
+          <div class="quote-sym">${escapeHtml(r.tag || "")}</div>
           <div class="quote-bottom">
             <span class="quote-price">${formatPrice(r)}</span>
             ${pctBadge(r.change_pct)}
@@ -140,7 +152,7 @@
           <div class="rot-row">
             <div class="rot-label">
               <strong>${escapeHtml(r.name)}</strong>
-              <span>${escapeHtml(r.symbol)}</span>
+              <span>(${escapeHtml(shortSymbol(r.symbol))})</span>
             </div>
             <div class="rot-track">
               <div class="rot-fill ${cls}" style="width:${width.toFixed(1)}%"></div>
