@@ -23,6 +23,10 @@
       .replace(/"/g, "&quot;");
   }
 
+  function renderRich(str) {
+    return escapeHtml(str).replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>");
+  }
+
   function formatPrice(item) {
     if (item.price === null || item.price === undefined) return "N/A";
     const dec = Number.isInteger(item.decimals) ? item.decimals : 2;
@@ -235,22 +239,22 @@
     }
 
     const radar = b.sector_radar || {};
-    const execItems = (b.executive_summary || []).map((x) => `<li>${escapeHtml(x)}</li>`).join("");
-    const checkItems = (b.checkpoints || []).map((x) => `<li>${escapeHtml(x)}</li>`).join("");
+    const execItems = (b.executive_summary || []).map((x) => `<li>${renderRich(x)}</li>`).join("");
+    const checkItems = (b.checkpoints || []).map((x) => `<li>${renderRich(x)}</li>`).join("");
 
     bodyEl.innerHTML = `
       <div class="panel-head">
-        <h3 class="briefing-headline">${escapeHtml(b.headline || b.slot_label || "")}</h3>
+        <h3 class="briefing-headline">${renderRich(b.headline || b.slot_label || "")}</h3>
         <span class="badge badge-blue">${escapeHtml(b.model_used || "")}</span>
       </div>
       <div class="radar-box">
         <div class="radar-title">관심 섹터 레이더 (지수 · 반도체 · 광통신 · 삼성전자/하이닉스)</div>
         <div class="radar-grid">
-          <div class="radar-item"><strong>주요 지수 · 매크로</strong>${escapeHtml(radar.indices || "특이사항 없음")}</div>
-          <div class="radar-item"><strong>반도체 메인</strong>${escapeHtml(radar.semiconductors || "특이사항 없음")}</div>
-          <div class="radar-item"><strong>광통신 · AI 네트워킹</strong>${escapeHtml(radar.optical || "특이사항 없음")}</div>
-          <div class="radar-item"><strong>삼성전자 · SK하이닉스</strong>${escapeHtml(radar.kr_semi || "특이사항 없음")}</div>
-          ${radar.market_rotation ? `<div class="radar-item" style="grid-column:1 / -1;"><strong>섹터 로테이션 흐름</strong>${escapeHtml(radar.market_rotation)}</div>` : ""}
+          <div class="radar-item"><strong>주요 지수 · 매크로</strong>${renderRich(radar.indices || "특이사항 없음")}</div>
+          <div class="radar-item"><strong>반도체 메인</strong>${renderRich(radar.semiconductors || "특이사항 없음")}</div>
+          <div class="radar-item"><strong>광통신 · AI 네트워킹</strong>${renderRich(radar.optical || "특이사항 없음")}</div>
+          <div class="radar-item"><strong>삼성전자 · SK하이닉스</strong>${renderRich(radar.kr_semi || "특이사항 없음")}</div>
+          ${radar.market_rotation ? `<div class="radar-item" style="grid-column:1 / -1;"><strong>섹터 로테이션 흐름</strong>${renderRich(radar.market_rotation)}</div>` : ""}
         </div>
       </div>
       <div class="briefing-cols">
@@ -303,7 +307,7 @@
       .map((v) => {
         const pub = v.published_at ? v.published_at.slice(0, 10) : "-";
         const mins = v.duration_sec ? `${Math.round(v.duration_sec / 60)}분` : "";
-        const takeaways = (v.takeaways || []).map((t) => `<li>${escapeHtml(t)}</li>`).join("");
+        const takeaways = (v.takeaways || []).map((t) => `<li>${renderRich(t)}</li>`).join("");
         const tags = (v.mentioned_tickers || []).map((t) => `<span class="tag-chip">${escapeHtml(t)}</span>`).join("");
         const statusBadge =
           v.status === "summarized"
@@ -321,7 +325,7 @@
             <h3 class="yt-title">
               <a href="${escapeHtml(v.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(v.title)}</a>
             </h3>
-            ${v.sector_relevance ? `<div class="yt-relevance">${escapeHtml(v.sector_relevance)}</div>` : ""}
+            ${v.sector_relevance ? `<div class="yt-relevance">${renderRich(v.sector_relevance)}</div>` : ""}
             ${takeaways ? `<ul class="bullet-list">${takeaways}</ul>` : '<p class="meta-text">아직 요약 전입니다.</p>'}
             ${tags ? `<div class="ticker-tags">${tags}</div>` : ""}
           </article>
@@ -382,8 +386,8 @@
                   <span class="${impCls}">${impText}</span>
                   <span class="meta-text">${escapeHtml(src)}${link}</span>
                 </div>
-                <strong>${escapeHtml(it.title || "")}</strong>
-                <p style="margin:4px 0 0;font-size:0.88rem;">${escapeHtml(it.summary || "")}</p>
+                <strong>${renderRich(it.title || "")}</strong>
+                <p style="margin:4px 0 0;font-size:0.88rem;">${renderRich(it.summary || "")}</p>
               </div>
             `;
           })
