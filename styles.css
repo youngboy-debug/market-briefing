@@ -427,7 +427,11 @@ html[data-theme="light"] .topbar {
 }
 
 .marquee-badge {
-  flex: 0 0 auto;
+  flex: 0 0 96px;
+  width: 96px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
   font-size: 0.72rem;
   font-weight: 700;
   color: var(--accent);
