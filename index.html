@@ -26,48 +26,80 @@
   </header>
 
   <main class="container">
-    <!-- 2x2 Core Sector Board -->
+    <!-- 2x3 Core Sector Board (6 panels x 4 visible cards) -->
     <section class="section core-section">
       <div class="section-header">
         <h2>핵심 섹터 보드</h2>
-        <span class="section-sub">국내주식 · 반도체 · 광통신 · AI 전력 인프라 (대장주 순)</span>
+        <span class="section-sub">카드 클릭: 5분봉/일봉 차트 뒤집기 · ‹ › 버튼: 페이지 전환 (대장주 순)</span>
       </div>
-      <div class="sector-grid-2x2">
-        <article class="panel">
+      <div class="sector-grid-2x3">
+        <article class="panel" data-panel="kr_focus">
           <div class="panel-head">
             <h3>국내주식</h3>
-            <span class="badge badge-blue">KRX Core</span>
+            <div class="panel-head-right">
+              <span class="badge badge-blue">KRX 12</span>
+              <div id="pager-kr_focus" class="panel-pager"></div>
+            </div>
           </div>
           <div id="krFocusGrid" class="quote-grid"></div>
         </article>
-        <article class="panel">
+        <article class="panel" data-panel="semiconductors">
           <div class="panel-head">
             <h3>반도체</h3>
-            <span class="badge badge-blue">Global Semi</span>
+            <div class="panel-head-right">
+              <span class="badge badge-blue">SOXL · Global</span>
+              <div id="pager-semiconductors" class="panel-pager"></div>
+            </div>
           </div>
           <div id="semiGrid" class="quote-grid"></div>
         </article>
-        <article class="panel">
+        <article class="panel" data-panel="optical">
           <div class="panel-head">
             <h3>광통신</h3>
-            <span class="badge badge-purple">Optical &amp; AI Networking</span>
+            <div class="panel-head-right">
+              <span class="badge badge-purple">Optical</span>
+              <div id="pager-optical" class="panel-pager"></div>
+            </div>
           </div>
           <div id="opticalGrid" class="quote-grid"></div>
         </article>
-        <article class="panel">
+        <article class="panel" data-panel="ai_power">
           <div class="panel-head">
             <h3>AI 전력 · 인프라</h3>
-            <span class="badge badge-warn">Power &amp; Data Center</span>
+            <div class="panel-head-right">
+              <span class="badge badge-warn">Power · DC</span>
+              <div id="pager-ai_power" class="panel-pager"></div>
+            </div>
           </div>
           <div id="aiPowerGrid" class="quote-grid"></div>
+        </article>
+        <article class="panel" data-panel="bigtech">
+          <div class="panel-head">
+            <h3>빅테크 (M7+@)</h3>
+            <div class="panel-head-right">
+              <span class="badge badge-blue">Mega Cap</span>
+              <div id="pager-bigtech" class="panel-pager"></div>
+            </div>
+          </div>
+          <div id="bigtechGrid" class="quote-grid"></div>
+        </article>
+        <article class="panel" data-panel="weekly_trend">
+          <div class="panel-head">
+            <h3 id="weeklyTrendTitle">주간 추천 · AI 보안·양자</h3>
+            <div class="panel-head-right">
+              <span id="weeklyTrendBadge" class="badge badge-purple">W52 추천</span>
+              <div id="pager-weekly_trend" class="panel-pager"></div>
+            </div>
+          </div>
+          <div id="weeklyTrendGrid" class="quote-grid"></div>
         </article>
       </div>
     </section>
 
     <!-- Bottom Infinite Flowing Ticker Ribbons -->
     <section id="spotlightSection" class="section spotlight-section">
-      <div class="marquee-bar">
-        <span class="marquee-badge">핫 종목 · 빅테크</span>
+      <div class="marquee-bar" title="Reddit · Stocktwits · Yahoo 급등주 실시간 집계">
+        <span class="marquee-badge badge-hot-txt">🔥 HOT</span>
         <div class="marquee-viewport">
           <div id="hotStocksRibbon" class="marquee-track"></div>
         </div>

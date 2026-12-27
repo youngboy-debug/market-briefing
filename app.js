@@ -1,12 +1,33 @@
 (() => {
   const state = {
     data: null,
+    charts: null,
     activeSlot: null,
     ytFilter: "all",
     tgFilter: "전체",
     rotHorizon: "5d",
     searchQuery: "",
+    pages: {
+      kr_focus: 0,
+      semiconductors: 0,
+      optical: 0,
+      ai_power: 0,
+      bigtech: 0,
+      weekly_trend: 0,
+    },
+    flipped: {},
+    chartTf: {},
   };
+
+  const PAGE_SIZE = 4;
+  const PANEL_MAP = [
+    { key: "kr_focus", gridId: "krFocusGrid" },
+    { key: "semiconductors", gridId: "semiGrid" },
+    { key: "optical", gridId: "opticalGrid" },
+    { key: "ai_power", gridId: "aiPowerGrid" },
+    { key: "bigtech", gridId: "bigtechGrid" },
+    { key: "weekly_trend", gridId: "weeklyTrendGrid" },
+  ];
 
   const TG_CATEGORIES = ["전체", "거시·금리", "반도체", "광통신", "미국장", "한국장", "종목·리포트"];
   const ROT_HORIZONS = [
@@ -89,19 +110,22 @@
     const secEl = document.getElementById("spotlightSectorsRibbon");
     const searching = Boolean(state.searchQuery.trim());
 
-    const hotRows = (groups.hot_stocks || []).filter((r) => matchesSearch(`${r.symbol} ${r.name} ${r.tag}`));
-    const hotHtml = hotRows
+    const hotFeed = (state.data?.market?.hot_feed || []).filter((r) =>
+      matchesSearch(`${r.symbol} ${r.name} ${r.source_tag || ""}`)
+    );
+    const hotHtml = hotFeed
       .map(
         (r) => `
         <div class="marquee-item">
-          <span class="ticker-name">${escapeHtml(formatDisplayName(r))}</span>
+          <span class="hot-src">${escapeHtml(r.source_tag || "HOT")}</span>
+          <span class="ticker-name">${escapeHtml(r.symbol)}</span>
           <span class="ticker-price">${formatPrice(r)}</span>
           ${pctBadge(r.change_pct)}
         </div>
       `
       )
       .join("");
-    hotEl.classList.toggle("paused-static", searching || !hotRows.length);
+    hotEl.classList.toggle("paused-static", searching || !hotFeed.length);
     hotEl.innerHTML = searching ? hotHtml : hotHtml + hotHtml;
 
     const usPick = ["CIBR", "XBI", "ITA", "XLC", "XLE", "XLK", "XLF"];
@@ -140,29 +164,185 @@
     return `${name} (${sym})`;
   }
 
-  function renderQuoteGrid(containerId, rows) {
-    const el = document.getElementById(containerId);
-    const filtered = (rows || []).filter((r) => matchesSearch(`${r.symbol} ${r.name} ${r.tag}`));
-    if (!filtered.length) {
-      el.innerHTML = '<div class="empty-state">검색 조건에 맞는 종목이 없습니다.</div>';
+  function isMarketOpen(market) {
+    try {
+      const tz = market === "KR" ? "Asia/Seoul" : "America/New_York";
+      const parts = new Intl.DateTimeFormat("en-US", {
+        timeZone: tz,
+        weekday: "short",
+        hour: "2-digit",
+        minute: "2-digit",
+        hour12: false,
+      }).formatToParts(new Date());
+      const get = (t) => parts.find((p) => p.type === t)?.value || "";
+      const wd = get("weekday");
+      if (wd === "Sat" || wd === "Sun") return false;
+      const mins = Number(get("hour")) * 60 + Number(get("minute"));
+      if (market === "KR") return mins >= 9 * 60 && mins <= 15 * 60 + 30;
+      return mins >= 9 * 60 + 30 && mins <= 16 * 60;
+    } catch {
+      return false;
+    }
+  }
+
+  function renderCandlestickSvg(bars, decimals) {
+    if (!bars || !bars.length) {
+      return '<div class="chart-empty">차트 데이터 대기 중</div>';
+    }
+    const W = 220;
+    const H = 48;
+    const padL = 2;
+    const padR = 36;
+    const padT = 3;
+    const padB = 9;
+    const plotW = W - padL - padR;
+    const plotH = H - padT - padB;
+
+    let minL = Infinity;
+    let maxH = -Infinity;
+    for (const b of bars) {
+      if (b[3] < minL) minL = b[3];
+      if (b[2] > maxH) maxH = b[2];
+    }
+    if (!isFinite(minL) || !isFinite(maxH) || maxH <= minL) {
+      maxH = minL + 1;
+    }
+
+    const yOf = (v) => padT + ((maxH - v) / (maxH - minL)) * plotH;
+    const n = bars.length;
+    const step = plotW / Math.max(n, 1);
+    const bodyW = Math.max(1.6, Math.min(5.5, step * 0.65));
+
+    const candles = bars
+      .map((b, i) => {
+        const [, o, h, l, c] = b;
+        const cx = padL + i * step + step / 2;
+        const color = c >= o ? "#ef5350" : "#42a5f5";
+        const yH = yOf(h);
+        const yL = yOf(l);
+        const yTop = yOf(Math.max(o, c));
+        const yBot = yOf(Math.min(o, c));
+        const bh = Math.max(1.2, yBot - yTop);
+        return (
+          `<line x1="${cx.toFixed(1)}" y1="${yH.toFixed(1)}" x2="${cx.toFixed(1)}" y2="${yL.toFixed(1)}" stroke="${color}" stroke-width="1"/>` +
+          `<rect x="${(cx - bodyW / 2).toFixed(1)}" y="${yTop.toFixed(1)}" width="${bodyW.toFixed(1)}" height="${bh.toFixed(1)}" fill="${color}"/>`
+        );
+      })
+      .join("");
+
+    const dec = Number.isInteger(decimals) ? decimals : 2;
+    const fmt = (v) => Number(v).toLocaleString("en-US", { maximumFractionDigits: dec });
+    const firstT = escapeHtml(bars[0][0]);
+    const lastT = escapeHtml(bars[bars.length - 1][0]);
+
+    return `
+      <svg viewBox="0 0 ${W} ${H}" preserveAspectRatio="none" aria-hidden="true">
+        <line x1="${padL}" y1="${padT}" x2="${padL + plotW}" y2="${padT}" stroke="rgba(147,164,188,0.18)" stroke-dasharray="2,2"/>
+        <line x1="${padL}" y1="${padT + plotH}" x2="${padL + plotW}" y2="${padT + plotH}" stroke="rgba(147,164,188,0.18)" stroke-dasharray="2,2"/>
+        ${candles}
+        <text x="${W - 1}" y="${padT + 6}" text-anchor="end" fill="#93a4bc" font-size="6.5">${fmt(maxH)}</text>
+        <text x="${W - 1}" y="${padT + plotH}" text-anchor="end" fill="#93a4bc" font-size="6.5">${fmt(minL)}</text>
+        <text x="${padL}" y="${H - 1}" text-anchor="start" fill="#93a4bc" font-size="6">${firstT}</text>
+        <text x="${padL + plotW}" y="${H - 1}" text-anchor="end" fill="#93a4bc" font-size="6">${lastT}</text>
+      </svg>
+    `;
+  }
+
+  function renderPanel(panelKey, gridId) {
+    const el = document.getElementById(gridId);
+    const pagerEl = document.getElementById(`pager-${panelKey}`);
+    const rows = (state.data?.market?.groups?.[panelKey] || []).filter((r) =>
+      matchesSearch(`${r.symbol} ${r.name} ${r.tag}`)
+    );
+
+    if (!rows.length) {
+      el.innerHTML = '<div class="empty-state">조건에 맞는 종목이 없습니다.</div>';
+      if (pagerEl) pagerEl.innerHTML = "";
       return;
     }
-    el.innerHTML = filtered
-      .map(
-        (r) => `
-        <div class="quote-card">
-          <div class="quote-top">
-            <span class="quote-name">${escapeHtml(formatDisplayName(r))}</span>
+
+    const totalPages = Math.max(1, Math.ceil(rows.length / PAGE_SIZE));
+    const curPage = Math.min(state.pages[panelKey] || 0, totalPages - 1);
+    state.pages[panelKey] = curPage;
+    const pageRows = rows.slice(curPage * PAGE_SIZE, (curPage + 1) * PAGE_SIZE);
+
+    if (pagerEl) {
+      if (totalPages > 1) {
+        pagerEl.innerHTML = `
+          <button class="pager-btn" data-dir="-1" type="button" ${curPage === 0 ? "disabled" : ""} aria-label="이전">‹</button>
+          <span class="pager-info">${curPage + 1}/${totalPages}</span>
+          <button class="pager-btn" data-dir="1" type="button" ${curPage >= totalPages - 1 ? "disabled" : ""} aria-label="다음">›</button>
+        `;
+        pagerEl.querySelectorAll(".pager-btn").forEach((btn) => {
+          btn.addEventListener("click", (e) => {
+            e.stopPropagation();
+            const dir = Number(btn.dataset.dir);
+            state.pages[panelKey] = Math.max(0, Math.min(totalPages - 1, curPage + dir));
+            renderPanel(panelKey, gridId);
+          });
+        });
+      } else {
+        pagerEl.innerHTML = "";
+      }
+    }
+
+    el.innerHTML = pageRows
+      .map((r) => {
+        const sym = r.symbol;
+        const isFlipped = Boolean(state.flipped[sym]);
+        const cEntry = state.charts?.symbols?.[sym];
+        const defaultTf = isMarketOpen(r.market) && cEntry?.["5m"]?.length ? "5m" : "1d";
+        const tf = state.chartTf[sym] || defaultTf;
+        const bars = cEntry?.[tf]?.length ? cEntry[tf] : cEntry?.["1d"] || [];
+        const activeTf = cEntry?.[tf]?.length ? tf : "1d";
+
+        return `
+          <div class="flip-card ${isFlipped ? "flipped" : ""}" data-sym="${escapeHtml(sym)}" data-panel="${escapeHtml(panelKey)}">
+            <div class="flip-inner">
+              <div class="flip-front">
+                <div class="quote-top">
+                  <span class="quote-name">${escapeHtml(formatDisplayName(r))}</span>
+                </div>
+                <div class="quote-sym">${escapeHtml(r.tag || "")}</div>
+                <div class="quote-bottom">
+                  <span class="quote-price">${formatPrice(r)}</span>
+                  ${pctBadge(r.change_pct)}
+                </div>
+              </div>
+              <div class="flip-back">
+                <div class="chart-back-head">
+                  <span class="chart-back-title">${escapeHtml(r.name)} ${pctBadge(r.change_pct)}</span>
+                  <span class="chart-tf-group">
+                    <button class="tf-btn ${activeTf === "5m" ? "active" : ""}" data-tf="5m" type="button">5분</button>
+                    <button class="tf-btn ${activeTf === "1d" ? "active" : ""}" data-tf="1d" type="button">일봉</button>
+                  </span>
+                </div>
+                <div class="chart-svg-wrap">
+                  ${renderCandlestickSvg(bars, r.decimals)}
+                </div>
+              </div>
+            </div>
           </div>
-          <div class="quote-sym">${escapeHtml(r.tag || "")}</div>
-          <div class="quote-bottom">
-            <span class="quote-price">${formatPrice(r)}</span>
-            ${pctBadge(r.change_pct)}
-          </div>
-        </div>
-      `
-      )
+        `;
+      })
       .join("");
+
+    el.querySelectorAll(".flip-card").forEach((card) => {
+      card.addEventListener("click", () => {
+        const sym = card.dataset.sym;
+        state.flipped[sym] = !state.flipped[sym];
+        card.classList.toggle("flipped", state.flipped[sym]);
+      });
+      card.querySelectorAll(".tf-btn").forEach((btn) => {
+        btn.addEventListener("click", (e) => {
+          e.stopPropagation();
+          const sym = card.dataset.sym;
+          state.chartTf[sym] = btn.dataset.tf;
+          state.flipped[sym] = true;
+          renderPanel(panelKey, gridId);
+        });
+      });
+    });
   }
 
   function renderRotationPanel(rows, summaryId, barsId, field) {
@@ -469,11 +649,18 @@
     if (!state.data) return;
     document.getElementById("updatedMeta").textContent =
       `업데이트: ${state.data.updated_at_et || "-"} / ${state.data.updated_at_kst || "-"}`;
+    const wMeta = state.data?.market?.weekly_trend_meta;
+    if (wMeta && wMeta.title) {
+      const tEl = document.getElementById("weeklyTrendTitle");
+      const bEl = document.getElementById("weeklyTrendBadge");
+      if (tEl) tEl.textContent = `주간 추천 · ${wMeta.title}`;
+      if (bEl && wMeta.week) bEl.textContent = `${wMeta.week.slice(-3)} 추천`;
+    }
+
     renderTickerStrip();
-    renderQuoteGrid("krFocusGrid", state.data?.market?.groups?.kr_focus || []);
-    renderQuoteGrid("semiGrid", state.data?.market?.groups?.semiconductors || []);
-    renderQuoteGrid("opticalGrid", state.data?.market?.groups?.optical || []);
-    renderQuoteGrid("aiPowerGrid", state.data?.market?.groups?.ai_power || []);
+    for (const p of PANEL_MAP) {
+      renderPanel(p.key, p.gridId);
+    }
     renderSpotlights();
     renderSectorRotation();
     renderBriefing();
@@ -530,6 +717,45 @@
       document.getElementById("briefingBody").innerHTML =
         `<div class="empty-state">데이터를 불러오지 못했습니다: ${escapeHtml(err.message)}</div>`;
     }
+
+    // Bind mouse-wheel pagination on each 2x3 panel
+    let wheelLock = 0;
+    document.querySelectorAll(".sector-grid-2x3 .panel[data-panel]").forEach((panel) => {
+      panel.addEventListener(
+        "wheel",
+        (e) => {
+          const pkey = panel.dataset.panel;
+          const rows = state.data?.market?.groups?.[pkey] || [];
+          const totalPages = Math.max(1, Math.ceil(rows.length / PAGE_SIZE));
+          if (totalPages <= 1) return;
+          const now = Date.now();
+          if (now - wheelLock < 220) return;
+          wheelLock = now;
+          e.preventDefault();
+          const cur = state.pages[pkey] || 0;
+          const next = e.deltaY > 0 ? Math.min(totalPages - 1, cur + 1) : Math.max(0, cur - 1);
+          if (next !== cur) {
+            state.pages[pkey] = next;
+            const entry = PANEL_MAP.find((p) => p.key === pkey);
+            if (entry) renderPanel(pkey, entry.gridId);
+          }
+        },
+        { passive: false }
+      );
+    });
+
+    // Lazy-load OHLC charts.json for instant 3D card flip candlestick charts
+    fetch(`./data/charts.json?t=${Date.now()}`)
+      .then((r) => (r.ok ? r.json() : null))
+      .then((c) => {
+        if (c) {
+          state.charts = c;
+          for (const p of PANEL_MAP) {
+            renderPanel(p.key, p.gridId);
+          }
+        }
+      })
+      .catch(() => {});
   }
 
   init();

@@ -1,6 +1,6 @@
 {
-  "updated_at_et": "2026-12-27 17:34 EST",
-  "updated_at_kst": "2026-12-28 07:34 KST",
+  "updated_at_et": "2026-12-27 17:49 EST",
+  "updated_at_kst": "2026-12-28 07:49 KST",
   "dashboard_url": "https://youngboy-debug.github.io/market-briefing/",
   "indices": [
     {
@@ -41,9 +41,9 @@
     {
       "symbol": "KRW=X",
       "name": "USD/KRW",
-      "price": 1332.8,
-      "change_pct": -0.02,
-      "change_5d_pct": -0.45
+      "price": 1333.2,
+      "change_pct": 0.01,
+      "change_5d_pct": -0.42
     }
   ],
   "watchlist": [
@@ -190,5 +190,67 @@
     "미국 증시 **S&P 500** 7,430.93(+0.72%), **NASDAQ** 25,187.15(+0.63%) 반등, **VIX** 14.82(-5.48%) 안정화",
     "한국 증시 **KOSPI** 5,246.43(+0.37%) 상승, **삼성전자** 183,700원(+1.72%) 반등 vs **SK하이닉스** 1,178,000원(-0.08%) 보합",
     "단기 숨고르기 속 **PHLX 반도체**(-0.88%)·**광통신** 동반 조정, 2027년 핵심 변수로 **연준 금리**·**미중 반도체 통제**·**ASIC 확산** 부각"
+  ],
+  "hot_top6": [
+    {
+      "symbol": "AGLT",
+      "name": "Agility Robotics, In",
+      "price": 17.86,
+      "change_pct": 22.83,
+      "mentions": null,
+      "source_tag": "급등",
+      "currency": "USD",
+      "decimals": 2
+    },
+    {
+      "symbol": "MAAS",
+      "name": "Maase Inc.",
+      "price": 24.3,
+      "change_pct": 18.94,
+      "mentions": null,
+      "source_tag": "급등",
+      "currency": "USD",
+      "decimals": 2
+    },
+    {
+      "symbol": "LYCA",
+      "name": "Lycia Therapeutics, ",
+      "price": 46.81,
+      "change_pct": 10.19,
+      "mentions": null,
+      "source_tag": "급등",
+      "currency": "USD",
+      "decimals": 2
+    },
+    {
+      "symbol": "ONDS",
+      "name": "Ondas Inc",
+      "price": 5.17,
+      "change_pct": 10.0,
+      "mentions": null,
+      "source_tag": "급등",
+      "currency": "USD",
+      "decimals": 2
+    },
+    {
+      "symbol": "GLXY",
+      "name": "Galaxy Digital Inc.",
+      "price": 10.7,
+      "change_pct": 8.85,
+      "mentions": null,
+      "source_tag": "급등",
+      "currency": "USD",
+      "decimals": 2
+    },
+    {
+      "symbol": "IREN",
+      "name": "IREN LIMITED",
+      "price": 13.74,
+      "change_pct": 8.62,
+      "mentions": null,
+      "source_tag": "급등",
+      "currency": "USD",
+      "decimals": 2
+    }
   ]
 }
