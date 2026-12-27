@@ -4,10 +4,16 @@
     activeSlot: null,
     ytFilter: "all",
     tgFilter: "전체",
+    rotHorizon: "5d",
     searchQuery: "",
   };
 
   const TG_CATEGORIES = ["전체", "거시·금리", "반도체", "광통신", "미국장", "한국장", "종목·리포트"];
+  const ROT_HORIZONS = [
+    { key: "1d", field: "change_pct", label: "1일 (1D)" },
+    { key: "5d", field: "change_5d_pct", label: "1주 (5D)" },
+    { key: "20d", field: "change_20d_pct", label: "1개월 (1M)" },
+  ];
 
   function escapeHtml(str) {
     return String(str ?? "")
@@ -87,6 +93,88 @@
       .join("");
   }
 
+  function renderRotationPanel(rows, summaryId, barsId, field) {
+    const summaryEl = document.getElementById(summaryId);
+    const barsEl = document.getElementById(barsId);
+    const valid = (rows || []).filter((r) => r[field] !== null && r[field] !== undefined);
+    if (!valid.length) {
+      summaryEl.innerHTML = "";
+      barsEl.innerHTML = '<div class="empty-state">섹터 로테이션 데이터를 수집 중입니다.</div>';
+      return;
+    }
+
+    const sortedDesc = [...valid].sort((a, b) => Number(b[field]) - Number(a[field]));
+    const leaders = sortedDesc.slice(0, 3);
+    const laggards = [...sortedDesc].reverse().slice(0, 3);
+
+    const chipHtml = (list, cls) =>
+      list
+        .map((r) => {
+          const val = Number(r[field]);
+          const sign = val > 0 ? "+" : "";
+          return `<span class="rot-chip ${cls}">${escapeHtml(r.name)} ${sign}${val.toFixed(1)}%</span>`;
+        })
+        .join("");
+
+    summaryEl.innerHTML = `
+      <div class="rot-box">
+        <div class="rot-box-title up">▲ 상승 주도 TOP 3</div>
+        <div class="rot-chips">${chipHtml(leaders, "up")}</div>
+      </div>
+      <div class="rot-box">
+        <div class="rot-box-title down">▼ 하락·부진 하위 3</div>
+        <div class="rot-chips">${chipHtml(laggards, "down")}</div>
+      </div>
+    `;
+
+    const filtered = sortedDesc.filter((r) => matchesSearch(`${r.symbol} ${r.name} ${r.tag}`));
+    const maxAbs = Math.max(...filtered.map((r) => Math.abs(Number(r[field]))), 1);
+
+    barsEl.innerHTML = filtered
+      .map((r) => {
+        const val = Number(r[field]);
+        const cls = val > 0 ? "up" : val < 0 ? "down" : "flat";
+        const width = Math.min(100, Math.max(4, (Math.abs(val) / maxAbs) * 100));
+        const sign = val > 0 ? "+" : "";
+        return `
+          <div class="rot-row">
+            <div class="rot-label">
+              <strong>${escapeHtml(r.name)}</strong>
+              <span>${escapeHtml(r.symbol)}</span>
+            </div>
+            <div class="rot-track">
+              <div class="rot-fill ${cls}" style="width:${width.toFixed(1)}%"></div>
+            </div>
+            <div class="rot-val ${cls}">${sign}${val.toFixed(2)}%</div>
+          </div>
+        `;
+      })
+      .join("");
+  }
+
+  function renderSectorRotation() {
+    const pillsEl = document.getElementById("rotationHorizonPills");
+    pillsEl.innerHTML = ROT_HORIZONS.map(
+      (h) => `
+        <button class="pill ${state.rotHorizon === h.key ? "active" : ""}" data-h="${escapeHtml(h.key)}" type="button">
+          ${escapeHtml(h.label)}
+        </button>
+      `
+    ).join("");
+
+    pillsEl.querySelectorAll(".pill").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        state.rotHorizon = btn.dataset.h;
+        renderSectorRotation();
+      });
+    });
+
+    const active = ROT_HORIZONS.find((h) => h.key === state.rotHorizon) || ROT_HORIZONS[1];
+    const groups = state.data?.market?.groups || {};
+    renderRotationPanel(groups.us_sectors || [], "usRotationSummary", "usRotationBars", active.field);
+    renderRotationPanel(groups.kr_sectors || [], "krRotationSummary", "krRotationBars", active.field);
+  }
+
   function renderBriefing() {
     const slotsMeta = state.data?.slots_meta || [];
     const briefings = state.data?.briefings || {};
@@ -150,6 +238,7 @@
           <div class="radar-item"><strong>반도체 메인</strong>${escapeHtml(radar.semiconductors || "특이사항 없음")}</div>
           <div class="radar-item"><strong>광통신 · AI 네트워킹</strong>${escapeHtml(radar.optical || "특이사항 없음")}</div>
           <div class="radar-item"><strong>삼성전자 · SK하이닉스</strong>${escapeHtml(radar.kr_semi || "특이사항 없음")}</div>
+          ${radar.market_rotation ? `<div class="radar-item" style="grid-column:1 / -1;"><strong>섹터 로테이션 흐름</strong>${escapeHtml(radar.market_rotation)}</div>` : ""}
         </div>
       </div>
       <div class="briefing-cols">
@@ -311,6 +400,7 @@
     renderTickerStrip();
     renderQuoteGrid("semiGrid", state.data?.market?.groups?.semiconductors || []);
     renderQuoteGrid("opticalGrid", state.data?.market?.groups?.optical || []);
+    renderSectorRotation();
     renderBriefing();
     renderYouTube();
     renderTelegram();
