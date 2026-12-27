@@ -412,6 +412,7 @@
     renderTickerStrip();
     renderQuoteGrid("semiGrid", state.data?.market?.groups?.semiconductors || []);
     renderQuoteGrid("opticalGrid", state.data?.market?.groups?.optical || []);
+    renderQuoteGrid("aiPowerGrid", state.data?.market?.groups?.ai_power || []);
     renderSectorRotation();
     renderBriefing();
     renderYouTube();
@@ -428,6 +429,12 @@
   }
 
   async function init() {
+    const params = new URLSearchParams(window.location.search);
+    if (params.get("mode") === "wallpaper") {
+      document.body.classList.add("wallpaper-mode");
+      setInterval(() => loadDay("latest").catch(console.error), 600000);
+    }
+
     try {
       const archRes = await fetch(`./data/archive_index.json?t=${Date.now()}`);
       if (archRes.ok) {

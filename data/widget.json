@@ -1,0 +1,194 @@
+{
+  "updated_at_et": "2026-12-27 16:54 EST",
+  "updated_at_kst": "2026-12-28 06:54 KST",
+  "dashboard_url": "https://youngboy-debug.github.io/market-briefing/",
+  "indices": [
+    {
+      "symbol": "^KS11",
+      "name": "KOSPI",
+      "price": 5246.43,
+      "change_pct": 0.37,
+      "change_5d_pct": 1.8
+    },
+    {
+      "symbol": "^KQ11",
+      "name": "KOSDAQ",
+      "price": 737.23,
+      "change_pct": -0.69,
+      "change_5d_pct": -0.84
+    },
+    {
+      "symbol": "^GSPC",
+      "name": "S&P 500",
+      "price": 7430.93,
+      "change_pct": 0.72,
+      "change_5d_pct": 3.26
+    },
+    {
+      "symbol": "^IXIC",
+      "name": "NASDAQ",
+      "price": 25187.15,
+      "change_pct": 0.63,
+      "change_5d_pct": 3.14
+    },
+    {
+      "symbol": "^VIX",
+      "name": "VIX",
+      "price": 14.82,
+      "change_pct": -5.48,
+      "change_5d_pct": -27.28
+    },
+    {
+      "symbol": "KRW=X",
+      "name": "USD/KRW",
+      "price": 1332.8,
+      "change_pct": -0.02,
+      "change_5d_pct": -0.45
+    }
+  ],
+  "watchlist": [
+    {
+      "symbol": "LITE",
+      "name": "루멘텀",
+      "price": 632.33,
+      "change_pct": -1.81,
+      "change_5d_pct": -9.59
+    },
+    {
+      "symbol": "AAOI",
+      "name": "어플라이드 옵토",
+      "price": 32.19,
+      "change_pct": -0.65,
+      "change_5d_pct": -13.56
+    },
+    {
+      "symbol": "MRVL",
+      "name": "마벨 테크놀로지",
+      "price": 160.61,
+      "change_pct": -2.13,
+      "change_5d_pct": -9.1
+    },
+    {
+      "symbol": "SOXX",
+      "name": "SOXX",
+      "price": 141.76,
+      "change_pct": -1.03,
+      "change_5d_pct": -4.72
+    },
+    {
+      "symbol": "HUT",
+      "name": "허트 8",
+      "price": 58.9,
+      "change_pct": 0.0,
+      "change_5d_pct": -1.9
+    },
+    {
+      "symbol": "CBRS",
+      "name": "세레브라스",
+      "price": 131.31,
+      "change_pct": -0.05,
+      "change_5d_pct": -7.2
+    },
+    {
+      "symbol": "005930.KS",
+      "name": "삼성전자",
+      "price": 183700.0,
+      "change_pct": 1.72,
+      "change_5d_pct": 2.63
+    },
+    {
+      "symbol": "000660.KS",
+      "name": "SK하이닉스",
+      "price": 1178000.0,
+      "change_pct": -0.08,
+      "change_5d_pct": -3.76
+    },
+    {
+      "symbol": "062040.KS",
+      "name": "산일전기",
+      "price": 136800.0,
+      "change_pct": -1.01,
+      "change_5d_pct": -3.18
+    }
+  ],
+  "sector_rotation_5d": {
+    "us": {
+      "leaders": [
+        {
+          "symbol": "XLC",
+          "name": "커뮤니케이션",
+          "pct": 6.22
+        },
+        {
+          "symbol": "ITA",
+          "name": "방산·우주",
+          "pct": 6.08
+        },
+        {
+          "symbol": "XLE",
+          "name": "에너지",
+          "pct": 5.78
+        }
+      ],
+      "laggards": [
+        {
+          "symbol": "XBI",
+          "name": "바이오",
+          "pct": -2.11
+        },
+        {
+          "symbol": "XLP",
+          "name": "필수소비재",
+          "pct": 1.12
+        },
+        {
+          "symbol": "XLK",
+          "name": "기술·IT",
+          "pct": 1.26
+        }
+      ]
+    },
+    "kr": {
+      "leaders": [
+        {
+          "symbol": "091180.KS",
+          "name": "자동차",
+          "pct": 12.63
+        },
+        {
+          "symbol": "449450.KS",
+          "name": "방산",
+          "pct": 9.26
+        },
+        {
+          "symbol": "117700.KS",
+          "name": "건설",
+          "pct": 7.15
+        }
+      ],
+      "laggards": [
+        {
+          "symbol": "305720.KS",
+          "name": "2차전지",
+          "pct": -4.72
+        },
+        {
+          "symbol": "091160.KS",
+          "name": "반도체",
+          "pct": -4.0
+        },
+        {
+          "symbol": "139260.KS",
+          "name": "IT",
+          "pct": -0.5
+        }
+      ]
+    }
+  },
+  "headline": "연말 산타랠리 속 지수 반등, 반도체 혼조 속 삼성전자 강세와 광통신 동반 숨고르기",
+  "executive_summary": [
+    "미국 증시는 S&P 500 7,430.93(+0.72%), 나스닥 25,187.15(+0.63%)로 반등했고 VIX는 14.82(-5.48%)까지 안정됐으나, 필라델피아 반도체 지수(-0.88%)와 광통신 종목군은 단기 숨고르기를 보였습니다.",
+    "한국 증시는 KOSPI 5,246.43(+0.37%), KOSDAQ 737.23(-0.69%)로 마감했으며, 삼성전자가 183,700원(+1.72%)으로 반등한 반면 SK하이닉스는 1,178,000원(-0.08%) 보합권에 머물렀습니다.",
+    "위폴, 알상무, 머니코믹스 방송 모두 2027년 핵심 변수로 연준 금리 경로와 달러, 미중 반도체 수출통제 대 희토류 보복 리스크, GPU에서 ASIC 및 AI 에이전트로의 주도권 확산을 지목했습니다."
+  ]
+}

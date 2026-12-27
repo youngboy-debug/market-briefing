@@ -1,8 +1,8 @@
 {
   "active_date_et": "2026-12-27",
-  "updated_at_utc": "2026-12-27T21:34:10Z",
-  "updated_at_et": "2026-12-27 16:34 EST",
-  "updated_at_kst": "2026-12-28 06:34 KST",
+  "updated_at_utc": "2026-12-27T21:54:05Z",
+  "updated_at_et": "2026-12-27 16:54 EST",
+  "updated_at_kst": "2026-12-28 06:54 KST",
   "slots_meta": [
     {
       "key": "morning",
@@ -62,9 +62,9 @@
     ]
   },
   "market": {
-    "captured_at_utc": "2026-12-27T21:34:04Z",
-    "captured_at_et": "2026-12-27 16:34 EST",
-    "captured_at_kst": "2026-12-28 06:34 KST",
+    "captured_at_utc": "2026-12-27T21:53:40Z",
+    "captured_at_et": "2026-12-27 16:53 EST",
+    "captured_at_kst": "2026-12-28 06:53 KST",
     "slot_key": "morning",
     "groups": {
       "indices_macro": [
@@ -295,6 +295,38 @@
           "as_of": "2026-12-24"
         },
         {
+          "symbol": "MRVL",
+          "name": "마벨 테크놀로지",
+          "market": "US",
+          "tag": "커스텀 ASIC/광네트워킹",
+          "unit": "",
+          "decimals": 2,
+          "currency": "USD",
+          "price": 160.61,
+          "prev_close": 164.1,
+          "change": -3.49,
+          "change_pct": -2.13,
+          "change_5d_pct": -9.1,
+          "change_20d_pct": 22.67,
+          "as_of": "2026-12-24"
+        },
+        {
+          "symbol": "CBRS",
+          "name": "세레브라스",
+          "market": "US",
+          "tag": "AI 추론 반도체",
+          "unit": "",
+          "decimals": 2,
+          "currency": "USD",
+          "price": 131.31,
+          "prev_close": 131.37,
+          "change": -0.06,
+          "change_pct": -0.05,
+          "change_5d_pct": -7.2,
+          "change_20d_pct": 46.42,
+          "as_of": "2026-12-24"
+        },
+        {
           "symbol": "MU",
           "name": "마이크론",
           "market": "US",
@@ -502,6 +534,72 @@
           "change_pct": -2.15,
           "change_5d_pct": -12.93,
           "change_20d_pct": 8.78,
+          "as_of": "2026-12-24"
+        }
+      ],
+      "ai_power": [
+        {
+          "symbol": "HUT",
+          "name": "허트 8",
+          "market": "US",
+          "tag": "AI 데이터센터 전력",
+          "unit": "",
+          "decimals": 2,
+          "currency": "USD",
+          "price": 58.9,
+          "prev_close": 58.9,
+          "change": 0.0,
+          "change_pct": 0.0,
+          "change_5d_pct": -1.9,
+          "change_20d_pct": 20.62,
+          "as_of": "2026-12-24"
+        },
+        {
+          "symbol": "062040.KS",
+          "name": "산일전기",
+          "market": "KR",
+          "tag": "변압기·전력기기",
+          "unit": "",
+          "decimals": 0,
+          "currency": "KRW",
+          "price": 136800.0,
+          "prev_close": 138200.0,
+          "change": -1400.0,
+          "change_pct": -1.01,
+          "change_5d_pct": -3.18,
+          "change_20d_pct": 44.46,
+          "as_of": "2026-12-24"
+        },
+        {
+          "symbol": "VRT",
+          "name": "버티브",
+          "market": "US",
+          "tag": "데이터센터 냉각·전력",
+          "unit": "",
+          "decimals": 2,
+          "currency": "USD",
+          "price": 185.55,
+          "prev_close": 187.0,
+          "change": -1.45,
+          "change_pct": -0.78,
+          "change_5d_pct": -2.51,
+          "change_20d_pct": 7.03,
+          "as_of": "2026-12-24"
+        },
+        {
+          "symbol": "CEG",
+          "name": "콘스텔레이션 에너지",
+          "market": "US",
+          "tag": "원전·전력",
+          "unit": "",
+          "decimals": 2,
+          "currency": "USD",
+          "price": 280.65,
+          "prev_close": 281.66,
+          "change": -1.005,
+          "change_pct": -0.36,
+          "change_5d_pct": 4.71,
+          "change_20d_pct": 19.29,
           "as_of": "2026-12-24"
         }
       ],
@@ -1239,28 +1337,9 @@
             "시프트업"
           ],
           "sector_relevance": "연말 국내 반도체 수급 정체와 AI 모델의 반도체 설계·보안 기업용 고가 판매 트렌드를 소개했습니다."
-        },
-        {
-          "video_id": "-KqwFwIWnSA",
-          "channel_key": "wepoll",
-          "channel_name": "위폴 WePoll",
-          "title": "[아마일보] 2027년 정책, 나에게 이득은? | 초고가 아파트 배달 갑질 논란 | 선택적 모병제는 필요한 정책일까",
-          "url": "https://www.youtube.com/watch?v=-KqwFwIWnSA",
-          "published_at": "2026-12-23T02:49:21Z",
-          "takeaways": [
-            "2027년 경제정책방향 중 자본시장 개편안으로 의무공개매수제, 코스닥 체질개선 및 부실기업 퇴출, 대표지수 ETF 검토, BDC 배당 분리과세가 소개됐습니다.",
-            "국내 주식 50% 이상 편입을 조건으로 하는 우리아이 자립펀드 등 장기 국내 증시 유입 정책을 점검했습니다.",
-            "정책 방향이 코스닥 혁신기업에 맞춰져 있어 소부장, 바이오, 이차전지, 로봇, 우주항공 섹터의 관심 확대 가능성을 언급했습니다."
-          ],
-          "mentioned_tickers": [
-            "KOSDAQ",
-            "리가켐바이오",
-            "에이비엘바이오"
-          ],
-          "sector_relevance": "코스닥 체질개선 및 소부장 정책 수혜 가능성을 정리했습니다(광통신 직접 언급 없음)."
         }
       ],
-      "generated_at_utc": "2026-12-27T21:34:09Z",
+      "generated_at_utc": "2026-12-27T21:54:05Z",
       "model_used": "agy-initial-test"
     }
   },
@@ -1355,27 +1434,6 @@
         "시프트업"
       ],
       "sector_relevance": "연말 국내 반도체 수급 정체와 AI 모델의 반도체 설계·보안 기업용 고가 판매 트렌드를 소개했습니다."
-    },
-    {
-      "video_id": "-KqwFwIWnSA",
-      "channel_key": "wepoll",
-      "channel_name": "위폴 WePoll",
-      "title": "[아마일보] 2027년 정책, 나에게 이득은? | 초고가 아파트 배달 갑질 논란 | 선택적 모병제는 필요한 정책일까",
-      "url": "https://www.youtube.com/watch?v=-KqwFwIWnSA",
-      "published_at": "2026-12-23T02:49:21Z",
-      "duration_sec": 3425,
-      "status": "summarized",
-      "takeaways": [
-        "2027년 경제정책방향 중 자본시장 개편안으로 의무공개매수제, 코스닥 체질개선 및 부실기업 퇴출, 대표지수 ETF 검토, BDC 배당 분리과세가 소개됐습니다.",
-        "국내 주식 50% 이상 편입을 조건으로 하는 우리아이 자립펀드 등 장기 국내 증시 유입 정책을 점검했습니다.",
-        "정책 방향이 코스닥 혁신기업에 맞춰져 있어 소부장, 바이오, 이차전지, 로봇, 우주항공 섹터의 관심 확대 가능성을 언급했습니다."
-      ],
-      "mentioned_tickers": [
-        "KOSDAQ",
-        "리가켐바이오",
-        "에이비엘바이오"
-      ],
-      "sector_relevance": "코스닥 체질개선 및 소부장 정책 수혜 가능성을 정리했습니다(광통신 직접 언급 없음)."
     },
     {
       "video_id": "sXXDICyHqDo",

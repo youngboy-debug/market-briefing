@@ -217,6 +217,18 @@ html[data-theme="light"] .topbar {
   gap: 14px;
 }
 
+.sector-grid-3 {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+}
+
+@media (max-width: 1180px) {
+  .sector-grid-3 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
 .panel {
   background: var(--surface);
   border: 1px solid var(--border);
@@ -619,8 +631,27 @@ html[data-theme="light"] .topbar {
   border-top: 1px solid var(--border);
 }
 
+body.wallpaper-mode .topbar-controls,
+body.wallpaper-mode .footer {
+  display: none;
+}
+
+body.wallpaper-mode .container {
+  max-width: 1600px;
+  padding: 12px 18px 18px;
+}
+
+body.wallpaper-mode .section {
+  margin-bottom: 16px;
+}
+
+body.wallpaper-mode .panel {
+  padding: 12px;
+}
+
 @media (max-width: 900px) {
   .sector-grid,
+  .sector-grid-3,
   .radar-grid,
   .briefing-cols {
     grid-template-columns: 1fr;
