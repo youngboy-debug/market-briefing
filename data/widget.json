@@ -1,6 +1,6 @@
 {
-  "updated_at_et": "2026-12-27 17:16 EST",
-  "updated_at_kst": "2026-12-28 07:16 KST",
+  "updated_at_et": "2026-12-27 17:26 EST",
+  "updated_at_kst": "2026-12-28 07:26 KST",
   "dashboard_url": "https://youngboy-debug.github.io/market-briefing/",
   "indices": [
     {
@@ -115,6 +115,11 @@
     "us": {
       "leaders": [
         {
+          "symbol": "CIBR",
+          "name": "사이버보안",
+          "pct": 6.81
+        },
+        {
           "symbol": "XLC",
           "name": "커뮤니케이션",
           "pct": 6.22
@@ -123,11 +128,6 @@
           "symbol": "ITA",
           "name": "방산·우주",
           "pct": 6.08
-        },
-        {
-          "symbol": "XLE",
-          "name": "에너지",
-          "pct": 5.78
         }
       ],
       "laggards": [

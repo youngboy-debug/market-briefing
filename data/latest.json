@@ -1,8 +1,8 @@
 {
   "active_date_et": "2026-12-27",
-  "updated_at_utc": "2026-12-27T22:16:50Z",
-  "updated_at_et": "2026-12-27 17:16 EST",
-  "updated_at_kst": "2026-12-28 07:16 KST",
+  "updated_at_utc": "2026-12-27T22:26:13Z",
+  "updated_at_et": "2026-12-27 17:26 EST",
+  "updated_at_kst": "2026-12-28 07:26 KST",
   "slots_meta": [
     {
       "key": "morning",
@@ -62,9 +62,9 @@
     ]
   },
   "market": {
-    "captured_at_utc": "2026-12-27T21:56:10Z",
-    "captured_at_et": "2026-12-27 16:56 EST",
-    "captured_at_kst": "2026-12-28 06:56 KST",
+    "captured_at_utc": "2026-12-27T22:26:06Z",
+    "captured_at_et": "2026-12-27 17:26 EST",
+    "captured_at_kst": "2026-12-28 07:26 KST",
     "slot_key": "morning",
     "groups": {
       "indices_macro": [
@@ -213,6 +213,72 @@
           "as_of": "2026-12-27"
         }
       ],
+      "kr_focus": [
+        {
+          "symbol": "005930.KS",
+          "name": "삼성전자",
+          "market": "KR",
+          "tag": "반도체 핵심",
+          "unit": "",
+          "decimals": 0,
+          "currency": "KRW",
+          "price": 183700.0,
+          "prev_close": 180600.0,
+          "change": 3100.0,
+          "change_pct": 1.72,
+          "change_5d_pct": 2.63,
+          "change_20d_pct": 7.24,
+          "as_of": "2026-12-24"
+        },
+        {
+          "symbol": "000660.KS",
+          "name": "SK하이닉스",
+          "market": "KR",
+          "tag": "HBM·메모리",
+          "unit": "",
+          "decimals": 0,
+          "currency": "KRW",
+          "price": 1178000.0,
+          "prev_close": 1179000.0,
+          "change": -1000.0,
+          "change_pct": -0.08,
+          "change_5d_pct": -3.76,
+          "change_20d_pct": 11.87,
+          "as_of": "2026-12-24"
+        },
+        {
+          "symbol": "062040.KS",
+          "name": "산일전기",
+          "market": "KR",
+          "tag": "변압기·전력",
+          "unit": "",
+          "decimals": 0,
+          "currency": "KRW",
+          "price": 136800.0,
+          "prev_close": 138200.0,
+          "change": -1400.0,
+          "change_pct": -1.01,
+          "change_5d_pct": -3.18,
+          "change_20d_pct": 44.46,
+          "as_of": "2026-12-24"
+        },
+        {
+          "symbol": "005380.KS",
+          "name": "현대차",
+          "market": "KR",
+          "tag": "자동차·로봇",
+          "unit": "",
+          "decimals": 0,
+          "currency": "KRW",
+          "price": 326500.0,
+          "prev_close": 316000.0,
+          "change": 10500.0,
+          "change_pct": 3.32,
+          "change_5d_pct": 23.21,
+          "change_20d_pct": 26.06,
+          "as_of": "2026-12-24"
+        }
+      ],
       "semiconductors": [
         {
           "symbol": "^SOX",
@@ -298,7 +364,7 @@
           "symbol": "MRVL",
           "name": "마벨 테크놀로지",
           "market": "US",
-          "tag": "커스텀 ASIC/광네트워킹",
+          "tag": "커스텀 ASIC",
           "unit": "",
           "decimals": 2,
           "currency": "USD",
@@ -314,7 +380,7 @@
           "symbol": "CBRS",
           "name": "세레브라스",
           "market": "US",
-          "tag": "AI 추론 반도체",
+          "tag": "AI 추론",
           "unit": "",
           "decimals": 2,
           "currency": "USD",
@@ -372,38 +438,6 @@
           "change_pct": -1.93,
           "change_5d_pct": -3.7,
           "change_20d_pct": 3.18,
-          "as_of": "2026-12-24"
-        },
-        {
-          "symbol": "005930.KS",
-          "name": "삼성전자",
-          "market": "KR",
-          "tag": "국내 핵심",
-          "unit": "",
-          "decimals": 0,
-          "currency": "KRW",
-          "price": 183700.0,
-          "prev_close": 180600.0,
-          "change": 3100.0,
-          "change_pct": 1.72,
-          "change_5d_pct": 2.63,
-          "change_20d_pct": 7.24,
-          "as_of": "2026-12-24"
-        },
-        {
-          "symbol": "000660.KS",
-          "name": "SK하이닉스",
-          "market": "KR",
-          "tag": "국내 핵심",
-          "unit": "",
-          "decimals": 0,
-          "currency": "KRW",
-          "price": 1178000.0,
-          "prev_close": 1179000.0,
-          "change": -1000.0,
-          "change_pct": -0.08,
-          "change_5d_pct": -3.76,
-          "change_20d_pct": 11.87,
           "as_of": "2026-12-24"
         }
       ],
@@ -555,26 +589,10 @@
           "as_of": "2026-12-24"
         },
         {
-          "symbol": "062040.KS",
-          "name": "산일전기",
-          "market": "KR",
-          "tag": "변압기·전력기기",
-          "unit": "",
-          "decimals": 0,
-          "currency": "KRW",
-          "price": 136800.0,
-          "prev_close": 138200.0,
-          "change": -1400.0,
-          "change_pct": -1.01,
-          "change_5d_pct": -3.18,
-          "change_20d_pct": 44.46,
-          "as_of": "2026-12-24"
-        },
-        {
           "symbol": "VRT",
           "name": "버티브",
           "market": "US",
-          "tag": "데이터센터 냉각·전력",
+          "tag": "데이터센터 냉각",
           "unit": "",
           "decimals": 2,
           "currency": "USD",
@@ -588,7 +606,7 @@
         },
         {
           "symbol": "CEG",
-          "name": "콘스텔레이션 에너지",
+          "name": "콘스텔레이션",
           "market": "US",
           "tag": "원전·전력",
           "unit": "",
@@ -600,6 +618,232 @@
           "change_pct": -0.36,
           "change_5d_pct": 4.71,
           "change_20d_pct": 19.29,
+          "as_of": "2026-12-24"
+        },
+        {
+          "symbol": "GEV",
+          "name": "GE 버노바",
+          "market": "US",
+          "tag": "전력 터빈·그리드",
+          "unit": "",
+          "decimals": 2,
+          "currency": "USD",
+          "price": 813.74,
+          "prev_close": 811.18,
+          "change": 2.557,
+          "change_pct": 0.32,
+          "change_5d_pct": 1.06,
+          "change_20d_pct": 13.81,
+          "as_of": "2026-12-24"
+        },
+        {
+          "symbol": "VST",
+          "name": "비스트라",
+          "market": "US",
+          "tag": "AI 전력 발전",
+          "unit": "",
+          "decimals": 2,
+          "currency": "USD",
+          "price": 148.74,
+          "prev_close": 148.26,
+          "change": 0.48,
+          "change_pct": 0.32,
+          "change_5d_pct": 9.77,
+          "change_20d_pct": 22.6,
+          "as_of": "2026-12-24"
+        }
+      ],
+      "hot_stocks": [
+        {
+          "symbol": "SPCX",
+          "name": "스페이스X",
+          "market": "US",
+          "tag": "우주·AI",
+          "unit": "",
+          "decimals": 2,
+          "currency": "USD",
+          "price": 155.15,
+          "prev_close": 154.91,
+          "change": 0.24,
+          "change_pct": 0.15,
+          "change_5d_pct": 1.8,
+          "change_20d_pct": 21.74,
+          "as_of": "2026-12-24"
+        },
+        {
+          "symbol": "ANT",
+          "name": "앤트로픽",
+          "market": "US",
+          "tag": "AI 모델",
+          "unit": "",
+          "decimals": 2,
+          "currency": "USD",
+          "price": 157.05,
+          "prev_close": 152.91,
+          "change": 4.14,
+          "change_pct": 2.71,
+          "change_5d_pct": 14.22,
+          "change_20d_pct": 89.7,
+          "as_of": "2026-12-24"
+        },
+        {
+          "symbol": "AAPL",
+          "name": "애플",
+          "market": "US",
+          "tag": "빅테크",
+          "unit": "",
+          "decimals": 2,
+          "currency": "USD",
+          "price": 345.67,
+          "prev_close": 342.43,
+          "change": 3.24,
+          "change_pct": 0.95,
+          "change_5d_pct": 5.15,
+          "change_20d_pct": -2.79,
+          "as_of": "2026-12-24"
+        },
+        {
+          "symbol": "MSFT",
+          "name": "마이크로소프트",
+          "market": "US",
+          "tag": "빅테크",
+          "unit": "",
+          "decimals": 2,
+          "currency": "USD",
+          "price": 466.63,
+          "prev_close": 460.21,
+          "change": 6.42,
+          "change_pct": 1.4,
+          "change_5d_pct": 6.25,
+          "change_20d_pct": -4.76,
+          "as_of": "2026-12-24"
+        },
+        {
+          "symbol": "GOOGL",
+          "name": "알파벳",
+          "market": "US",
+          "tag": "빅테크",
+          "unit": "",
+          "decimals": 2,
+          "currency": "USD",
+          "price": 292.91,
+          "prev_close": 289.42,
+          "change": 3.49,
+          "change_pct": 1.21,
+          "change_5d_pct": 4.64,
+          "change_20d_pct": 7.25,
+          "as_of": "2026-12-24"
+        },
+        {
+          "symbol": "AMZN",
+          "name": "아마존",
+          "market": "US",
+          "tag": "빅테크",
+          "unit": "",
+          "decimals": 2,
+          "currency": "USD",
+          "price": 274.21,
+          "prev_close": 273.24,
+          "change": 0.97,
+          "change_pct": 0.35,
+          "change_5d_pct": 5.7,
+          "change_20d_pct": 12.18,
+          "as_of": "2026-12-24"
+        },
+        {
+          "symbol": "META",
+          "name": "메타",
+          "market": "US",
+          "tag": "빅테크",
+          "unit": "",
+          "decimals": 2,
+          "currency": "USD",
+          "price": 736.89,
+          "prev_close": 730.22,
+          "change": 6.67,
+          "change_pct": 0.91,
+          "change_5d_pct": 4.7,
+          "change_20d_pct": 20.82,
+          "as_of": "2026-12-24"
+        },
+        {
+          "symbol": "TSLA",
+          "name": "테슬라",
+          "market": "US",
+          "tag": "EV·로봇",
+          "unit": "",
+          "decimals": 2,
+          "currency": "USD",
+          "price": 393.52,
+          "prev_close": 394.02,
+          "change": -0.5,
+          "change_pct": -0.13,
+          "change_5d_pct": 4.65,
+          "change_20d_pct": 3.52,
+          "as_of": "2026-12-24"
+        },
+        {
+          "symbol": "PLTR",
+          "name": "팔란티어",
+          "market": "US",
+          "tag": "AI 소프트웨어",
+          "unit": "",
+          "decimals": 2,
+          "currency": "USD",
+          "price": 208.16,
+          "prev_close": 207.83,
+          "change": 0.33,
+          "change_pct": 0.16,
+          "change_5d_pct": 6.86,
+          "change_20d_pct": 27.24,
+          "as_of": "2026-12-24"
+        },
+        {
+          "symbol": "CRWD",
+          "name": "크라우드스트라이크",
+          "market": "US",
+          "tag": "사이버보안",
+          "unit": "",
+          "decimals": 2,
+          "currency": "USD",
+          "price": 259.64,
+          "prev_close": 257.07,
+          "change": 2.57,
+          "change_pct": 1.0,
+          "change_5d_pct": 7.69,
+          "change_20d_pct": 24.05,
+          "as_of": "2026-12-24"
+        },
+        {
+          "symbol": "PANW",
+          "name": "팔로알토",
+          "market": "US",
+          "tag": "사이버보안",
+          "unit": "",
+          "decimals": 2,
+          "currency": "USD",
+          "price": 500.95,
+          "prev_close": 496.6,
+          "change": 4.35,
+          "change_pct": 0.88,
+          "change_5d_pct": 7.5,
+          "change_20d_pct": 40.66,
+          "as_of": "2026-12-24"
+        },
+        {
+          "symbol": "RKLB",
+          "name": "로켓랩",
+          "market": "US",
+          "tag": "우주 발사체",
+          "unit": "",
+          "decimals": 2,
+          "currency": "USD",
+          "price": 56.44,
+          "prev_close": 57.4,
+          "change": -0.955,
+          "change_pct": -1.66,
+          "change_5d_pct": -0.55,
+          "change_20d_pct": 20.03,
           "as_of": "2026-12-24"
         }
       ],
@@ -810,6 +1054,22 @@
           "change_pct": 0.0,
           "change_5d_pct": -2.11,
           "change_20d_pct": 0.34,
+          "as_of": "2026-12-24"
+        },
+        {
+          "symbol": "CIBR",
+          "name": "사이버보안",
+          "market": "US",
+          "tag": "테마",
+          "unit": "",
+          "decimals": 2,
+          "currency": "USD",
+          "price": 119.2,
+          "prev_close": 118.21,
+          "change": 0.99,
+          "change_pct": 0.84,
+          "change_5d_pct": 6.81,
+          "change_20d_pct": 25.7,
           "as_of": "2026-12-24"
         }
       ],
@@ -1049,6 +1309,11 @@
         "5d": {
           "leaders": [
             {
+              "symbol": "CIBR",
+              "name": "사이버보안",
+              "pct": 6.81
+            },
+            {
               "symbol": "XLC",
               "name": "커뮤니케이션",
               "pct": 6.22
@@ -1057,11 +1322,6 @@
               "symbol": "ITA",
               "name": "방산·우주",
               "pct": 6.08
-            },
-            {
-              "symbol": "XLE",
-              "name": "에너지",
-              "pct": 5.78
             }
           ],
           "laggards": [
@@ -1085,6 +1345,11 @@
         "20d": {
           "leaders": [
             {
+              "symbol": "CIBR",
+              "name": "사이버보안",
+              "pct": 25.7
+            },
+            {
               "symbol": "XLC",
               "name": "커뮤니케이션",
               "pct": 12.0
@@ -1093,11 +1358,6 @@
               "symbol": "ITA",
               "name": "방산·우주",
               "pct": 10.3
-            },
-            {
-              "symbol": "XLK",
-              "name": "기술·IT",
-              "pct": 7.56
             }
           ],
           "laggards": [

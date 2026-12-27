@@ -34,8 +34,13 @@
       minimumFractionDigits: dec,
       maximumFractionDigits: dec,
     });
+    const sym = String(item.symbol ?? "");
     if (item.unit === "%") return `${formatted}%`;
-    return formatted;
+    if (item.unit === "pt" || sym.startsWith("^") || sym === "DX-Y.NYB") return formatted;
+    if (item.currency === "KRW" || item.unit === "KRW" || sym.endsWith(".KS") || sym.endsWith(".KQ")) {
+      return `₩${formatted}`;
+    }
+    return `$${formatted}`;
   }
 
   function pctBadge(pct) {
@@ -58,12 +63,56 @@
   function renderTickerStrip() {
     const el = document.getElementById("tickerStrip");
     const rows = state.data?.market?.groups?.indices_macro || [];
-    el.innerHTML = rows
+    const row1Syms = new Set(["^KS11", "^KQ11", "^GSPC", "^IXIC", "^DJI"]);
+    const row1 = rows.filter((r) => row1Syms.has(r.symbol));
+    const row2 = rows.filter((r) => !row1Syms.has(r.symbol));
+
+    const chip = (r) => `
+      <div class="ticker-chip">
+        <span class="ticker-name">${escapeHtml(r.name)}</span>
+        <span class="ticker-price">${formatPrice(r)}</span>
+        ${pctBadge(r.change_pct)}
+      </div>
+    `;
+
+    el.innerHTML = `
+      <div class="ticker-row">${row1.map(chip).join("")}</div>
+      <div class="ticker-row">${row2.map(chip).join("")}</div>
+    `;
+  }
+
+  function renderSpotlights() {
+    const groups = state.data?.market?.groups || {};
+    const hotEl = document.getElementById("hotStocksRibbon");
+    const secEl = document.getElementById("spotlightSectorsRibbon");
+
+    const hotRows = (groups.hot_stocks || []).filter((r) => matchesSearch(`${r.symbol} ${r.name} ${r.tag}`));
+    hotEl.innerHTML = hotRows
       .map(
         (r) => `
         <div class="ticker-chip">
-          <span class="ticker-name">${escapeHtml(r.name)}</span>
+          <span class="ticker-name">${escapeHtml(formatDisplayName(r))}</span>
           <span class="ticker-price">${formatPrice(r)}</span>
+          ${pctBadge(r.change_pct)}
+        </div>
+      `
+      )
+      .join("");
+
+    const usPick = ["CIBR", "XBI", "ITA", "XLC", "XLE", "XLK", "XLF"];
+    const krPick = ["449450.KS", "091180.KS", "487240.KS"];
+    const usMap = Object.fromEntries((groups.us_sectors || []).map((r) => [r.symbol, r]));
+    const krMap = Object.fromEntries((groups.kr_sectors || []).map((r) => [r.symbol, r]));
+    const secList = [
+      ...usPick.map((s) => usMap[s]).filter(Boolean),
+      ...krPick.map((s) => krMap[s]).filter(Boolean).map((r) => ({ ...r, name: `KR ${r.name}` })),
+    ].filter((r) => matchesSearch(`${r.symbol} ${r.name} ${r.tag}`));
+
+    secEl.innerHTML = secList
+      .map(
+        (r) => `
+        <div class="ticker-chip">
+          <span class="ticker-name">${escapeHtml(r.name)} (${escapeHtml(shortSymbol(r.symbol))})</span>
           ${pctBadge(r.change_pct)}
         </div>
       `
@@ -414,9 +463,11 @@
     document.getElementById("updatedMeta").textContent =
       `업데이트: ${state.data.updated_at_et || "-"} / ${state.data.updated_at_kst || "-"}`;
     renderTickerStrip();
+    renderQuoteGrid("krFocusGrid", state.data?.market?.groups?.kr_focus || []);
     renderQuoteGrid("semiGrid", state.data?.market?.groups?.semiconductors || []);
     renderQuoteGrid("opticalGrid", state.data?.market?.groups?.optical || []);
     renderQuoteGrid("aiPowerGrid", state.data?.market?.groups?.ai_power || []);
+    renderSpotlights();
     renderSectorRotation();
     renderBriefing();
     renderYouTube();

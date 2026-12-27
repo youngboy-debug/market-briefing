@@ -67,14 +67,14 @@ html[data-theme="light"] .topbar {
 }
 
 .topbar-inner {
-  max-width: 1280px;
+  max-width: 1180px;
   margin: 0 auto;
-  padding: 12px 16px;
+  padding: 10px 16px;
   display: flex;
   flex-wrap: wrap;
   align-items: center;
   justify-content: space-between;
-  gap: 12px;
+  gap: 10px;
 }
 
 .brand {
@@ -138,25 +138,30 @@ html[data-theme="light"] .topbar {
 }
 
 .ticker-strip {
-  max-width: 1280px;
+  max-width: 1180px;
   margin: 0 auto;
   padding: 0 16px 10px;
   display: flex;
-  gap: 8px;
-  overflow-x: auto;
-  scrollbar-width: thin;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.ticker-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
 }
 
 .ticker-chip {
   flex: 0 0 auto;
   background: var(--surface);
   border: 1px solid var(--border);
-  border-radius: 10px;
-  padding: 6px 10px;
+  border-radius: 9px;
+  padding: 5px 9px;
   display: flex;
   align-items: baseline;
-  gap: 8px;
-  font-size: 0.82rem;
+  gap: 6px;
+  font-size: 0.79rem;
 }
 
 .ticker-name {
@@ -182,9 +187,9 @@ html[data-theme="light"] .topbar {
 .pct.flat { color: var(--flat); background: var(--surface-2); }
 
 .container {
-  max-width: 1280px;
+  max-width: 1180px;
   margin: 0 auto;
-  padding: 20px 16px 48px;
+  padding: 18px 16px 48px;
 }
 
 .section {
@@ -217,16 +222,35 @@ html[data-theme="light"] .topbar {
   gap: 14px;
 }
 
-.sector-grid-3 {
+.sector-grid-2x2 {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 14px;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
 }
 
-@media (max-width: 1180px) {
-  .sector-grid-3 {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
+.spotlight-section {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.ribbon-block {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.ribbon-label {
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: var(--muted);
+  letter-spacing: 0.01em;
+}
+
+.spotlight-ribbon {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
 }
 
 .panel {
@@ -632,26 +656,110 @@ html[data-theme="light"] .topbar {
 }
 
 body.wallpaper-mode .topbar-controls,
-body.wallpaper-mode .footer {
+body.wallpaper-mode .footer,
+body.wallpaper-mode .web-only-section,
+body.wallpaper-mode .section-header {
   display: none;
 }
 
+body.wallpaper-mode .topbar {
+  position: static;
+  border-bottom: none;
+  background: transparent;
+}
+
+body.wallpaper-mode .topbar-inner,
+body.wallpaper-mode .ticker-strip,
 body.wallpaper-mode .container {
-  max-width: 1600px;
-  padding: 12px 18px 18px;
+  max-width: 100%;
+  padding-left: clamp(245px, 18.5vw, 340px);
+  padding-right: clamp(245px, 18.5vw, 340px);
+}
+
+body.wallpaper-mode .topbar-inner {
+  padding-top: 8px;
+  padding-bottom: 4px;
+}
+
+body.wallpaper-mode .brand h1 {
+  font-size: 0.92rem;
+}
+
+body.wallpaper-mode .meta-text {
+  font-size: 0.72rem;
+}
+
+body.wallpaper-mode .ticker-strip {
+  padding-bottom: 6px;
+}
+
+body.wallpaper-mode .ticker-chip {
+  padding: 4px 8px;
+  font-size: 0.74rem;
+  gap: 5px;
+}
+
+body.wallpaper-mode .container {
+  padding-top: 4px;
+  padding-bottom: 14px;
 }
 
 body.wallpaper-mode .section {
-  margin-bottom: 16px;
+  margin-bottom: 10px;
+}
+
+body.wallpaper-mode .sector-grid-2x2 {
+  gap: 9px;
 }
 
 body.wallpaper-mode .panel {
-  padding: 12px;
+  padding: 9px 10px;
+  border-radius: 11px;
+}
+
+body.wallpaper-mode .panel-head {
+  margin-bottom: 6px;
+}
+
+body.wallpaper-mode .panel-head h3 {
+  font-size: 0.85rem;
+}
+
+body.wallpaper-mode .quote-grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 5px;
+}
+
+body.wallpaper-mode .quote-card {
+  padding: 5px 7px;
+  gap: 2px;
+  border-radius: 8px;
+}
+
+body.wallpaper-mode .quote-name {
+  font-size: 0.75rem;
+}
+
+body.wallpaper-mode .quote-sym {
+  font-size: 0.64rem;
+}
+
+body.wallpaper-mode .quote-price {
+  font-size: 0.78rem;
+}
+
+body.wallpaper-mode .pct {
+  font-size: 0.7rem;
+  padding: 1px 5px;
+}
+
+body.wallpaper-mode .ribbon-label {
+  font-size: 0.7rem;
 }
 
 @media (max-width: 900px) {
   .sector-grid,
-  .sector-grid-3,
+  .sector-grid-2x2,
   .radar-grid,
   .briefing-cols {
     grid-template-columns: 1fr;

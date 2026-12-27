@@ -26,23 +26,30 @@
   </header>
 
   <main class="container">
-    <!-- Sector Focus Board -->
+    <!-- 2x2 Core Sector Board -->
     <section class="section">
       <div class="section-header">
         <h2>핵심 섹터 보드</h2>
-        <span class="section-sub">지수 · 반도체 메인 · 광통신 · AI 전력 인프라</span>
+        <span class="section-sub">국내주식 · 반도체 · 광통신 · AI 전력 인프라</span>
       </div>
-      <div class="sector-grid-3">
+      <div class="sector-grid-2x2">
         <article class="panel">
           <div class="panel-head">
-            <h3>반도체 메인 보드</h3>
-            <span class="badge badge-blue">Semiconductors &amp; KR Core</span>
+            <h3>국내주식</h3>
+            <span class="badge badge-blue">KRX Core</span>
+          </div>
+          <div id="krFocusGrid" class="quote-grid"></div>
+        </article>
+        <article class="panel">
+          <div class="panel-head">
+            <h3>반도체</h3>
+            <span class="badge badge-blue">Global Semi</span>
           </div>
           <div id="semiGrid" class="quote-grid"></div>
         </article>
         <article class="panel">
           <div class="panel-head">
-            <h3>광통신 트래커</h3>
+            <h3>광통신</h3>
             <span class="badge badge-purple">Optical &amp; AI Networking</span>
           </div>
           <div id="opticalGrid" class="quote-grid"></div>
@@ -57,12 +64,24 @@
       </div>
     </section>
 
+    <!-- Bottom Compact Spotlight Ribbons -->
+    <section id="spotlightSection" class="section spotlight-section">
+      <div class="ribbon-block">
+        <div class="ribbon-label">핫 종목 · 빅테크</div>
+        <div id="hotStocksRibbon" class="spotlight-ribbon"></div>
+      </div>
+      <div class="ribbon-block">
+        <div class="ribbon-label">주요 관심 섹터</div>
+        <div id="spotlightSectorsRibbon" class="spotlight-ribbon"></div>
+      </div>
+    </section>
+
     <!-- Sector Rotation Radar -->
-    <section class="section">
+    <section class="section web-only-section">
       <div class="section-header">
         <div>
           <h2>섹터 로테이션 레이더</h2>
-          <span class="section-sub">최근 상승 주도 섹터 vs 하락·부진 섹터 추적 (미국 13 · 한국 12)</span>
+          <span class="section-sub">최근 상승 주도 섹터 vs 하락·부진 섹터 추적 (미국 14 · 한국 12)</span>
         </div>
         <div id="rotationHorizonPills" class="pill-group"></div>
       </div>
@@ -87,7 +106,7 @@
     </section>
 
     <!-- 4-Slot Daily Briefing -->
-    <section class="section">
+    <section class="section web-only-section">
       <div class="section-header">
         <h2>오늘의 정기 브리핑</h2>
         <span id="briefingDateBadge" class="section-sub"></span>
@@ -97,7 +116,7 @@
     </section>
 
     <!-- YouTube Summaries -->
-    <section class="section">
+    <section class="section web-only-section">
       <div class="section-header">
         <h2>유튜브 시황 방송 요약</h2>
         <div id="ytFilters" class="pill-group"></div>
@@ -106,7 +125,7 @@
     </section>
 
     <!-- Telegram 4-Hour Digest -->
-    <section class="section">
+    <section class="section web-only-section">
       <div class="section-header">
         <h2>텔레그램 Market 4시간 속보</h2>
         <div id="tgCategoryFilters" class="pill-group"></div>
