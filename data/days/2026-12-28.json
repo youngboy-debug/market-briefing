@@ -1,0 +1,2287 @@
+{
+  "active_date_et": "2026-12-28",
+  "updated_at_utc": "2026-12-28T05:03:16Z",
+  "updated_at_et": "2026-12-28 00:03 EST",
+  "updated_at_kst": "2026-12-28 14:03 KST",
+  "slots_meta": [
+    {
+      "key": "morning",
+      "label": "아침 브리핑",
+      "sublabel": "07:30 ET · 국장 마감 + 간밤 방송",
+      "timezone": "America/New_York",
+      "time": "07:30"
+    },
+    {
+      "key": "midday",
+      "label": "점심 브리핑",
+      "sublabel": "12:30 ET · 미장 중간점검",
+      "timezone": "America/New_York",
+      "time": "12:30"
+    },
+    {
+      "key": "evening",
+      "label": "저녁 브리핑",
+      "sublabel": "18:30 ET · 미장 마감 + 국장 프리뷰",
+      "timezone": "America/New_York",
+      "time": "18:30"
+    },
+    {
+      "key": "kr_afternoon",
+      "label": "한국장 14시 심화",
+      "sublabel": "14:00 KST · 한국장 오후장 점검",
+      "timezone": "Asia/Seoul",
+      "time": "14:00"
+    }
+  ],
+  "channels_meta": [
+    {
+      "key": "wepoll",
+      "name": "위폴 WePoll",
+      "handle": "@wepoll_original"
+    },
+    {
+      "key": "rsangmoo",
+      "name": "알상무",
+      "handle": "@rsangmoo"
+    },
+    {
+      "key": "moneycomics",
+      "name": "머니코믹스",
+      "handle": "@moneymoneycomics"
+    }
+  ],
+  "telegram_status": {
+    "configured": true,
+    "folder_name": "Market",
+    "schedule_et": [
+      "07:00",
+      "11:00",
+      "15:00",
+      "19:00",
+      "23:00"
+    ]
+  },
+  "market": {
+    "captured_at_utc": "2026-12-28T05:00:45Z",
+    "captured_at_et": "2026-12-28 00:00 EST",
+    "captured_at_kst": "2026-12-28 14:00 KST",
+    "slot_key": "kr_afternoon",
+    "weekly_trend_meta": {
+      "week": "2026-W52",
+      "theme_key": "ai_cyber_quantum",
+      "title": "AI 보안 · 양자",
+      "reason": "AI 해킹·보안 이슈 급부상(포티넷 1M +49.8%, Stocktwits 보안 ETF 3종 동시 트렌딩) 및 양자내성암호 강세"
+    },
+    "groups": {
+      "indices_macro": [
+        {
+          "symbol": "^KS11",
+          "name": "KOSPI",
+          "market": "KR",
+          "tag": "",
+          "unit": "pt",
+          "decimals": 2,
+          "currency": "KRW",
+          "price": 5160.35,
+          "prev_close": 5262.06,
+          "change": -101.71,
+          "change_pct": -1.93,
+          "change_5d_pct": 0.19,
+          "change_20d_pct": 4.98,
+          "as_of": "2026-12-28"
+        },
+        {
+          "symbol": "^KQ11",
+          "name": "KOSDAQ",
+          "market": "KR",
+          "tag": "",
+          "unit": "pt",
+          "decimals": 2,
+          "currency": "KRW",
+          "price": 738.26,
+          "prev_close": 738.22,
+          "change": 0.04,
+          "change_pct": 0.01,
+          "change_5d_pct": -1.16,
+          "change_20d_pct": 4.13,
+          "as_of": "2026-12-28"
+        },
+        {
+          "symbol": "^GSPC",
+          "name": "S&P 500",
+          "market": "US",
+          "tag": "",
+          "unit": "pt",
+          "decimals": 2,
+          "currency": "USD",
+          "price": 7430.93,
+          "prev_close": 7378.14,
+          "change": 52.79,
+          "change_pct": 0.72,
+          "change_5d_pct": 3.26,
+          "change_20d_pct": 3.45,
+          "as_of": "2026-12-24"
+        },
+        {
+          "symbol": "^IXIC",
+          "name": "NASDAQ",
+          "market": "US",
+          "tag": "",
+          "unit": "pt",
+          "decimals": 2,
+          "currency": "USD",
+          "price": 25187.15,
+          "prev_close": 25029.79,
+          "change": 157.363,
+          "change_pct": 0.63,
+          "change_5d_pct": 3.14,
+          "change_20d_pct": 6.79,
+          "as_of": "2026-12-24"
+        },
+        {
+          "symbol": "^DJI",
+          "name": "DOW",
+          "market": "US",
+          "tag": "",
+          "unit": "pt",
+          "decimals": 2,
+          "currency": "USD",
+          "price": 50539.15,
+          "prev_close": 50099.24,
+          "change": 439.91,
+          "change_pct": 0.88,
+          "change_5d_pct": 3.2,
+          "change_20d_pct": 0.71,
+          "as_of": "2026-12-24"
+        },
+        {
+          "symbol": "^VIX",
+          "name": "VIX",
+          "market": "US",
+          "tag": "",
+          "unit": "pt",
+          "decimals": 2,
+          "currency": "USD",
+          "price": 14.82,
+          "prev_close": 15.68,
+          "change": -0.86,
+          "change_pct": -5.48,
+          "change_5d_pct": -27.28,
+          "change_20d_pct": -44.7,
+          "as_of": "2026-12-24"
+        },
+        {
+          "symbol": "^TNX",
+          "name": "US 10Y",
+          "market": "US",
+          "tag": "",
+          "unit": "%",
+          "decimals": 3,
+          "currency": "USD",
+          "price": 5.028,
+          "prev_close": 5.028,
+          "change": 0.0,
+          "change_pct": 0.0,
+          "change_5d_pct": 1.15,
+          "change_20d_pct": 3.71,
+          "as_of": "2026-12-24"
+        },
+        {
+          "symbol": "DX-Y.NYB",
+          "name": "DXY",
+          "market": "US",
+          "tag": "",
+          "unit": "pt",
+          "decimals": 2,
+          "currency": "USD",
+          "price": 106.3,
+          "prev_close": 106.06,
+          "change": 0.234,
+          "change_pct": 0.22,
+          "change_5d_pct": 0.23,
+          "change_20d_pct": 2.53,
+          "as_of": "2026-12-24"
+        },
+        {
+          "symbol": "KRW=X",
+          "name": "USD/KRW",
+          "market": "FX",
+          "tag": "",
+          "unit": "KRW",
+          "decimals": 1,
+          "currency": "KRW",
+          "price": 1336.3,
+          "prev_close": 1332.8,
+          "change": 3.48,
+          "change_pct": 0.26,
+          "change_5d_pct": -0.19,
+          "change_20d_pct": -0.54,
+          "as_of": "2026-12-28"
+        }
+      ],
+      "kr_focus": [
+        {
+          "symbol": "005930.KS",
+          "name": "삼성전자",
+          "market": "KR",
+          "tag": "반도체 핵심",
+          "unit": "",
+          "decimals": 0,
+          "currency": "KRW",
+          "price": 180600.0,
+          "prev_close": 184600.0,
+          "change": -4000.0,
+          "change_pct": -2.17,
+          "change_5d_pct": 1.4,
+          "change_20d_pct": 0.84,
+          "as_of": "2026-12-28"
+        },
+        {
+          "symbol": "000660.KS",
+          "name": "SK하이닉스",
+          "market": "KR",
+          "tag": "HBM·메모리",
+          "unit": "",
+          "decimals": 0,
+          "currency": "KRW",
+          "price": 1139000.0,
+          "prev_close": 1183000.0,
+          "change": -44000.0,
+          "change_pct": -3.72,
+          "change_5d_pct": -7.02,
+          "change_20d_pct": 2.61,
+          "as_of": "2026-12-28"
+        },
+        {
+          "symbol": "207940.KS",
+          "name": "삼성바이오로직스",
+          "market": "KR",
+          "tag": "바이오·CDMO",
+          "unit": "",
+          "decimals": 0,
+          "currency": "KRW",
+          "price": 1465000.0,
+          "prev_close": 1431000.0,
+          "change": 34000.0,
+          "change_pct": 2.38,
+          "change_5d_pct": 6.39,
+          "change_20d_pct": 8.44,
+          "as_of": "2026-12-28"
+        },
+        {
+          "symbol": "005380.KS",
+          "name": "현대차",
+          "market": "KR",
+          "tag": "자동차·로봇",
+          "unit": "",
+          "decimals": 0,
+          "currency": "KRW",
+          "price": 311500.0,
+          "prev_close": 327500.0,
+          "change": -16000.0,
+          "change_pct": -4.89,
+          "change_5d_pct": 14.31,
+          "change_20d_pct": 15.8,
+          "as_of": "2026-12-28"
+        },
+        {
+          "symbol": "012450.KS",
+          "name": "한화에어로스페이스",
+          "market": "KR",
+          "tag": "K-방산 대장",
+          "unit": "",
+          "decimals": 0,
+          "currency": "KRW",
+          "price": 736000.0,
+          "prev_close": 737000.0,
+          "change": -1000.0,
+          "change_pct": -0.14,
+          "change_5d_pct": 17.38,
+          "change_20d_pct": 11.01,
+          "as_of": "2026-12-28"
+        },
+        {
+          "symbol": "329180.KS",
+          "name": "HD현대중공업",
+          "market": "KR",
+          "tag": "K-조선 대장",
+          "unit": "",
+          "decimals": 0,
+          "currency": "KRW",
+          "price": 272000.0,
+          "prev_close": 279500.0,
+          "change": -7500.0,
+          "change_pct": -2.68,
+          "change_5d_pct": -1.09,
+          "change_20d_pct": 8.58,
+          "as_of": "2026-12-28"
+        },
+        {
+          "symbol": "034020.KS",
+          "name": "두산에너빌리티",
+          "market": "KR",
+          "tag": "원전·SMR",
+          "unit": "",
+          "decimals": 0,
+          "currency": "KRW",
+          "price": 53500.0,
+          "prev_close": 55100.0,
+          "change": -1600.0,
+          "change_pct": -2.9,
+          "change_5d_pct": 6.15,
+          "change_20d_pct": 21.87,
+          "as_of": "2026-12-28"
+        },
+        {
+          "symbol": "066570.KS",
+          "name": "LG전자",
+          "market": "KR",
+          "tag": "CES 로봇·AI",
+          "unit": "",
+          "decimals": 0,
+          "currency": "KRW",
+          "price": 172200.0,
+          "prev_close": 179200.0,
+          "change": -7000.0,
+          "change_pct": -3.91,
+          "change_5d_pct": 6.49,
+          "change_20d_pct": 18.92,
+          "as_of": "2026-12-28"
+        },
+        {
+          "symbol": "267260.KS",
+          "name": "HD현대일렉트릭",
+          "market": "KR",
+          "tag": "AI 변압기",
+          "unit": "",
+          "decimals": 0,
+          "currency": "KRW",
+          "price": 545000.0,
+          "prev_close": 552000.0,
+          "change": -7000.0,
+          "change_pct": -1.27,
+          "change_5d_pct": -0.73,
+          "change_20d_pct": 30.23,
+          "as_of": "2026-12-28"
+        },
+        {
+          "symbol": "196170.KQ",
+          "name": "알테오젠",
+          "market": "KR",
+          "tag": "코스닥 바이오",
+          "unit": "",
+          "decimals": 0,
+          "currency": "KRW",
+          "price": 174000.0,
+          "prev_close": 177100.0,
+          "change": -3100.0,
+          "change_pct": -1.75,
+          "change_5d_pct": -4.61,
+          "change_20d_pct": -6.6,
+          "as_of": "2026-12-28"
+        },
+        {
+          "symbol": "042700.KS",
+          "name": "한미반도체",
+          "market": "KR",
+          "tag": "HBM 소부장",
+          "unit": "",
+          "decimals": 0,
+          "currency": "KRW",
+          "price": 159700.0,
+          "prev_close": 165400.0,
+          "change": -5700.0,
+          "change_pct": -3.45,
+          "change_5d_pct": -10.18,
+          "change_20d_pct": -0.93,
+          "as_of": "2026-12-28"
+        },
+        {
+          "symbol": "062040.KS",
+          "name": "산일전기",
+          "market": "KR",
+          "tag": "변압기·전력",
+          "unit": "",
+          "decimals": 0,
+          "currency": "KRW",
+          "price": 133700.0,
+          "prev_close": 136400.0,
+          "change": -2700.0,
+          "change_pct": -1.98,
+          "change_5d_pct": -5.45,
+          "change_20d_pct": 29.18,
+          "as_of": "2026-12-28"
+        }
+      ],
+      "semiconductors": [
+        {
+          "symbol": "^SOX",
+          "name": "PHLX 반도체",
+          "market": "US",
+          "tag": "지수",
+          "unit": "",
+          "decimals": 2,
+          "currency": "USD",
+          "price": 9743.25,
+          "prev_close": 9830.08,
+          "change": -86.832,
+          "change_pct": -0.88,
+          "change_5d_pct": -4.29,
+          "change_20d_pct": 11.04,
+          "as_of": "2026-12-24"
+        },
+        {
+          "symbol": "SOXX",
+          "name": "SOXX",
+          "market": "US",
+          "tag": "ETF",
+          "unit": "",
+          "decimals": 2,
+          "currency": "USD",
+          "price": 141.76,
+          "prev_close": 143.24,
+          "change": -1.48,
+          "change_pct": -1.03,
+          "change_5d_pct": -4.72,
+          "change_20d_pct": 10.77,
+          "as_of": "2026-12-24"
+        },
+        {
+          "symbol": "SOXL",
+          "name": "SOXL",
+          "market": "US",
+          "tag": "3x ETF",
+          "unit": "",
+          "decimals": 2,
+          "currency": "USD",
+          "price": 38.77,
+          "prev_close": 40.2,
+          "change": -1.43,
+          "change_pct": -3.56,
+          "change_5d_pct": -14.04,
+          "change_20d_pct": 21.08,
+          "as_of": "2026-12-24"
+        },
+        {
+          "symbol": "NVDA",
+          "name": "엔비디아",
+          "market": "US",
+          "tag": "AI GPU",
+          "unit": "",
+          "decimals": 2,
+          "currency": "USD",
+          "price": 141.83,
+          "prev_close": 140.88,
+          "change": 0.95,
+          "change_pct": 0.67,
+          "change_5d_pct": 2.95,
+          "change_20d_pct": -5.0,
+          "as_of": "2026-12-24"
+        },
+        {
+          "symbol": "TSM",
+          "name": "TSMC",
+          "market": "US",
+          "tag": "파운드리",
+          "unit": "",
+          "decimals": 2,
+          "currency": "USD",
+          "price": 348.11,
+          "prev_close": 351.41,
+          "change": -3.296,
+          "change_pct": -0.94,
+          "change_5d_pct": -2.51,
+          "change_20d_pct": 1.69,
+          "as_of": "2026-12-24"
+        },
+        {
+          "symbol": "AVGO",
+          "name": "브로드컴",
+          "market": "US",
+          "tag": "ASIC/네트워킹",
+          "unit": "",
+          "decimals": 2,
+          "currency": "USD",
+          "price": 398.38,
+          "prev_close": 400.0,
+          "change": -1.62,
+          "change_pct": -0.4,
+          "change_5d_pct": 2.4,
+          "change_20d_pct": 32.41,
+          "as_of": "2026-12-24"
+        },
+        {
+          "symbol": "ASML",
+          "name": "ASML",
+          "market": "US",
+          "tag": "노광장비",
+          "unit": "",
+          "decimals": 2,
+          "currency": "USD",
+          "price": 1344.54,
+          "prev_close": 1371.0,
+          "change": -26.46,
+          "change_pct": -1.93,
+          "change_5d_pct": -3.7,
+          "change_20d_pct": 3.18,
+          "as_of": "2026-12-24"
+        },
+        {
+          "symbol": "AMD",
+          "name": "AMD",
+          "market": "US",
+          "tag": "AI/CPU",
+          "unit": "",
+          "decimals": 2,
+          "currency": "USD",
+          "price": 481.1,
+          "prev_close": 487.27,
+          "change": -6.173,
+          "change_pct": -1.27,
+          "change_5d_pct": -5.14,
+          "change_20d_pct": 18.49,
+          "as_of": "2026-12-24"
+        },
+        {
+          "symbol": "ARM",
+          "name": "ARM",
+          "market": "US",
+          "tag": "AI 아키텍처",
+          "unit": "",
+          "decimals": 2,
+          "currency": "USD",
+          "price": 184.79,
+          "prev_close": 188.36,
+          "change": -3.57,
+          "change_pct": -1.9,
+          "change_5d_pct": -4.06,
+          "change_20d_pct": 14.41,
+          "as_of": "2026-12-24"
+        },
+        {
+          "symbol": "MU",
+          "name": "마이크론",
+          "market": "US",
+          "tag": "메모리/HBM",
+          "unit": "",
+          "decimals": 2,
+          "currency": "USD",
+          "price": 760.19,
+          "prev_close": 767.49,
+          "change": -7.3,
+          "change_pct": -0.95,
+          "change_5d_pct": -11.59,
+          "change_20d_pct": 26.43,
+          "as_of": "2026-12-24"
+        },
+        {
+          "symbol": "MRVL",
+          "name": "마벨 테크놀로지",
+          "market": "US",
+          "tag": "커스텀 ASIC",
+          "unit": "",
+          "decimals": 2,
+          "currency": "USD",
+          "price": 160.61,
+          "prev_close": 164.1,
+          "change": -3.49,
+          "change_pct": -2.13,
+          "change_5d_pct": -9.1,
+          "change_20d_pct": 22.67,
+          "as_of": "2026-12-24"
+        },
+        {
+          "symbol": "CBRS",
+          "name": "세레브라스",
+          "market": "US",
+          "tag": "AI 추론",
+          "unit": "",
+          "decimals": 2,
+          "currency": "USD",
+          "price": 131.31,
+          "prev_close": 131.37,
+          "change": -0.06,
+          "change_pct": -0.05,
+          "change_5d_pct": -7.2,
+          "change_20d_pct": 46.42,
+          "as_of": "2026-12-24"
+        }
+      ],
+      "optical": [
+        {
+          "symbol": "ANET",
+          "name": "아리스타 네트웍스",
+          "market": "US",
+          "tag": "AI 스위칭",
+          "unit": "",
+          "decimals": 2,
+          "currency": "USD",
+          "price": 234.54,
+          "prev_close": 234.09,
+          "change": 0.45,
+          "change_pct": 0.19,
+          "change_5d_pct": 6.77,
+          "change_20d_pct": 43.02,
+          "as_of": "2026-12-24"
+        },
+        {
+          "symbol": "GLW",
+          "name": "코닝",
+          "market": "US",
+          "tag": "광섬유",
+          "unit": "",
+          "decimals": 2,
+          "currency": "USD",
+          "price": 107.11,
+          "prev_close": 109.22,
+          "change": -2.107,
+          "change_pct": -1.93,
+          "change_5d_pct": -4.36,
+          "change_20d_pct": 6.85,
+          "as_of": "2026-12-24"
+        },
+        {
+          "symbol": "COHR",
+          "name": "코히런트",
+          "market": "US",
+          "tag": "광트랜시버",
+          "unit": "",
+          "decimals": 2,
+          "currency": "USD",
+          "price": 257.4,
+          "prev_close": 261.69,
+          "change": -4.29,
+          "change_pct": -1.64,
+          "change_5d_pct": -10.43,
+          "change_20d_pct": 31.2,
+          "as_of": "2026-12-24"
+        },
+        {
+          "symbol": "CIEN",
+          "name": "시에나",
+          "market": "US",
+          "tag": "광전송장비",
+          "unit": "",
+          "decimals": 2,
+          "currency": "USD",
+          "price": 267.35,
+          "prev_close": 275.94,
+          "change": -8.593,
+          "change_pct": -3.11,
+          "change_5d_pct": -10.26,
+          "change_20d_pct": 10.12,
+          "as_of": "2026-12-24"
+        },
+        {
+          "symbol": "LITE",
+          "name": "루멘텀",
+          "market": "US",
+          "tag": "레이저/광부품",
+          "unit": "",
+          "decimals": 2,
+          "currency": "USD",
+          "price": 632.33,
+          "prev_close": 643.96,
+          "change": -11.629,
+          "change_pct": -1.81,
+          "change_5d_pct": -9.59,
+          "change_20d_pct": 32.68,
+          "as_of": "2026-12-24"
+        },
+        {
+          "symbol": "FN",
+          "name": "패브리넷",
+          "market": "US",
+          "tag": "광패키징/EMS",
+          "unit": "",
+          "decimals": 2,
+          "currency": "USD",
+          "price": 348.47,
+          "prev_close": 354.5,
+          "change": -6.03,
+          "change_pct": -1.7,
+          "change_5d_pct": -11.33,
+          "change_20d_pct": 20.29,
+          "as_of": "2026-12-24"
+        },
+        {
+          "symbol": "ALAB",
+          "name": "아스테라 랩스",
+          "market": "US",
+          "tag": "AI 인터커넥트",
+          "unit": "",
+          "decimals": 2,
+          "currency": "USD",
+          "price": 207.05,
+          "prev_close": 211.6,
+          "change": -4.55,
+          "change_pct": -2.15,
+          "change_5d_pct": -12.93,
+          "change_20d_pct": 8.78,
+          "as_of": "2026-12-24"
+        },
+        {
+          "symbol": "AAOI",
+          "name": "어플라이드 옵토",
+          "market": "US",
+          "tag": "데이터센터 광모듈",
+          "unit": "",
+          "decimals": 2,
+          "currency": "USD",
+          "price": 32.19,
+          "prev_close": 32.4,
+          "change": -0.21,
+          "change_pct": -0.65,
+          "change_5d_pct": -13.56,
+          "change_20d_pct": -13.05,
+          "as_of": "2026-12-24"
+        }
+      ],
+      "ai_power": [
+        {
+          "symbol": "GEV",
+          "name": "GE 버노바",
+          "market": "US",
+          "tag": "전력 터빈·그리드",
+          "unit": "",
+          "decimals": 2,
+          "currency": "USD",
+          "price": 813.74,
+          "prev_close": 811.18,
+          "change": 2.557,
+          "change_pct": 0.32,
+          "change_5d_pct": 1.06,
+          "change_20d_pct": 13.81,
+          "as_of": "2026-12-24"
+        },
+        {
+          "symbol": "CEG",
+          "name": "콘스텔레이션",
+          "market": "US",
+          "tag": "원전·전력",
+          "unit": "",
+          "decimals": 2,
+          "currency": "USD",
+          "price": 280.65,
+          "prev_close": 281.66,
+          "change": -1.005,
+          "change_pct": -0.36,
+          "change_5d_pct": 4.71,
+          "change_20d_pct": 19.29,
+          "as_of": "2026-12-24"
+        },
+        {
+          "symbol": "VRT",
+          "name": "버티브",
+          "market": "US",
+          "tag": "데이터센터 냉각",
+          "unit": "",
+          "decimals": 2,
+          "currency": "USD",
+          "price": 185.55,
+          "prev_close": 187.0,
+          "change": -1.45,
+          "change_pct": -0.78,
+          "change_5d_pct": -2.51,
+          "change_20d_pct": 7.03,
+          "as_of": "2026-12-24"
+        },
+        {
+          "symbol": "VST",
+          "name": "비스트라",
+          "market": "US",
+          "tag": "AI 전력 발전",
+          "unit": "",
+          "decimals": 2,
+          "currency": "USD",
+          "price": 148.74,
+          "prev_close": 148.26,
+          "change": 0.48,
+          "change_pct": 0.32,
+          "change_5d_pct": 9.77,
+          "change_20d_pct": 22.6,
+          "as_of": "2026-12-24"
+        },
+        {
+          "symbol": "HUT",
+          "name": "허트 8",
+          "market": "US",
+          "tag": "AI 데이터센터 전력",
+          "unit": "",
+          "decimals": 2,
+          "currency": "USD",
+          "price": 58.9,
+          "prev_close": 58.9,
+          "change": 0.0,
+          "change_pct": 0.0,
+          "change_5d_pct": -1.9,
+          "change_20d_pct": 20.62,
+          "as_of": "2026-12-24"
+        }
+      ],
+      "bigtech": [
+        {
+          "symbol": "AAPL",
+          "name": "애플",
+          "market": "US",
+          "tag": "M7",
+          "unit": "",
+          "decimals": 2,
+          "currency": "USD",
+          "price": 345.67,
+          "prev_close": 342.43,
+          "change": 3.24,
+          "change_pct": 0.95,
+          "change_5d_pct": 5.15,
+          "change_20d_pct": -2.79,
+          "as_of": "2026-12-24"
+        },
+        {
+          "symbol": "MSFT",
+          "name": "마이크로소프트",
+          "market": "US",
+          "tag": "M7",
+          "unit": "",
+          "decimals": 2,
+          "currency": "USD",
+          "price": 466.63,
+          "prev_close": 460.21,
+          "change": 6.42,
+          "change_pct": 1.4,
+          "change_5d_pct": 6.25,
+          "change_20d_pct": -4.76,
+          "as_of": "2026-12-24"
+        },
+        {
+          "symbol": "GOOGL",
+          "name": "알파벳",
+          "market": "US",
+          "tag": "M7",
+          "unit": "",
+          "decimals": 2,
+          "currency": "USD",
+          "price": 292.91,
+          "prev_close": 289.42,
+          "change": 3.49,
+          "change_pct": 1.21,
+          "change_5d_pct": 4.64,
+          "change_20d_pct": 7.25,
+          "as_of": "2026-12-24"
+        },
+        {
+          "symbol": "AMZN",
+          "name": "아마존",
+          "market": "US",
+          "tag": "M7",
+          "unit": "",
+          "decimals": 2,
+          "currency": "USD",
+          "price": 274.21,
+          "prev_close": 273.24,
+          "change": 0.97,
+          "change_pct": 0.35,
+          "change_5d_pct": 5.7,
+          "change_20d_pct": 12.18,
+          "as_of": "2026-12-24"
+        },
+        {
+          "symbol": "META",
+          "name": "메타",
+          "market": "US",
+          "tag": "M7",
+          "unit": "",
+          "decimals": 2,
+          "currency": "USD",
+          "price": 736.89,
+          "prev_close": 730.22,
+          "change": 6.67,
+          "change_pct": 0.91,
+          "change_5d_pct": 4.7,
+          "change_20d_pct": 20.82,
+          "as_of": "2026-12-24"
+        },
+        {
+          "symbol": "TSLA",
+          "name": "테슬라",
+          "market": "US",
+          "tag": "M7",
+          "unit": "",
+          "decimals": 2,
+          "currency": "USD",
+          "price": 393.52,
+          "prev_close": 394.02,
+          "change": -0.5,
+          "change_pct": -0.13,
+          "change_5d_pct": 4.65,
+          "change_20d_pct": 3.52,
+          "as_of": "2026-12-24"
+        },
+        {
+          "symbol": "SPCX",
+          "name": "스페이스X",
+          "market": "US",
+          "tag": "우주·AI",
+          "unit": "",
+          "decimals": 2,
+          "currency": "USD",
+          "price": 155.15,
+          "prev_close": 154.91,
+          "change": 0.24,
+          "change_pct": 0.15,
+          "change_5d_pct": 1.8,
+          "change_20d_pct": 21.74,
+          "as_of": "2026-12-24"
+        },
+        {
+          "symbol": "ANT",
+          "name": "앤트로픽",
+          "market": "US",
+          "tag": "AI 모델",
+          "unit": "",
+          "decimals": 2,
+          "currency": "USD",
+          "price": 157.05,
+          "prev_close": 152.91,
+          "change": 4.14,
+          "change_pct": 2.71,
+          "change_5d_pct": 14.22,
+          "change_20d_pct": 89.7,
+          "as_of": "2026-12-24"
+        },
+        {
+          "symbol": "ORCL",
+          "name": "오라클",
+          "market": "US",
+          "tag": "AI 클라우드",
+          "unit": "",
+          "decimals": 2,
+          "currency": "USD",
+          "price": 120.04,
+          "prev_close": 117.82,
+          "change": 2.22,
+          "change_pct": 1.88,
+          "change_5d_pct": 0.02,
+          "change_20d_pct": 15.56,
+          "as_of": "2026-12-24"
+        },
+        {
+          "symbol": "NFLX",
+          "name": "넷플릭스",
+          "market": "US",
+          "tag": "스트리밍",
+          "unit": "",
+          "decimals": 2,
+          "currency": "USD",
+          "price": 65.59,
+          "prev_close": 64.75,
+          "change": 0.84,
+          "change_pct": 1.3,
+          "change_5d_pct": 8.45,
+          "change_20d_pct": 10.4,
+          "as_of": "2026-12-24"
+        },
+        {
+          "symbol": "PLTR",
+          "name": "팔란티어",
+          "market": "US",
+          "tag": "AI 소프트웨어",
+          "unit": "",
+          "decimals": 2,
+          "currency": "USD",
+          "price": 208.16,
+          "prev_close": 207.83,
+          "change": 0.33,
+          "change_pct": 0.16,
+          "change_5d_pct": 6.86,
+          "change_20d_pct": 27.24,
+          "as_of": "2026-12-24"
+        },
+        {
+          "symbol": "CRM",
+          "name": "세일즈포스",
+          "market": "US",
+          "tag": "AI 에이전트",
+          "unit": "",
+          "decimals": 2,
+          "currency": "USD",
+          "price": 156.67,
+          "prev_close": 153.8,
+          "change": 2.87,
+          "change_pct": 1.87,
+          "change_5d_pct": -1.61,
+          "change_20d_pct": -20.56,
+          "as_of": "2026-12-24"
+        }
+      ],
+      "weekly_trend": [
+        {
+          "symbol": "CIBR",
+          "name": "사이버보안 ETF",
+          "market": "US",
+          "tag": "보안 ETF",
+          "unit": "",
+          "decimals": 2,
+          "currency": "USD",
+          "price": 119.2,
+          "prev_close": 118.21,
+          "change": 0.99,
+          "change_pct": 0.84,
+          "change_5d_pct": 6.81,
+          "change_20d_pct": 25.7,
+          "as_of": "2026-12-24"
+        },
+        {
+          "symbol": "PANW",
+          "name": "팔로알토",
+          "market": "US",
+          "tag": "AI 보안 대장",
+          "unit": "",
+          "decimals": 2,
+          "currency": "USD",
+          "price": 500.95,
+          "prev_close": 496.6,
+          "change": 4.35,
+          "change_pct": 0.88,
+          "change_5d_pct": 7.5,
+          "change_20d_pct": 40.66,
+          "as_of": "2026-12-24"
+        },
+        {
+          "symbol": "CRWD",
+          "name": "크라우드스트라이크",
+          "market": "US",
+          "tag": "엔드포인트 보안",
+          "unit": "",
+          "decimals": 2,
+          "currency": "USD",
+          "price": 259.64,
+          "prev_close": 257.07,
+          "change": 2.57,
+          "change_pct": 1.0,
+          "change_5d_pct": 7.69,
+          "change_20d_pct": 24.05,
+          "as_of": "2026-12-24"
+        },
+        {
+          "symbol": "FTNT",
+          "name": "포티넷",
+          "market": "US",
+          "tag": "네트워크 보안",
+          "unit": "",
+          "decimals": 2,
+          "currency": "USD",
+          "price": 202.14,
+          "prev_close": 199.41,
+          "change": 2.73,
+          "change_pct": 1.37,
+          "change_5d_pct": 12.63,
+          "change_20d_pct": 49.78,
+          "as_of": "2026-12-24"
+        },
+        {
+          "symbol": "ZS",
+          "name": "지스케일러",
+          "market": "US",
+          "tag": "클라우드 보안",
+          "unit": "",
+          "decimals": 2,
+          "currency": "USD",
+          "price": 289.42,
+          "prev_close": 287.24,
+          "change": 2.18,
+          "change_pct": 0.76,
+          "change_5d_pct": 7.63,
+          "change_20d_pct": 25.37,
+          "as_of": "2026-12-24"
+        },
+        {
+          "symbol": "IONQ",
+          "name": "아이온큐",
+          "market": "US",
+          "tag": "양자컴 대장",
+          "unit": "",
+          "decimals": 2,
+          "currency": "USD",
+          "price": 31.02,
+          "prev_close": 31.21,
+          "change": -0.19,
+          "change_pct": -0.61,
+          "change_5d_pct": -6.14,
+          "change_20d_pct": 31.78,
+          "as_of": "2026-12-24"
+        },
+        {
+          "symbol": "RGTI",
+          "name": "리게티",
+          "market": "US",
+          "tag": "양자컴",
+          "unit": "",
+          "decimals": 2,
+          "currency": "USD",
+          "price": 10.78,
+          "prev_close": 10.66,
+          "change": 0.12,
+          "change_pct": 1.13,
+          "change_5d_pct": -4.18,
+          "change_20d_pct": 37.32,
+          "as_of": "2026-12-24"
+        },
+        {
+          "symbol": "QBTS",
+          "name": "디웨이브",
+          "market": "US",
+          "tag": "양자 어닐링",
+          "unit": "",
+          "decimals": 2,
+          "currency": "USD",
+          "price": 9.18,
+          "prev_close": 8.97,
+          "change": 0.215,
+          "change_pct": 2.4,
+          "change_5d_pct": -1.5,
+          "change_20d_pct": 31.14,
+          "as_of": "2026-12-24"
+        },
+        {
+          "symbol": "LAES",
+          "name": "실SQ",
+          "market": "US",
+          "tag": "양자내성암호",
+          "unit": "",
+          "decimals": 2,
+          "currency": "USD",
+          "price": 2.36,
+          "prev_close": 2.43,
+          "change": -0.07,
+          "change_pct": -2.88,
+          "change_5d_pct": -18.62,
+          "change_20d_pct": 120.56,
+          "as_of": "2026-12-24"
+        }
+      ],
+      "us_sectors": [
+        {
+          "symbol": "XLK",
+          "name": "기술·IT",
+          "market": "US",
+          "tag": "GICS",
+          "unit": "",
+          "decimals": 2,
+          "currency": "USD",
+          "price": 167.56,
+          "prev_close": 166.81,
+          "change": 0.75,
+          "change_pct": 0.45,
+          "change_5d_pct": 1.26,
+          "change_20d_pct": 7.56,
+          "as_of": "2026-12-24"
+        },
+        {
+          "symbol": "XLC",
+          "name": "커뮤니케이션",
+          "market": "US",
+          "tag": "GICS",
+          "unit": "",
+          "decimals": 2,
+          "currency": "USD",
+          "price": 118.03,
+          "prev_close": 116.62,
+          "change": 1.41,
+          "change_pct": 1.21,
+          "change_5d_pct": 6.22,
+          "change_20d_pct": 12.0,
+          "as_of": "2026-12-24"
+        },
+        {
+          "symbol": "XLF",
+          "name": "금융",
+          "market": "US",
+          "tag": "GICS",
+          "unit": "",
+          "decimals": 2,
+          "currency": "USD",
+          "price": 56.1,
+          "prev_close": 55.52,
+          "change": 0.58,
+          "change_pct": 1.04,
+          "change_5d_pct": 3.41,
+          "change_20d_pct": -0.73,
+          "as_of": "2026-12-24"
+        },
+        {
+          "symbol": "XLV",
+          "name": "헬스케어",
+          "market": "US",
+          "tag": "GICS",
+          "unit": "",
+          "decimals": 2,
+          "currency": "USD",
+          "price": 181.48,
+          "prev_close": 179.76,
+          "change": 1.72,
+          "change_pct": 0.96,
+          "change_5d_pct": 2.07,
+          "change_20d_pct": -1.2,
+          "as_of": "2026-12-24"
+        },
+        {
+          "symbol": "XLE",
+          "name": "에너지",
+          "market": "US",
+          "tag": "GICS",
+          "unit": "",
+          "decimals": 2,
+          "currency": "USD",
+          "price": 62.08,
+          "prev_close": 61.54,
+          "change": 0.54,
+          "change_pct": 0.88,
+          "change_5d_pct": 5.78,
+          "change_20d_pct": 1.94,
+          "as_of": "2026-12-24"
+        },
+        {
+          "symbol": "XLI",
+          "name": "산업재",
+          "market": "US",
+          "tag": "GICS",
+          "unit": "",
+          "decimals": 2,
+          "currency": "USD",
+          "price": 169.66,
+          "prev_close": 168.57,
+          "change": 1.09,
+          "change_pct": 0.65,
+          "change_5d_pct": 3.68,
+          "change_20d_pct": 4.12,
+          "as_of": "2026-12-24"
+        },
+        {
+          "symbol": "XLY",
+          "name": "임의소비재",
+          "market": "US",
+          "tag": "GICS",
+          "unit": "",
+          "decimals": 2,
+          "currency": "USD",
+          "price": 119.01,
+          "prev_close": 118.39,
+          "change": 0.62,
+          "change_pct": 0.52,
+          "change_5d_pct": 3.16,
+          "change_20d_pct": 1.29,
+          "as_of": "2026-12-24"
+        },
+        {
+          "symbol": "XLP",
+          "name": "필수소비재",
+          "market": "US",
+          "tag": "GICS",
+          "unit": "",
+          "decimals": 2,
+          "currency": "USD",
+          "price": 89.01,
+          "prev_close": 88.37,
+          "change": 0.64,
+          "change_pct": 0.72,
+          "change_5d_pct": 1.12,
+          "change_20d_pct": -3.56,
+          "as_of": "2026-12-24"
+        },
+        {
+          "symbol": "XLU",
+          "name": "유틸리티",
+          "market": "US",
+          "tag": "GICS",
+          "unit": "",
+          "decimals": 2,
+          "currency": "USD",
+          "price": 43.69,
+          "prev_close": 43.35,
+          "change": 0.34,
+          "change_pct": 0.78,
+          "change_5d_pct": 2.27,
+          "change_20d_pct": 0.18,
+          "as_of": "2026-12-24"
+        },
+        {
+          "symbol": "XLB",
+          "name": "소재",
+          "market": "US",
+          "tag": "GICS",
+          "unit": "",
+          "decimals": 2,
+          "currency": "USD",
+          "price": 49.73,
+          "prev_close": 49.31,
+          "change": 0.42,
+          "change_pct": 0.85,
+          "change_5d_pct": 2.6,
+          "change_20d_pct": -2.89,
+          "as_of": "2026-12-24"
+        },
+        {
+          "symbol": "XLRE",
+          "name": "부동산",
+          "market": "US",
+          "tag": "GICS",
+          "unit": "",
+          "decimals": 2,
+          "currency": "USD",
+          "price": 45.17,
+          "prev_close": 44.64,
+          "change": 0.53,
+          "change_pct": 1.19,
+          "change_5d_pct": 2.17,
+          "change_20d_pct": 2.99,
+          "as_of": "2026-12-24"
+        },
+        {
+          "symbol": "ITA",
+          "name": "방산·우주",
+          "market": "US",
+          "tag": "테마",
+          "unit": "",
+          "decimals": 2,
+          "currency": "USD",
+          "price": 75.85,
+          "prev_close": 75.31,
+          "change": 0.54,
+          "change_pct": 0.72,
+          "change_5d_pct": 6.08,
+          "change_20d_pct": 10.3,
+          "as_of": "2026-12-24"
+        },
+        {
+          "symbol": "XBI",
+          "name": "바이오",
+          "market": "US",
+          "tag": "테마",
+          "unit": "",
+          "decimals": 2,
+          "currency": "USD",
+          "price": 157.14,
+          "prev_close": 157.14,
+          "change": 0.0,
+          "change_pct": 0.0,
+          "change_5d_pct": -2.11,
+          "change_20d_pct": 0.34,
+          "as_of": "2026-12-24"
+        },
+        {
+          "symbol": "CIBR",
+          "name": "사이버보안",
+          "market": "US",
+          "tag": "테마",
+          "unit": "",
+          "decimals": 2,
+          "currency": "USD",
+          "price": 119.2,
+          "prev_close": 118.21,
+          "change": 0.99,
+          "change_pct": 0.84,
+          "change_5d_pct": 6.81,
+          "change_20d_pct": 25.7,
+          "as_of": "2026-12-24"
+        }
+      ],
+      "kr_sectors": [
+        {
+          "symbol": "091160.KS",
+          "name": "반도체",
+          "market": "KR",
+          "tag": "KODEX",
+          "unit": "",
+          "decimals": 0,
+          "currency": "KRW",
+          "price": 86535.0,
+          "prev_close": 89085.0,
+          "change": -2550.0,
+          "change_pct": -2.86,
+          "change_5d_pct": -5.74,
+          "change_20d_pct": -1.2,
+          "as_of": "2026-12-28"
+        },
+        {
+          "symbol": "305720.KS",
+          "name": "2차전지",
+          "market": "KR",
+          "tag": "KODEX",
+          "unit": "",
+          "decimals": 0,
+          "currency": "KRW",
+          "price": 12740.0,
+          "prev_close": 12625.0,
+          "change": 115.0,
+          "change_pct": 0.91,
+          "change_5d_pct": -3.48,
+          "change_20d_pct": 3.41,
+          "as_of": "2026-12-28"
+        },
+        {
+          "symbol": "091180.KS",
+          "name": "자동차",
+          "market": "KR",
+          "tag": "KODEX",
+          "unit": "",
+          "decimals": 0,
+          "currency": "KRW",
+          "price": 25800.0,
+          "prev_close": 26360.0,
+          "change": -560.0,
+          "change_pct": -2.12,
+          "change_5d_pct": 8.24,
+          "change_20d_pct": 18.73,
+          "as_of": "2026-12-28"
+        },
+        {
+          "symbol": "244580.KS",
+          "name": "바이오",
+          "market": "KR",
+          "tag": "KODEX",
+          "unit": "",
+          "decimals": 0,
+          "currency": "KRW",
+          "price": 8210.0,
+          "prev_close": 8000.0,
+          "change": 210.0,
+          "change_pct": 2.62,
+          "change_5d_pct": 0.12,
+          "change_20d_pct": 2.11,
+          "as_of": "2026-12-28"
+        },
+        {
+          "symbol": "091170.KS",
+          "name": "은행",
+          "market": "KR",
+          "tag": "KODEX",
+          "unit": "",
+          "decimals": 0,
+          "currency": "KRW",
+          "price": 13870.0,
+          "prev_close": 13925.0,
+          "change": -55.0,
+          "change_pct": -0.39,
+          "change_5d_pct": 4.01,
+          "change_20d_pct": -1.18,
+          "as_of": "2026-12-28"
+        },
+        {
+          "symbol": "139230.KS",
+          "name": "중공업",
+          "market": "KR",
+          "tag": "TIGER",
+          "unit": "",
+          "decimals": 0,
+          "currency": "KRW",
+          "price": 8835.0,
+          "prev_close": 9010.0,
+          "change": -175.0,
+          "change_pct": -1.94,
+          "change_5d_pct": 1.03,
+          "change_20d_pct": 16.25,
+          "as_of": "2026-12-28"
+        },
+        {
+          "symbol": "449450.KS",
+          "name": "방산",
+          "market": "KR",
+          "tag": "PLUS",
+          "unit": "",
+          "decimals": 0,
+          "currency": "KRW",
+          "price": 36055.0,
+          "prev_close": 36470.0,
+          "change": -415.0,
+          "change_pct": -1.14,
+          "change_5d_pct": 7.68,
+          "change_20d_pct": 11.42,
+          "as_of": "2026-12-28"
+        },
+        {
+          "symbol": "466920.KS",
+          "name": "조선",
+          "market": "KR",
+          "tag": "SOL",
+          "unit": "",
+          "decimals": 0,
+          "currency": "KRW",
+          "price": 18780.0,
+          "prev_close": 19320.0,
+          "change": -540.0,
+          "change_pct": -2.8,
+          "change_5d_pct": -1.93,
+          "change_20d_pct": 10.15,
+          "as_of": "2026-12-28"
+        },
+        {
+          "symbol": "487240.KS",
+          "name": "AI전력설비",
+          "market": "KR",
+          "tag": "KODEX",
+          "unit": "",
+          "decimals": 0,
+          "currency": "KRW",
+          "price": 27420.0,
+          "prev_close": 27750.0,
+          "change": -330.0,
+          "change_pct": -1.19,
+          "change_5d_pct": 0.09,
+          "change_20d_pct": 25.75,
+          "as_of": "2026-12-28"
+        },
+        {
+          "symbol": "266360.KS",
+          "name": "미디어·엔터",
+          "market": "KR",
+          "tag": "KODEX",
+          "unit": "",
+          "decimals": 0,
+          "currency": "KRW",
+          "price": 8850.0,
+          "prev_close": 8875.0,
+          "change": -25.0,
+          "change_pct": -0.28,
+          "change_5d_pct": 4.0,
+          "change_20d_pct": -3.7,
+          "as_of": "2026-12-28"
+        },
+        {
+          "symbol": "117700.KS",
+          "name": "건설",
+          "market": "KR",
+          "tag": "KODEX",
+          "unit": "",
+          "decimals": 0,
+          "currency": "KRW",
+          "price": 6100.0,
+          "prev_close": 6295.0,
+          "change": -195.0,
+          "change_pct": -3.1,
+          "change_5d_pct": 1.08,
+          "change_20d_pct": 14.23,
+          "as_of": "2026-12-28"
+        },
+        {
+          "symbol": "139260.KS",
+          "name": "IT",
+          "market": "KR",
+          "tag": "TIGER",
+          "unit": "",
+          "decimals": 0,
+          "currency": "KRW",
+          "price": 96645.0,
+          "prev_close": 99035.0,
+          "change": -2390.0,
+          "change_pct": -2.41,
+          "change_5d_pct": -2.4,
+          "change_20d_pct": 5.57,
+          "as_of": "2026-12-28"
+        }
+      ]
+    },
+    "hot_feed": [
+      {
+        "symbol": "AGLT",
+        "name": "Agility Robotics, In",
+        "price": 17.86,
+        "change_pct": 22.83,
+        "mentions": null,
+        "source_tag": "급등",
+        "currency": "USD",
+        "decimals": 2
+      },
+      {
+        "symbol": "MAAS",
+        "name": "Maase Inc.",
+        "price": 24.3,
+        "change_pct": 18.94,
+        "mentions": null,
+        "source_tag": "급등",
+        "currency": "USD",
+        "decimals": 2
+      },
+      {
+        "symbol": "LYCA",
+        "name": "Lycia Therapeutics, ",
+        "price": 46.81,
+        "change_pct": 10.19,
+        "mentions": null,
+        "source_tag": "급등",
+        "currency": "USD",
+        "decimals": 2
+      },
+      {
+        "symbol": "ONDS",
+        "name": "Ondas Inc",
+        "price": 5.17,
+        "change_pct": 10.0,
+        "mentions": null,
+        "source_tag": "급등",
+        "currency": "USD",
+        "decimals": 2
+      },
+      {
+        "symbol": "GLXY",
+        "name": "Galaxy Digital Inc.",
+        "price": 10.7,
+        "change_pct": 8.85,
+        "mentions": null,
+        "source_tag": "급등",
+        "currency": "USD",
+        "decimals": 2
+      },
+      {
+        "symbol": "IREN",
+        "name": "IREN LIMITED",
+        "price": 13.74,
+        "change_pct": 8.62,
+        "mentions": null,
+        "source_tag": "급등",
+        "currency": "USD",
+        "decimals": 2
+      },
+      {
+        "symbol": "XE",
+        "name": "X-Energy, Inc.",
+        "price": 10.75,
+        "change_pct": 7.39,
+        "mentions": null,
+        "source_tag": "급등",
+        "currency": "USD",
+        "decimals": 2
+      },
+      {
+        "symbol": "USAR",
+        "name": "USA Rare Earth Inc",
+        "price": 6.09,
+        "change_pct": 4.73,
+        "mentions": null,
+        "source_tag": "ST",
+        "currency": "USD",
+        "decimals": 2
+      },
+      {
+        "symbol": "ANGX",
+        "name": "Angel Studios, Inc.",
+        "price": 5.13,
+        "change_pct": -4.47,
+        "mentions": null,
+        "source_tag": "ST",
+        "currency": "USD",
+        "decimals": 2
+      },
+      {
+        "symbol": "MP",
+        "name": "MP Materials Corpora",
+        "price": 41.56,
+        "change_pct": 3.69,
+        "mentions": null,
+        "source_tag": "ST",
+        "currency": "USD",
+        "decimals": 2
+      },
+      {
+        "symbol": "RGNX",
+        "name": "Regenxbio Inc",
+        "price": 6.67,
+        "change_pct": 1.68,
+        "mentions": null,
+        "source_tag": "ST",
+        "currency": "USD",
+        "decimals": 2
+      },
+      {
+        "symbol": "SMCI",
+        "name": "Super Micro Computer",
+        "price": 27.68,
+        "change_pct": 1.02,
+        "mentions": null,
+        "source_tag": "ST",
+        "currency": "USD",
+        "decimals": 2
+      },
+      {
+        "symbol": "CHPT",
+        "name": "ChargePoint Holdings",
+        "price": 12.75,
+        "change_pct": 0.39,
+        "mentions": null,
+        "source_tag": "ST",
+        "currency": "USD",
+        "decimals": 2
+      },
+      {
+        "symbol": "GLD",
+        "name": "SPDR Gold Shares ETF",
+        "price": 332.44,
+        "change_pct": 0.34,
+        "mentions": null,
+        "source_tag": "ST",
+        "currency": "USD",
+        "decimals": 2
+      }
+    ],
+    "sector_rotation": {
+      "us": {
+        "1d": {
+          "leaders": [
+            {
+              "symbol": "XLC",
+              "name": "커뮤니케이션",
+              "pct": 1.21
+            },
+            {
+              "symbol": "XLRE",
+              "name": "부동산",
+              "pct": 1.19
+            },
+            {
+              "symbol": "XLF",
+              "name": "금융",
+              "pct": 1.04
+            }
+          ],
+          "laggards": [
+            {
+              "symbol": "XBI",
+              "name": "바이오",
+              "pct": 0.0
+            },
+            {
+              "symbol": "XLK",
+              "name": "기술·IT",
+              "pct": 0.45
+            },
+            {
+              "symbol": "XLY",
+              "name": "임의소비재",
+              "pct": 0.52
+            }
+          ]
+        },
+        "5d": {
+          "leaders": [
+            {
+              "symbol": "CIBR",
+              "name": "사이버보안",
+              "pct": 6.81
+            },
+            {
+              "symbol": "XLC",
+              "name": "커뮤니케이션",
+              "pct": 6.22
+            },
+            {
+              "symbol": "ITA",
+              "name": "방산·우주",
+              "pct": 6.08
+            }
+          ],
+          "laggards": [
+            {
+              "symbol": "XBI",
+              "name": "바이오",
+              "pct": -2.11
+            },
+            {
+              "symbol": "XLP",
+              "name": "필수소비재",
+              "pct": 1.12
+            },
+            {
+              "symbol": "XLK",
+              "name": "기술·IT",
+              "pct": 1.26
+            }
+          ]
+        },
+        "20d": {
+          "leaders": [
+            {
+              "symbol": "CIBR",
+              "name": "사이버보안",
+              "pct": 25.7
+            },
+            {
+              "symbol": "XLC",
+              "name": "커뮤니케이션",
+              "pct": 12.0
+            },
+            {
+              "symbol": "ITA",
+              "name": "방산·우주",
+              "pct": 10.3
+            }
+          ],
+          "laggards": [
+            {
+              "symbol": "XLP",
+              "name": "필수소비재",
+              "pct": -3.56
+            },
+            {
+              "symbol": "XLB",
+              "name": "소재",
+              "pct": -2.89
+            },
+            {
+              "symbol": "XLV",
+              "name": "헬스케어",
+              "pct": -1.2
+            }
+          ]
+        }
+      },
+      "kr": {
+        "1d": {
+          "leaders": [
+            {
+              "symbol": "244580.KS",
+              "name": "바이오",
+              "pct": 2.62
+            },
+            {
+              "symbol": "305720.KS",
+              "name": "2차전지",
+              "pct": 0.91
+            },
+            {
+              "symbol": "266360.KS",
+              "name": "미디어·엔터",
+              "pct": -0.28
+            }
+          ],
+          "laggards": [
+            {
+              "symbol": "117700.KS",
+              "name": "건설",
+              "pct": -3.1
+            },
+            {
+              "symbol": "091160.KS",
+              "name": "반도체",
+              "pct": -2.86
+            },
+            {
+              "symbol": "466920.KS",
+              "name": "조선",
+              "pct": -2.8
+            }
+          ]
+        },
+        "5d": {
+          "leaders": [
+            {
+              "symbol": "091180.KS",
+              "name": "자동차",
+              "pct": 8.24
+            },
+            {
+              "symbol": "449450.KS",
+              "name": "방산",
+              "pct": 7.68
+            },
+            {
+              "symbol": "091170.KS",
+              "name": "은행",
+              "pct": 4.01
+            }
+          ],
+          "laggards": [
+            {
+              "symbol": "091160.KS",
+              "name": "반도체",
+              "pct": -5.74
+            },
+            {
+              "symbol": "305720.KS",
+              "name": "2차전지",
+              "pct": -3.48
+            },
+            {
+              "symbol": "139260.KS",
+              "name": "IT",
+              "pct": -2.4
+            }
+          ]
+        },
+        "20d": {
+          "leaders": [
+            {
+              "symbol": "487240.KS",
+              "name": "AI전력설비",
+              "pct": 25.75
+            },
+            {
+              "symbol": "091180.KS",
+              "name": "자동차",
+              "pct": 18.73
+            },
+            {
+              "symbol": "139230.KS",
+              "name": "중공업",
+              "pct": 16.25
+            }
+          ],
+          "laggards": [
+            {
+              "symbol": "266360.KS",
+              "name": "미디어·엔터",
+              "pct": -3.7
+            },
+            {
+              "symbol": "091160.KS",
+              "name": "반도체",
+              "pct": -1.2
+            },
+            {
+              "symbol": "091170.KS",
+              "name": "은행",
+              "pct": -1.18
+            }
+          ]
+        }
+      }
+    }
+  },
+  "briefings": {
+    "kr_afternoon": {
+      "date_et": "2026-12-28",
+      "slot_key": "kr_afternoon",
+      "slot_label": "한국장 14시 심화",
+      "headline": "KOSPI 1.93% 하락 속 반도체 약세, 알상무 연말 보수적 분할 매수 제시",
+      "executive_summary": [
+        "**KOSPI** 5,160.35(-1.93%) 하락, **KOSDAQ** 738.26(+0.01%) 보합권 방어, **USD/KRW** 1,336.3원(+0.26%) 소폭 상승",
+        "**삼성전자** 180,600원(-2.17%)·**SK하이닉스** 1,139,000원(-3.72%) 동반 조정, **반도체** 5일 기준 국내 최하위(-5.74%) 부진 지속",
+        "12월 24일 종가 기준 **S&P 500**(+0.72%)·**NASDAQ**(+0.63%) 상승 속 **SOX**(-0.88%)·**광통신** 주요 종목 단기 차익 실현",
+        "신규 **알상무** 방송은 연말 3거래일 한산한 장세와 **연준 긴축** 부담을 지목, 산타 랠리 기대 자제 및 **KOSPI** 저가 분할 매수 권고"
+      ],
+      "broadcast_highlights": [
+        {
+          "channel": "위폴",
+          "comment": "이번 수집 회차 신규 방송 없음(직접 언급 없음)"
+        },
+        {
+          "channel": "알상무",
+          "comment": "연말 한산한 장세 속 **메모리 반도체** 상대적 약세와 **삼성전자**·**SK하이닉스** 차익 실현 압력 지적, 2027년 **연준 긴축**과 **스타게이트** 등 정책 주도 AI 과잉 투자 후유증 경계"
+        },
+        {
+          "channel": "알상무",
+          "comment": "산타 랠리 확률 낮게 평가 및 연초 급락 가능성 유의, 퇴직연금 등 하단 지지 자금 근거로 **KOSPI** 중심 소규모·느린 분할 매수 제안"
+        }
+      ],
+      "sector_radar": {
+        "indices": "12월 28일 14시 기준 **KOSPI** 5,160.35(-101.71pt, -1.93%, 5일 +0.19%), **KOSDAQ** 738.26(+0.04pt, +0.01%, 5일 -1.16%), **USD/KRW** 1,336.3원(+3.48원, +0.26%) 기록. 12월 24일 종가 기준 미국 증시는 **S&P 500** 7,430.93(+0.72%), **NASDAQ** 25,187.15(+0.63%), **DOW** 50,539.15(+0.88%), **VIX** 14.82(-5.48%)로 안정세 유지, 반면 **US 10Y** 5.028%(보합, 20일 +3.71%)와 **DXY** 106.3(+0.22%, 20일 +2.53%) 고금리·강달러 부담 잔존",
+        "semiconductors": "12월 24일 종가 기준 **SOX** 9,743.25(-0.88%, 5일 -4.29%), **SOXX** 141.76달러(-1.03%, 5일 -4.72%), **SOXL** 38.77달러(-3.56%, 5일 -14.04%) 하락하며 20일 급등 이후 단기 숨고르기 진행. **엔비디아(NVDA)** 141.83달러(+0.67%)만 반등했고 **브로드컴(AVGO)**(-0.4%), **TSMC(TSM)**(-0.94%), **마이크론(MU)**(-0.95%, 5일 -11.59%), **AMD(AMD)**(-1.27%), **ARM(ARM)**(-1.9%), **ASML(ASML)**(-1.93%) 약세. 핵심 추적 종목 **마벨 테크놀로지(MRVL)** 160.61달러(-2.13%, 5일 -9.1%), **세레브라스(CBRS)** 131.31달러(-0.05%, 5일 -7.2%, 20일 +46.42%)도 단기 조정 구간 전개",
+        "optical": "12월 24일 종가 기준 **아리스타 네트웍스(ANET)** 234.54달러(+0.19%, 5일 +6.77%, 20일 +43.02%)를 제외한 광통신·인터커넥트 전반 약세. 핵심 추적 종목 **루멘텀(LITE)** 632.33달러(-1.81%, 5일 -9.59%, 20일 +32.68%), **어플라이드 옵토(AAOI)** 32.19달러(-0.65%, 5일 -13.56%, 20일 -13.05%) 동반 부진. **시에나(CIEN)**(-3.11%, 5일 -10.26%), **아스테라 랩스(ALAB)**(-2.15%, 5일 -12.93%), **코닝(GLW)**(-1.93%), **패브리넷(FN)**(-1.7%, 5일 -11.33%), **코히런트(COHR)**(-1.64%, 5일 -10.43%) 모두 5일 기준 10% 안팎 조정 기록",
+        "kr_semi": "12월 28일 오후장 기준 **삼성전자** 180,600원(-4,000원, -2.17%, 5일 +1.4%, 20일 +0.84%)으로 18만원대 지지력 시험, **SK하이닉스** 1,139,000원(-44,000원, -3.72%, 5일 -7.02%, 20일 +2.61%) 낙폭 확대, **한미반도체** 159,700원(-3.45%, 5일 -10.18%) 약세 동조. AI 전력 인프라 종목 **산일전기** 133,700원(-1.98%, 5일 -5.45%, 20일 +29.18%)과 **HD현대일렉트릭** 545,000원(-1.27%, 20일 +30.23%)도 단기 차익 매물 출회(참고: 미국 **허트 8(HUT)** 58.90달러 보합, 20일 +20.62%). 외국인·기관 순매수 금액 수치는 입력 데이터 미포함, **알상무** 방송은 메모리 반도체 수급 부담과 실적 의구심 확대 언급",
+        "market_rotation": "최근 5일 미국 주도 섹터는 **사이버보안 ETF(CIBR)**(+6.81%, 20일 +25.7%), **커뮤니케이션 ETF(XLC)**(+6.22%), **방산·우주 ETF(ITA)**(+6.08%) 순으로 **AI 보안·양자** 테마(**포티넷(FTNT)** 20일 +49.78%) 강세 부각, 부진 섹터는 **바이오 ETF(XBI)**(-2.11%), **필수소비재 ETF(XLP)**(+1.12%), **기술·IT ETF(XLK)**(+1.26%). 최근 5일 한국 주도 섹터는 **자동차**(+8.24%), **방산**(+7.68%), **은행**(+4.01%) 강세, 부진 섹터는 **반도체**(-5.74%), **2차전지**(-3.48%), **IT**(-2.4%) 순. 당일 오후장 기준 **바이오**(+2.62%, **삼성바이오로직스** +2.38%)·**2차전지**(+0.91%) 방어, **건설**(-3.1%)·**반도체**(-2.86%)·**조선**(-2.8%) 약세 및 최근 5일 급등했던 **현대차**(-4.89%)·**LG전자**(-3.91%) 차익 실현"
+      },
+      "checkpoints": [
+        "**삼성전자** 18만원선 지지 여부 및 **SK하이닉스**·**한미반도체** 오후장 종가 회복세 점검",
+        "연말 잔여 2거래일(화·수) 동안 국내 **반도체** 수급 부담 완화 및 **바이오**·**방산**·**은행** 순환매 지속 여부 확인",
+        "12월 28일 밤 미국 증시 재개 시 **US 10Y**(5.028%)·**DXY**(106.3) 변동성과 **SOXX**·**루멘텀(LITE)**·**어플라이드 옵토(AAOI)**·**마벨 테크놀로지(MRVL)**·**허트 8(HUT)**·**세레브라스(CBRS)** 단기 반등 촉매 모니터링",
+        "**AI 보안·양자** 테마 주도력(**포티넷(FTNT)** 등) 지속 여부 및 연초 첫 영업일 변동성 대비 리스크 관리 점검"
+      ],
+      "video_summaries": [
+        {
+          "video_id": "VspiAdVTTHU",
+          "channel_key": "rsangmoo",
+          "channel_name": "알상무",
+          "title": "당일전략 (1228 월)",
+          "url": "https://www.youtube.com/watch?v=VspiAdVTTHU",
+          "published_at": "2026-12-27T23:37:01Z",
+          "takeaways": [
+            "한국 증시 연말 3거래일(월~수)만 개장하는 한산한 장세, 뚜렷한 추세보다 차익 실현 및 지엽적 이슈 중심 등락 예상",
+            "일본 SB 에너지 상장 지연 등 아시아 증시 약세와 **메모리 반도체** 상대적 부진 지적, **삼성전자**·**SK하이닉스** 프리장 약세는 반발 차익 실현 성격으로 해석",
+            "2027년 **연준 긴축** 기조 및 물가 부담 지속 전망, **스타게이트** 등 정책 주도 AI 과잉 투자 후유증 소화 시간 필요",
+            "산타 랠리 확률 낮게 판단하며 연초 첫 영업일 급락 가능성 유의, 퇴직연금 등 하단 지지 자금 존재 근거로 **KOSPI** 소규모 분할 매수(일일 투입 가능 금액 1% 수준) 제시"
+          ],
+          "mentioned_tickers": [
+            "KOSPI",
+            "삼성전자",
+            "SK하이닉스"
+          ],
+          "sector_relevance": "**메모리 반도체** 수급 부담·실적 의구심과 **연준 긴축** 매크로 경계를 강조, **광통신** 및 미국 개별 반도체 종목 직접 언급 없음"
+        }
+      ],
+      "generated_at_utc": "2026-12-28T05:03:13Z",
+      "model_used": "agy-scheduled"
+    }
+  },
+  "youtube": [
+    {
+      "video_id": "VspiAdVTTHU",
+      "channel_key": "rsangmoo",
+      "channel_name": "알상무",
+      "title": "당일전략 (1228 월)",
+      "url": "https://www.youtube.com/watch?v=VspiAdVTTHU",
+      "published_at": "2026-12-27T23:37:01Z",
+      "duration_sec": 815,
+      "status": "summarized",
+      "takeaways": [
+        "한국 증시 연말 3거래일(월~수)만 개장하는 한산한 장세, 뚜렷한 추세보다 차익 실현 및 지엽적 이슈 중심 등락 예상",
+        "일본 SB 에너지 상장 지연 등 아시아 증시 약세와 **메모리 반도체** 상대적 부진 지적, **삼성전자**·**SK하이닉스** 프리장 약세는 반발 차익 실현 성격으로 해석",
+        "2027년 **연준 긴축** 기조 및 물가 부담 지속 전망, **스타게이트** 등 정책 주도 AI 과잉 투자 후유증 소화 시간 필요",
+        "산타 랠리 확률 낮게 판단하며 연초 첫 영업일 급락 가능성 유의, 퇴직연금 등 하단 지지 자금 존재 근거로 **KOSPI** 소규모 분할 매수(일일 투입 가능 금액 1% 수준) 제시"
+      ],
+      "mentioned_tickers": [
+        "KOSPI",
+        "삼성전자",
+        "SK하이닉스"
+      ],
+      "sector_relevance": "**메모리 반도체** 수급 부담·실적 의구심과 **연준 긴축** 매크로 경계를 강조, **광통신** 및 미국 개별 반도체 종목 직접 언급 없음"
+    },
+    {
+      "video_id": "nhdW0OzQrTs",
+      "channel_key": "rsangmoo",
+      "channel_name": "알상무",
+      "title": "다음 주도 삽니다. 조금씩.                                                                  [ 지표추적자 12/27 ]",
+      "url": "https://www.youtube.com/watch?v=nhdW0OzQrTs",
+      "published_at": "2026-12-27T09:51:11Z",
+      "duration_sec": 4220,
+      "status": "summarized",
+      "takeaways": [
+        "NASDAQ 일봉은 24일 조기 폐장 기준 60일 이동평균선에 닿아 단기 저항 구간에 있고, 주봉은 60주선 회복 후 20주선에 접근했으며 월봉은 20월선(약 24,000선) 지지를 확인했습니다. 니케이 225는 60,000포인트 및 60주선 공방 중으로 중장기 조정 가능성 의견을 제시했습니다.",
+        "원/달러 환율은 방송에서 1,339원 부근(1,330원 중반대)으로 60일선 위 흐름을 점검했고, 미국채 10년물 금리는 5% 수준(기준금리 상단 4.25% 언급)으로 스프레드가 축소된 만큼 조기 금리 인하 기대는 경계해야 한다고 설명했습니다.",
+        "월요일 영국과 유럽 휴장, 목요일(31일) 한국과 일본 휴장으로 거래가 얇은 주간이므로 적극 매매보다 지수 위주 분할 접근을 제시했으며, 연말 마감에서 KOSPI는 상승, NASDAQ은 하락, 삼성전자(005930.KS)는 배당 수요로 버티고 SK하이닉스(000660.KS)는 약세를 보일 수 있다는 의견을 밝혔습니다. 금융지주와 증권주 일부도 밸류와 차트가 양호하다고 덧붙였습니다."
+      ],
+      "mentioned_tickers": [
+        "KOSPI",
+        "KOSDAQ",
+        "NASDAQ",
+        "USD/KRW",
+        "US 10Y",
+        "삼성전자(005930.KS)",
+        "SK하이닉스(000660.KS)"
+      ],
+      "sector_relevance": "연말 저유동성 구간에서 지수 저항과 금리 및 환율 수준을 점검하고 삼성전자(005930.KS)와 SK하이닉스(000660.KS)의 단기 차별화 가능성을 제시했습니다. 광통신 섹터는 직접 언급 없음."
+    },
+    {
+      "video_id": "qkhqxY8GHXA",
+      "channel_key": "moneycomics",
+      "channel_name": "머니코믹스",
+      "title": "산타 카리나 차렷",
+      "url": "https://www.youtube.com/watch?v=qkhqxY8GHXA",
+      "published_at": "2026-12-26T09:00:04Z",
+      "duration_sec": 634,
+      "status": "summarized",
+      "takeaways": [
+        "연말 산타 복장을 하고 등산에 나선 예능형 브이로그 콘텐츠로, 심층 시장 분석이나 투자 전략 설명은 없었습니다.",
+        "초반에 산타 랠리를 언급하며 심텍 -7%, 알테오젠 -5%, 삼성전기 7% 등락을 가볍게 거론했고, CPI(소비자 물가 지수)는 예상 부합 여부가 핵심이라는 농담 섞인 대화를 나누었습니다.",
+        "정상에서 삼성전자(005930.KS), SK하이닉스(000660.KS), 현대차, 삼성전기, 하나금융지주, KT&G, LS ELECTRIC 및 KODEX 코스피, TIGER 미국 S&P 500 등을 구호처럼 외친 뒤 협찬 광고로 마무리했습니다."
+      ],
+      "mentioned_tickers": [
+        "삼성전자(005930.KS)",
+        "SK하이닉스(000660.KS)",
+        "KOSPI",
+        "S&P 500",
+        "NASDAQ"
+      ],
+      "sector_relevance": "연말 예능 브이로그 특성상 반도체와 광통신 업황 및 미국 핵심 추적 종목에 대한 실질적 분석은 없습니다."
+    },
+    {
+      "video_id": "ojXU_zz0fQA",
+      "channel_key": "rsangmoo",
+      "channel_name": "알상무",
+      "title": "미장은 지금 원년멤버!     [ 2026년 미장 결산 특집 ]",
+      "url": "https://www.youtube.com/watch?v=ojXU_zz0fQA",
+      "published_at": "2026-12-25T10:00:35Z",
+      "duration_sec": 4669,
+      "status": "summarized",
+      "takeaways": [
+        "2026년 미국 증시 4대 충격으로 **관세 전쟁**, **이란 전쟁·유가 급등**, **워시 연준 금리 인상**, **4분기 AI 쇼크** 지목",
+        "M7 부진 속 헬스케어·필수소비재·에너지 순환매, **엔비디아(NVDA)** 밸류에이션 급락 이후 분할 접근 가능 구간 언급",
+        "2027년 최상위 변수로 **연준 피벗 여부**와 **달러 강세** 강조, 미국 주식 24시간 7일 거래 확대 트렌드 점검"
+      ],
+      "mentioned_tickers": [
+        "엔비디아(NVDA)",
+        "S&P 500",
+        "DXY",
+        "삼성전자"
+      ],
+      "sector_relevance": "4분기 AI 쇼크 이후 **엔비디아(NVDA)** 밸류에이션 점검 및 2027년 **연준·달러** 거시 환경 정리"
+    },
+    {
+      "video_id": "iYNCyZ3GGY0",
+      "channel_key": "moneycomics",
+      "channel_name": "머니코믹스",
+      "title": "🔴 LIVE [슈카의 시황방송] 12월24일 l 자산불평등지수가 올라가고 있다",
+      "url": "https://www.youtube.com/watch?v=iYNCyZ3GGY0",
+      "published_at": "2026-12-24T05:31:24Z",
+      "duration_sec": 3858,
+      "status": "summarized",
+      "takeaways": [
+        "**삼성전자** 183,700원(+1.7%) 반등으로 17만~19만원 박스권 유지, **SK하이닉스** 1,178,000원 보합(120만원선 저항)",
+        "미중 무역 휴전 6개월 연장 호재 vs 미 의회 **대중 반도체 제재 법안**·중국 **희토류 보복** 검토 리스크 공존",
+        "연말 외국인 관망 속 기관(투신·사모·연기금) 매수 유입, CES 앞둔 **현대차**·**LG전자** 강세"
+      ],
+      "mentioned_tickers": [
+        "삼성전자",
+        "SK하이닉스",
+        "KOSPI",
+        "현대차",
+        "LG전자"
+      ],
+      "sector_relevance": "**삼성전자** 박스권 수급, **SK하이닉스** 120만원 저항, 미중 반도체 제재·희토류 이슈 정리"
+    },
+    {
+      "video_id": "tJMX7egZU9A",
+      "channel_key": "wepoll",
+      "channel_name": "위폴 WePoll",
+      "title": "[바이킹스] 이미 산타는 왔었다? | 특집 원맨쇼 : 왕좌는 남고 왕만 바뀐다",
+      "url": "https://www.youtube.com/watch?v=tJMX7egZU9A",
+      "published_at": "2026-12-23T22:03:20Z",
+      "duration_sec": 5094,
+      "status": "summarized",
+      "takeaways": [
+        "크리스마스 이브 앞둔 **산타랠리** 흐름과 **엔비디아(NVDA)**·**브로드컴(AVGO)**·**버티브(VRT)**·**코히런트(COHR)** 변동성 점검",
+        "1987년 레이건 행정부 도시바 제재 사례를 현재 **미중 반도체 통제 대 희토류 갈등**과 비교, 2027년 3대 시나리오 제시",
+        "AI 추론 비용 하락 시 **맞춤형 반도체(ASIC, 브로드컴(AVGO))**·네오클라우드·AI 에이전트·로봇으로 주도권 확장 전망"
+      ],
+      "mentioned_tickers": [
+        "엔비디아(NVDA)",
+        "브로드컴(AVGO)",
+        "AMD",
+        "코히런트(COHR)",
+        "버티브(VRT)",
+        "S&P 500"
+      ],
+      "sector_relevance": "**반도체(ASIC 전환)**와 **데이터센터 인프라·광통신(코히런트(COHR))**의 2027년 시나리오 핵심 점검"
+    },
+    {
+      "video_id": "Ijjj6KPtX8o",
+      "channel_key": "moneycomics",
+      "channel_name": "머니코믹스",
+      "title": "🔴 LIVE [슈카의 시황방송] 12월23일 l AI 모델 한정 판매, 문제와 정답을 모두 판매하려는 AI 업체들?",
+      "url": "https://www.youtube.com/watch?v=Ijjj6KPtX8o",
+      "published_at": "2026-12-23T05:31:56Z",
+      "duration_sec": 3707,
+      "status": "summarized",
+      "takeaways": [
+        "연말 거래량 감소 속 **KOSPI** 5,200선·**KOSDAQ** 740선 부근 **삼성전자**·**SK하이닉스** 보합 횡보",
+        "오픈AI·앤트로픽의 반도체 설계·보안 특화 미공개 AI 모델 기업 한정(1억 달러 이상) 판매 검토 이슈 점검",
+        "개별 업종 중 원전주(**두산에너빌리티**)·게임주(**시프트업**) 상대적 강세"
+      ],
+      "mentioned_tickers": [
+        "삼성전자",
+        "SK하이닉스",
+        "두산에너빌리티",
+        "시프트업"
+      ],
+      "sector_relevance": "연말 국내 반도체 수급 정체 및 AI 모델 기업용 고가 판매 트렌드 소개"
+    },
+    {
+      "video_id": "sXXDICyHqDo",
+      "channel_key": "rsangmoo",
+      "channel_name": "알상무",
+      "title": "클로드 구독 취소(디클로드)사태와 앤트로픽의 사다리 걷어차기 - 미니막수다방",
+      "url": "https://www.youtube.com/watch?v=sXXDICyHqDo",
+      "published_at": "2026-12-21T18:04:38Z",
+      "duration_sec": 542,
+      "status": "summarized",
+      "takeaways": [
+        "12월 18일 앤트로픽이 클로드를 활용한 타 AI 사전학습 연구 제한 방침을 발표하면서도 내부 고성능 연구용 모델은 제한 없이 사용한다고 밝히자, 개발자 중심으로 유료 계정 해지 인증(디클로드) 저항이 확산 중이라고 전했습니다.",
+        "개인 해지가 기업 매출 중심인 앤트로픽 실적에 즉시 큰 충격을 주지는 않더라도, 아마존과 중국 오픈 웨이트 모델 최적화 및 구글 제미나이 네온의 가성비 개선과 맞물려 모델 전환 변곡점이 될 수 있다고 해석했습니다.",
+        "미국 의회의 오픈 웨이트 제한 관련 법안(트레이스 액트, 세이프 AI 액트) 상정과 앤트로픽의 제약 및 바이오 사업 다각화를 묶어, LLM 단일 모델 사업의 취약성을 보완하려는 경쟁 차단 전략일 수 있다고 분석했습니다."
+      ],
+      "mentioned_tickers": [],
+      "sector_relevance": "AI 모델 생태계 경쟁과 오픈 웨이트 확산 흐름을 다룬 AI 산업 해설로, 반도체, 광통신, 국내 반도체 종목은 직접 언급 없음."
+    }
+  ],
+  "telegram_digests": [
+    {
+      "date_et": "2026-12-27",
+      "window_label": "16:00 ET (24h 초기 테스트)",
+      "headline": "**SK하이닉스 HBM4E** 조기 양산, **고속 광통신·PCB** 수요 급증, **1월 FOMC 인상** 경계",
+      "executive_summary": [
+        "**SK하이닉스** 8단 32GB **HBM4E** 조기 양산 개시 발표, **삼성전자** 2027년 상반기 양산·하반기 확대로 맞불",
+        "**대만 PCB협회(TPCA)**, AI 서버·고속 스위치·**고속 광통신(HDI)** 수요 급증으로 2027년 생산액 +28.1% 사상 최고치 전망",
+        "**CME FedWatch**, 2027년 1월 FOMC 25bp **금리인상 확률 85%** 및 4월까지 2회 인상 가능성 반영"
+      ],
+      "sector_radar": {
+        "semiconductors": "글로벌 AI 반도체 18종목 이익 추정치 전원 상향, **엔비디아(NVDA)**·메모리 외 **브로드컴(AVGO)**·**마벨 테크놀로지(MRVL)**·**AMD** 커스텀 ASIC 4~5주 연속 상향, **ADATA 회장** DRAM 부족 2030년까지 지속 전망",
+        "optical": "대만 TPCA 전망에서 고다층 PCB는 AI 서버·고속 스위치, **HDI**는 **고속 광통신**·저궤도 위성 수요 확대 직접 수혜, 일부 제품 분기별 판가 조정 전환",
+        "kr_semi": "**SK하이닉스** 1c DRAM·12nm 베이스다이·MR-MUF 기반 8단 **HBM4E** 조기 양산 돌입, **삼성전자**는 내년 엔비디아 HBM 비중 축소(43%)·ASIC 다변화 국면에서 상반기 HBM4E 양산 승부수"
+      },
+      "items": [
+        {
+          "category": "반도체",
+          "importance": "high",
+          "title": "**SK하이닉스** 8단 32GB **HBM4E** 조기 양산 개시 및 **삼성전자** 상반기 양산 예고",
+          "summary": "전력효율 20% 이상 개선된 8단 HBM4E 조기 양산 돌입, **엔비디아(NVDA)** Rubin Ultra 적용 검토. **삼성전자**는 2027년 상반기 양산 시작, 하반기 본격 확대 계획.",
+          "sources": [
+            "[하나증권 ETF] 박승진",
+            "에테르의 일본&미국 리서치",
+            "꾹쥐"
+          ],
+          "url": "https://t.me/globaletfi/23335"
+        },
+        {
+          "category": "광통신",
+          "importance": "high",
+          "title": "대만 PCB협회, 2027년 **고속 광통신**·AI 서버향 PCB 생산액 사상 최고치 전망",
+          "summary": "2027년 대만 PCB 생산액 1.57조 대만달러(+28.1% YoY) 전망. **고속 광통신(HDI)**·고속 스위치 수요 확대로 판가 상승 기여도가 출하량 상회 예상.",
+          "sources": [
+            "에테르의 일본&미국 리서치"
+          ],
+          "url": "https://t.me/aethersemiconductor/27928"
+        },
+        {
+          "category": "거시·금리",
+          "importance": "high",
+          "title": "**CME FedWatch**, 2027년 1월 FOMC 25bp **금리인상 확률 85%** 반영",
+          "summary": "1월 26~27일 인상 확률 85% 유지, 3월(58.5%) 또는 4월(95.0%) 추가 인상 후 동결 시나리오 반영 중.",
+          "sources": [
+            "[하나증권 ETF] 박승진"
+          ],
+          "url": "https://t.me/globaletfi/23345"
+        },
+        {
+          "category": "반도체",
+          "importance": "medium",
+          "title": "**ADATA 회장**, 연말 호가 약세에도 **DRAM 공급 부족 2030년까지 지속** 전망",
+          "summary": "대형 CSP·저궤도 위성·로봇 수요로 저전력 DDR5 부족 지속, 대중 수출통제 교란은 2개월 이내 단기 영향 평가.",
+          "sources": [
+            "에테르의 일본&미국 리서치"
+          ],
+          "url": "https://t.me/aethersemiconductor/27931"
+        },
+        {
+          "category": "미국장",
+          "importance": "medium",
+          "title": "글로벌 이익 상향 9주 최고, 연말 로테이션 속 IT **이익 1위·주가 부진** 디커플링",
+          "summary": "미국 대형 291종목 상향 비율 85.9% 확대, **엔비디아(NVDA)**·**브로드컴(AVGO)**·**마벨 테크놀로지(MRVL)**·**AMD** 4~5주 연속 상향.",
+          "sources": [
+            "[하나증권 ETF] 박승진"
+          ],
+          "url": "https://t.me/globaletfi/23336"
+        },
+        {
+          "category": "미국장",
+          "importance": "medium",
+          "title": "하나증권 주간 프리뷰: 트럼프 사무직 보호 행정각서와 **기업용 AI** 수혜",
+          "summary": "해외 인력 제약 시 고임금 산업 중심 AI 도입 가속 전망. 이번 주(12/28~31) 핵심 변수는 **미중 갈등·반도체 수출 규제·FOMC 의사록**.",
+          "sources": [
+            "하나증권 미국주식 강재구",
+            "[하나증권 ETF] 박승진"
+          ],
+          "url": "https://t.me/hana_us_stock/11460"
+        },
+        {
+          "category": "종목·리포트",
+          "importance": "medium",
+          "title": "서학개미 주간 순매수 1위 **앤트로픽**, 2위 **세레브라스(CBRS)** 등 AI 다변화",
+          "summary": "12월 순매수 둔화 속 **세레브라스(CBRS)** 추론 반도체 부각, 지수 ETF는 **VOO**·**QQQ** 중심 레버리지 축소 흐름.",
+          "sources": [
+            "[하나증권 ETF] 박승진"
+          ],
+          "url": "https://t.me/globaletfi/23344"
+        }
+      ],
+      "generated_at_utc": "2026-12-27T22:16:49Z",
+      "model_used": "agy-initial-test"
+    }
+  ]
+}
