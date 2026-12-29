@@ -1,21 +1,21 @@
 {
-  "updated_at_et": "2026-12-28 19:01 EST",
-  "updated_at_kst": "2026-12-29 09:01 KST",
+  "updated_at_et": "2026-12-29 03:44 EST",
+  "updated_at_kst": "2026-12-29 17:44 KST",
   "dashboard_url": "https://youngboy-debug.github.io/market-briefing/",
   "indices": [
     {
       "symbol": "^KS11",
       "name": "KOSPI",
-      "price": 5139.09,
-      "change_pct": -2.34,
-      "change_5d_pct": -0.28
+      "price": 5238.44,
+      "change_pct": 1.98,
+      "change_5d_pct": -0.98
     },
     {
       "symbol": "^KQ11",
       "name": "KOSDAQ",
-      "price": 737.7,
-      "change_pct": -0.07,
-      "change_5d_pct": -0.77
+      "price": 761.8,
+      "change_pct": 3.59,
+      "change_5d_pct": 0.34
     },
     {
       "symbol": "^GSPC",
@@ -34,16 +34,16 @@
     {
       "symbol": "^VIX",
       "name": "VIX",
-      "price": 15.43,
-      "change_pct": 4.12,
-      "change_5d_pct": -11.27
+      "price": 15.5,
+      "change_pct": 0.45,
+      "change_5d_pct": -8.82
     },
     {
       "symbol": "KRW=X",
       "name": "USD/KRW",
-      "price": 1337.9,
-      "change_pct": 0.39,
-      "change_5d_pct": -0.06
+      "price": 1329.6,
+      "change_pct": -0.63,
+      "change_5d_pct": -0.95
     }
   ],
   "watchlist": [
@@ -92,23 +92,23 @@
     {
       "symbol": "005930.KS",
       "name": "삼성전자",
-      "price": 178700.0,
-      "change_pct": -3.2,
-      "change_5d_pct": 0.34
+      "price": 181100.0,
+      "change_pct": 0.95,
+      "change_5d_pct": -2.42
     },
     {
       "symbol": "000660.KS",
       "name": "SK하이닉스",
-      "price": 1134000.0,
-      "change_pct": -4.14,
-      "change_5d_pct": -7.43
+      "price": 1157000.0,
+      "change_pct": 2.12,
+      "change_5d_pct": -7.22
     },
     {
       "symbol": "062040.KS",
       "name": "산일전기",
-      "price": 133300.0,
-      "change_pct": -2.27,
-      "change_5d_pct": -5.73
+      "price": 142500.0,
+      "change_pct": 7.39,
+      "change_5d_pct": 0.0
     }
   ],
   "sector_rotation_5d": {
@@ -151,36 +151,36 @@
     "kr": {
       "leaders": [
         {
-          "symbol": "091180.KS",
-          "name": "자동차",
-          "pct": 8.43
-        },
-        {
           "symbol": "449450.KS",
           "name": "방산",
-          "pct": 7.9
+          "pct": 8.49
         },
         {
-          "symbol": "091170.KS",
-          "name": "은행",
-          "pct": 3.9
+          "symbol": "266360.KS",
+          "name": "미디어·엔터",
+          "pct": 3.57
+        },
+        {
+          "symbol": "117700.KS",
+          "name": "건설",
+          "pct": 3.25
         }
       ],
       "laggards": [
         {
           "symbol": "091160.KS",
           "name": "반도체",
-          "pct": -5.45
-        },
-        {
-          "symbol": "305720.KS",
-          "name": "2차전지",
-          "pct": -3.52
+          "pct": -7.23
         },
         {
           "symbol": "139260.KS",
           "name": "IT",
-          "pct": -2.86
+          "pct": -3.32
+        },
+        {
+          "symbol": "466920.KS",
+          "name": "조선",
+          "pct": 1.09
         }
       ]
     }
@@ -198,7 +198,7 @@
       "price": 6.25,
       "change_pct": 17.04,
       "mentions": null,
-      "source_tag": "급등",
+      "source_tag": "급등·ST",
       "currency": "USD",
       "decimals": 2
     },
@@ -208,7 +208,7 @@
       "price": 6.89,
       "change_pct": 13.13,
       "mentions": null,
-      "source_tag": "급등",
+      "source_tag": "급등·ST",
       "currency": "USD",
       "decimals": 2
     },
