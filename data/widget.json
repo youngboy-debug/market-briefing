@@ -1,21 +1,21 @@
 {
-  "updated_at_et": "2026-12-30 07:01 EST",
-  "updated_at_kst": "2026-12-30 21:01 KST",
+  "updated_at_et": "2026-12-30 07:32 EST",
+  "updated_at_kst": "2026-12-30 21:32 KST",
   "dashboard_url": "https://youngboy-debug.github.io/market-briefing/",
   "indices": [
     {
       "symbol": "^KS11",
       "name": "KOSPI",
-      "price": 5144.45,
-      "change_pct": -1.55,
-      "change_5d_pct": -0.56
+      "price": 5177.8,
+      "change_pct": -0.91,
+      "change_5d_pct": 0.08
     },
     {
       "symbol": "^KQ11",
       "name": "KOSDAQ",
-      "price": 769.15,
-      "change_pct": 1.43,
-      "change_5d_pct": 3.34
+      "price": 779.11,
+      "change_pct": 2.74,
+      "change_5d_pct": 4.68
     },
     {
       "symbol": "^GSPC",
@@ -34,16 +34,16 @@
     {
       "symbol": "^VIX",
       "name": "VIX",
-      "price": 15.55,
-      "change_pct": 0.78,
-      "change_5d_pct": -8.53
+      "price": 15.6,
+      "change_pct": 0.32,
+      "change_5d_pct": -10.09
     },
     {
       "symbol": "KRW=X",
       "name": "USD/KRW",
-      "price": 1335.2,
-      "change_pct": 0.28,
-      "change_5d_pct": 0.28
+      "price": 1332.1,
+      "change_pct": 0.05,
+      "change_5d_pct": 0.04
     }
   ],
   "watchlist": [
@@ -51,64 +51,64 @@
       "symbol": "LITE",
       "name": "루멘텀",
       "price": 626.93,
-      "change_pct": -0.96,
+      "change_pct": 0.19,
       "change_5d_pct": -8.98
     },
     {
       "symbol": "AAOI",
       "name": "어플라이드 옵토",
       "price": 30.82,
-      "change_pct": -3.51,
+      "change_pct": -0.52,
       "change_5d_pct": -10.41
     },
     {
       "symbol": "MRVL",
       "name": "마벨 테크놀로지",
       "price": 159.62,
-      "change_pct": -1.21,
+      "change_pct": 0.15,
       "change_5d_pct": -8.74
     },
     {
       "symbol": "SOXX",
       "name": "SOXX",
       "price": 139.97,
-      "change_pct": -1.93,
+      "change_pct": -0.09,
       "change_5d_pct": -5.12
     },
     {
       "symbol": "HUT",
       "name": "허트 8",
       "price": 57.48,
-      "change_pct": -0.48,
+      "change_pct": 0.4,
       "change_5d_pct": -5.49
     },
     {
       "symbol": "CBRS",
       "name": "세레브라스",
       "price": 118.96,
-      "change_pct": -4.75,
+      "change_pct": 0.06,
       "change_5d_pct": -15.86
     },
     {
       "symbol": "005930.KS",
       "name": "삼성전자",
-      "price": 175400.0,
-      "change_pct": -2.77,
-      "change_5d_pct": -1.96
+      "price": 176100.0,
+      "change_pct": -2.38,
+      "change_5d_pct": -1.57
     },
     {
       "symbol": "000660.KS",
       "name": "SK하이닉스",
-      "price": 1111000.0,
-      "change_pct": -3.81,
-      "change_5d_pct": -6.01
+      "price": 1124000.0,
+      "change_pct": -2.68,
+      "change_5d_pct": -4.91
     },
     {
       "symbol": "062040.KS",
       "name": "산일전기",
-      "price": 139300.0,
-      "change_pct": -1.97,
-      "change_5d_pct": 0.72
+      "price": 141300.0,
+      "change_pct": -0.56,
+      "change_5d_pct": 2.17
     }
   ],
   "sector_rotation_5d": {
@@ -153,34 +153,34 @@
         {
           "symbol": "305720.KS",
           "name": "2차전지",
-          "pct": 7.84
+          "pct": 8.84
         },
         {
           "symbol": "244580.KS",
           "name": "바이오",
-          "pct": 6.01
+          "pct": 6.61
         },
         {
           "symbol": "266360.KS",
           "name": "미디어·엔터",
-          "pct": 4.91
+          "pct": 5.14
         }
       ],
       "laggards": [
         {
           "symbol": "091160.KS",
           "name": "반도체",
-          "pct": -3.91
+          "pct": -2.28
         },
         {
           "symbol": "139260.KS",
           "name": "IT",
-          "pct": -2.58
+          "pct": -1.26
         },
         {
           "symbol": "117700.KS",
           "name": "건설",
-          "pct": 0.9
+          "pct": 1.48
         }
       ]
     }
