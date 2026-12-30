@@ -1,8 +1,8 @@
 {
   "active_date_et": "2026-12-30",
-  "updated_at_utc": "2026-12-30T16:01:56Z",
-  "updated_at_et": "2026-12-30 11:01 EST",
-  "updated_at_kst": "2026-12-31 01:01 KST",
+  "updated_at_utc": "2026-12-30T17:32:09Z",
+  "updated_at_et": "2026-12-30 12:32 EST",
+  "updated_at_kst": "2026-12-31 02:32 KST",
   "slots_meta": [
     {
       "key": "morning",
@@ -62,10 +62,10 @@
     ]
   },
   "market": {
-    "captured_at_utc": "2026-12-30T12:30:29Z",
-    "captured_at_et": "2026-12-30 07:30 EST",
-    "captured_at_kst": "2026-12-30 21:30 KST",
-    "slot_key": "morning",
+    "captured_at_utc": "2026-12-30T17:30:35Z",
+    "captured_at_et": "2026-12-30 12:30 EST",
+    "captured_at_kst": "2026-12-31 02:30 KST",
+    "slot_key": "midday",
     "weekly_trend_meta": {
       "week": "2026-W52",
       "theme_key": "ai_cyber_quantum",
@@ -86,9 +86,9 @@
           "prev_close": 5225.25,
           "change": -47.45,
           "change_pct": -0.91,
-          "change_5d_pct": 0.08,
-          "change_20d_pct": -2.02,
-          "as_of": "2026-12-30"
+          "change_5d_pct": -2.13,
+          "change_20d_pct": -0.83,
+          "as_of": "2026-12-29"
         },
         {
           "symbol": "^KQ11",
@@ -102,9 +102,9 @@
           "prev_close": 758.31,
           "change": 20.8,
           "change_pct": 2.74,
-          "change_5d_pct": 4.68,
-          "change_20d_pct": 6.48,
-          "as_of": "2026-12-30"
+          "change_5d_pct": 2.62,
+          "change_20d_pct": 5.78,
+          "as_of": "2026-12-29"
         },
         {
           "symbol": "^GSPC",
@@ -114,13 +114,13 @@
           "unit": "pt",
           "decimals": 2,
           "currency": "USD",
-          "price": 7393.4,
-          "prev_close": 7419.22,
-          "change": -25.82,
-          "change_pct": -0.35,
-          "change_5d_pct": 0.6,
-          "change_20d_pct": 0.66,
-          "as_of": "2026-12-29"
+          "price": 7346.41,
+          "prev_close": 7393.38,
+          "change": -46.97,
+          "change_pct": -0.64,
+          "change_5d_pct": 0.39,
+          "change_20d_pct": -0.78,
+          "as_of": "2026-12-30"
         },
         {
           "symbol": "^IXIC",
@@ -130,13 +130,13 @@
           "unit": "pt",
           "decimals": 2,
           "currency": "USD",
-          "price": 24936.33,
-          "prev_close": 25083.94,
-          "change": -147.607,
-          "change_pct": -0.59,
-          "change_5d_pct": -0.32,
-          "change_20d_pct": 1.87,
-          "as_of": "2026-12-29"
+          "price": 24761.99,
+          "prev_close": 24935.95,
+          "change": -173.955,
+          "change_pct": -0.7,
+          "change_5d_pct": 0.06,
+          "change_20d_pct": -0.15,
+          "as_of": "2026-12-30"
         },
         {
           "symbol": "^DJI",
@@ -146,13 +146,13 @@
           "unit": "pt",
           "decimals": 2,
           "currency": "USD",
-          "price": 50455.94,
-          "prev_close": 50482.25,
-          "change": -26.309,
-          "change_pct": -0.05,
-          "change_5d_pct": 1.32,
-          "change_20d_pct": -0.72,
-          "as_of": "2026-12-29"
+          "price": 50095.05,
+          "prev_close": 50454.41,
+          "change": -359.359,
+          "change_pct": -0.71,
+          "change_5d_pct": 0.63,
+          "change_20d_pct": -1.65,
+          "as_of": "2026-12-30"
         },
         {
           "symbol": "^VIX",
@@ -162,12 +162,12 @@
           "unit": "pt",
           "decimals": 2,
           "currency": "USD",
-          "price": 15.6,
+          "price": 16.44,
           "prev_close": 15.55,
-          "change": 0.05,
-          "change_pct": 0.32,
-          "change_5d_pct": -10.09,
-          "change_20d_pct": -19.0,
+          "change": 0.89,
+          "change_pct": 5.72,
+          "change_5d_pct": -5.24,
+          "change_20d_pct": -14.64,
           "as_of": "2026-12-30"
         },
         {
@@ -178,13 +178,13 @@
           "unit": "%",
           "decimals": 3,
           "currency": "USD",
-          "price": 5.064,
-          "prev_close": 5.036,
-          "change": 0.028,
-          "change_pct": 0.56,
-          "change_5d_pct": 1.08,
-          "change_20d_pct": 2.86,
-          "as_of": "2026-12-29"
+          "price": 5.056,
+          "prev_close": 5.064,
+          "change": -0.008,
+          "change_pct": -0.16,
+          "change_5d_pct": 0.9,
+          "change_20d_pct": 0.04,
+          "as_of": "2026-12-30"
         },
         {
           "symbol": "DX-Y.NYB",
@@ -194,12 +194,12 @@
           "unit": "pt",
           "decimals": 2,
           "currency": "USD",
-          "price": 106.91,
+          "price": 106.98,
           "prev_close": 106.76,
-          "change": 0.148,
-          "change_pct": 0.14,
-          "change_5d_pct": 0.75,
-          "change_20d_pct": 2.09,
+          "change": 0.223,
+          "change_pct": 0.21,
+          "change_5d_pct": 0.82,
+          "change_20d_pct": 2.16,
           "as_of": "2026-12-30"
         },
         {
@@ -210,12 +210,12 @@
           "unit": "KRW",
           "decimals": 1,
           "currency": "KRW",
-          "price": 1332.1,
+          "price": 1335.6,
           "prev_close": 1331.4,
-          "change": 0.65,
-          "change_pct": 0.05,
-          "change_5d_pct": 0.04,
-          "change_20d_pct": 0.61,
+          "change": 4.13,
+          "change_pct": 0.31,
+          "change_5d_pct": 0.3,
+          "change_20d_pct": 0.87,
           "as_of": "2026-12-30"
         }
       ],
@@ -232,9 +232,9 @@
           "prev_close": 180400.0,
           "change": -4300.0,
           "change_pct": -2.38,
-          "change_5d_pct": -1.57,
-          "change_20d_pct": -8.85,
-          "as_of": "2026-12-30"
+          "change_5d_pct": -5.12,
+          "change_20d_pct": -8.14,
+          "as_of": "2026-12-29"
         },
         {
           "symbol": "000660.KS",
@@ -248,9 +248,9 @@
           "prev_close": 1155000.0,
           "change": -31000.0,
           "change_pct": -2.68,
-          "change_5d_pct": -4.91,
-          "change_20d_pct": -10.79,
-          "as_of": "2026-12-30"
+          "change_5d_pct": -9.86,
+          "change_20d_pct": -9.14,
+          "as_of": "2026-12-29"
         },
         {
           "symbol": "207940.KS",
@@ -264,9 +264,9 @@
           "prev_close": 1466000.0,
           "change": 125000.0,
           "change_pct": 8.53,
-          "change_5d_pct": 13.24,
-          "change_20d_pct": 22.38,
-          "as_of": "2026-12-30"
+          "change_5d_pct": 16.56,
+          "change_20d_pct": 18.73,
+          "as_of": "2026-12-29"
         },
         {
           "symbol": "005380.KS",
@@ -280,9 +280,9 @@
           "prev_close": 318000.0,
           "change": -500.0,
           "change_pct": -0.16,
-          "change_5d_pct": 0.47,
-          "change_20d_pct": 13.39,
-          "as_of": "2026-12-30"
+          "change_5d_pct": 1.11,
+          "change_20d_pct": 12.59,
+          "as_of": "2026-12-29"
         },
         {
           "symbol": "012450.KS",
@@ -296,9 +296,9 @@
           "prev_close": 778000.0,
           "change": -26000.0,
           "change_pct": -3.34,
-          "change_5d_pct": 3.58,
-          "change_20d_pct": 9.14,
-          "as_of": "2026-12-30"
+          "change_5d_pct": 7.58,
+          "change_20d_pct": 10.75,
+          "as_of": "2026-12-29"
         },
         {
           "symbol": "329180.KS",
@@ -312,9 +312,9 @@
           "prev_close": 282000.0,
           "change": -1000.0,
           "change_pct": -0.35,
-          "change_5d_pct": 0.36,
-          "change_20d_pct": 8.29,
-          "as_of": "2026-12-30"
+          "change_5d_pct": 1.81,
+          "change_20d_pct": 9.55,
+          "as_of": "2026-12-29"
         },
         {
           "symbol": "034020.KS",
@@ -329,8 +329,8 @@
           "change": -100.0,
           "change_pct": -0.18,
           "change_5d_pct": 7.51,
-          "change_20d_pct": 15.05,
-          "as_of": "2026-12-30"
+          "change_20d_pct": 19.23,
+          "as_of": "2026-12-29"
         },
         {
           "symbol": "066570.KS",
@@ -344,9 +344,9 @@
           "prev_close": 170100.0,
           "change": -1900.0,
           "change_pct": -1.12,
-          "change_5d_pct": 0.36,
-          "change_20d_pct": 10.15,
-          "as_of": "2026-12-30"
+          "change_5d_pct": -0.24,
+          "change_20d_pct": 8.87,
+          "as_of": "2026-12-29"
         },
         {
           "symbol": "267260.KS",
@@ -360,9 +360,9 @@
           "prev_close": 580000.0,
           "change": -5000.0,
           "change_pct": -0.86,
-          "change_5d_pct": 3.79,
-          "change_20d_pct": 19.79,
-          "as_of": "2026-12-30"
+          "change_5d_pct": 0.7,
+          "change_20d_pct": 26.93,
+          "as_of": "2026-12-29"
         },
         {
           "symbol": "196170.KQ",
@@ -376,9 +376,9 @@
           "prev_close": 188700.0,
           "change": 1500.0,
           "change_pct": 0.79,
-          "change_5d_pct": 5.37,
-          "change_20d_pct": -0.31,
-          "as_of": "2026-12-30"
+          "change_5d_pct": 4.33,
+          "change_20d_pct": -1.86,
+          "as_of": "2026-12-29"
         },
         {
           "symbol": "042700.KS",
@@ -392,9 +392,9 @@
           "prev_close": 162900.0,
           "change": -900.0,
           "change_pct": -0.55,
-          "change_5d_pct": -3.63,
-          "change_20d_pct": -6.57,
-          "as_of": "2026-12-30"
+          "change_5d_pct": -9.9,
+          "change_20d_pct": -3.51,
+          "as_of": "2026-12-29"
         },
         {
           "symbol": "062040.KS",
@@ -408,9 +408,9 @@
           "prev_close": 142100.0,
           "change": -800.0,
           "change_pct": -0.56,
-          "change_5d_pct": 2.17,
-          "change_20d_pct": 9.79,
-          "as_of": "2026-12-30"
+          "change_5d_pct": -0.84,
+          "change_20d_pct": 23.3,
+          "as_of": "2026-12-29"
         }
       ],
       "semiconductors": [
@@ -422,13 +422,13 @@
           "unit": "",
           "decimals": 2,
           "currency": "USD",
-          "price": 9634.8,
-          "prev_close": 9822.91,
-          "change": -188.113,
-          "change_pct": -1.92,
-          "change_5d_pct": -4.85,
-          "change_20d_pct": 2.08,
-          "as_of": "2026-12-29"
+          "price": 9529.12,
+          "prev_close": 9637.56,
+          "change": -108.438,
+          "change_pct": -1.13,
+          "change_5d_pct": -1.38,
+          "change_20d_pct": -3.58,
+          "as_of": "2026-12-30"
         },
         {
           "symbol": "SOXX",
@@ -438,13 +438,13 @@
           "unit": "",
           "decimals": 2,
           "currency": "USD",
-          "price": 139.97,
-          "prev_close": 140.1,
-          "change": -0.13,
-          "change_pct": -0.09,
-          "change_5d_pct": -5.12,
-          "change_20d_pct": 1.49,
-          "as_of": "2026-12-29"
+          "price": 138.4,
+          "prev_close": 139.71,
+          "change": -1.305,
+          "change_pct": -0.93,
+          "change_5d_pct": -1.57,
+          "change_20d_pct": -4.46,
+          "as_of": "2026-12-30"
         },
         {
           "symbol": "SOXL",
@@ -454,13 +454,13 @@
           "unit": "",
           "decimals": 2,
           "currency": "USD",
-          "price": 37.2,
-          "prev_close": 37.25,
-          "change": -0.05,
-          "change_pct": -0.13,
-          "change_5d_pct": -15.91,
-          "change_20d_pct": -6.06,
-          "as_of": "2026-12-29"
+          "price": 35.92,
+          "prev_close": 36.98,
+          "change": -1.062,
+          "change_pct": -2.87,
+          "change_5d_pct": -5.85,
+          "change_20d_pct": -21.35,
+          "as_of": "2026-12-30"
         },
         {
           "symbol": "NVDA",
@@ -470,13 +470,13 @@
           "unit": "",
           "decimals": 2,
           "currency": "USD",
-          "price": 140.11,
-          "prev_close": 139.84,
-          "change": 0.27,
-          "change_pct": 0.19,
-          "change_5d_pct": -0.94,
-          "change_20d_pct": -8.15,
-          "as_of": "2026-12-29"
+          "price": 136.98,
+          "prev_close": 139.71,
+          "change": -2.731,
+          "change_pct": -1.96,
+          "change_5d_pct": 1.52,
+          "change_20d_pct": -12.57,
+          "as_of": "2026-12-30"
         },
         {
           "symbol": "TSM",
@@ -486,13 +486,13 @@
           "unit": "",
           "decimals": 2,
           "currency": "USD",
-          "price": 342.59,
-          "prev_close": 343.81,
-          "change": -1.218,
-          "change_pct": -0.35,
-          "change_5d_pct": -4.32,
-          "change_20d_pct": -6.23,
-          "as_of": "2026-12-29"
+          "price": 341.86,
+          "prev_close": 342.8,
+          "change": -0.94,
+          "change_pct": -0.27,
+          "change_5d_pct": -1.51,
+          "change_20d_pct": -9.64,
+          "as_of": "2026-12-30"
         },
         {
           "symbol": "AVGO",
@@ -502,13 +502,13 @@
           "unit": "",
           "decimals": 2,
           "currency": "USD",
-          "price": 397.98,
-          "prev_close": 399.01,
-          "change": -1.025,
-          "change_pct": -0.26,
-          "change_5d_pct": -0.45,
-          "change_20d_pct": 22.72,
-          "as_of": "2026-12-29"
+          "price": 395.67,
+          "prev_close": 397.49,
+          "change": -1.825,
+          "change_pct": -0.46,
+          "change_5d_pct": 1.73,
+          "change_20d_pct": 15.74,
+          "as_of": "2026-12-30"
         },
         {
           "symbol": "ASML",
@@ -518,13 +518,13 @@
           "unit": "",
           "decimals": 2,
           "currency": "USD",
-          "price": 1375.28,
-          "prev_close": 1375.6,
-          "change": -0.32,
-          "change_pct": -0.02,
-          "change_5d_pct": -2.36,
-          "change_20d_pct": 4.49,
-          "as_of": "2026-12-29"
+          "price": 1371.08,
+          "prev_close": 1375.94,
+          "change": -4.855,
+          "change_pct": -0.35,
+          "change_5d_pct": 1.56,
+          "change_20d_pct": 2.9,
+          "as_of": "2026-12-30"
         },
         {
           "symbol": "AMD",
@@ -534,13 +534,13 @@
           "unit": "",
           "decimals": 2,
           "currency": "USD",
-          "price": 476.95,
-          "prev_close": 477.6,
-          "change": -0.649,
-          "change_pct": -0.14,
-          "change_5d_pct": -5.54,
-          "change_20d_pct": 11.49,
-          "as_of": "2026-12-29"
+          "price": 476.82,
+          "prev_close": 476.1,
+          "change": 0.72,
+          "change_pct": 0.15,
+          "change_5d_pct": 0.25,
+          "change_20d_pct": 2.83,
+          "as_of": "2026-12-30"
         },
         {
           "symbol": "ARM",
@@ -550,13 +550,13 @@
           "unit": "",
           "decimals": 2,
           "currency": "USD",
-          "price": 179.79,
-          "prev_close": 179.97,
-          "change": -0.177,
-          "change_pct": -0.1,
-          "change_5d_pct": -8.83,
-          "change_20d_pct": 4.94,
-          "as_of": "2026-12-29"
+          "price": 175.73,
+          "prev_close": 178.95,
+          "change": -3.222,
+          "change_pct": -1.8,
+          "change_5d_pct": -6.09,
+          "change_20d_pct": -2.09,
+          "as_of": "2026-12-30"
         },
         {
           "symbol": "MU",
@@ -566,13 +566,13 @@
           "unit": "",
           "decimals": 2,
           "currency": "USD",
-          "price": 712.35,
-          "prev_close": 712.7,
-          "change": -0.35,
-          "change_pct": -0.05,
-          "change_5d_pct": -10.96,
-          "change_20d_pct": 3.17,
-          "as_of": "2026-12-29"
+          "price": 700.25,
+          "prev_close": 711.04,
+          "change": -10.79,
+          "change_pct": -1.52,
+          "change_5d_pct": -9.52,
+          "change_20d_pct": -4.28,
+          "as_of": "2026-12-30"
         },
         {
           "symbol": "MRVL",
@@ -582,13 +582,13 @@
           "unit": "",
           "decimals": 2,
           "currency": "USD",
-          "price": 159.62,
-          "prev_close": 159.38,
-          "change": 0.241,
-          "change_pct": 0.15,
-          "change_5d_pct": -8.74,
-          "change_20d_pct": 10.14,
-          "as_of": "2026-12-29"
+          "price": 158.79,
+          "prev_close": 158.53,
+          "change": 0.26,
+          "change_pct": 0.16,
+          "change_5d_pct": -1.7,
+          "change_20d_pct": 3.33,
+          "as_of": "2026-12-30"
         },
         {
           "symbol": "CBRS",
@@ -598,13 +598,13 @@
           "unit": "",
           "decimals": 2,
           "currency": "USD",
-          "price": 118.96,
-          "prev_close": 118.89,
-          "change": 0.067,
-          "change_pct": 0.06,
-          "change_5d_pct": -15.86,
-          "change_20d_pct": 19.49,
-          "as_of": "2026-12-29"
+          "price": 114.07,
+          "prev_close": 118.4,
+          "change": -4.325,
+          "change_pct": -3.65,
+          "change_5d_pct": -10.8,
+          "change_20d_pct": -2.31,
+          "as_of": "2026-12-30"
         }
       ],
       "optical": [
@@ -616,13 +616,13 @@
           "unit": "",
           "decimals": 2,
           "currency": "USD",
-          "price": 232.72,
-          "prev_close": 232.14,
-          "change": 0.585,
-          "change_pct": 0.25,
-          "change_5d_pct": 0.89,
-          "change_20d_pct": 27.78,
-          "as_of": "2026-12-29"
+          "price": 235.16,
+          "prev_close": 232.2,
+          "change": 2.965,
+          "change_pct": 1.28,
+          "change_5d_pct": 3.92,
+          "change_20d_pct": 20.16,
+          "as_of": "2026-12-30"
         },
         {
           "symbol": "GLW",
@@ -632,13 +632,13 @@
           "unit": "",
           "decimals": 2,
           "currency": "USD",
-          "price": 105.91,
-          "prev_close": 105.83,
-          "change": 0.083,
-          "change_pct": 0.08,
-          "change_5d_pct": -4.35,
-          "change_20d_pct": -2.48,
-          "as_of": "2026-12-29"
+          "price": 104.54,
+          "prev_close": 105.07,
+          "change": -0.525,
+          "change_pct": -0.5,
+          "change_5d_pct": -2.29,
+          "change_20d_pct": -11.53,
+          "as_of": "2026-12-30"
         },
         {
           "symbol": "COHR",
@@ -648,13 +648,13 @@
           "unit": "",
           "decimals": 2,
           "currency": "USD",
-          "price": 248.2,
-          "prev_close": 248.0,
-          "change": 0.2,
-          "change_pct": 0.08,
-          "change_5d_pct": -12.77,
-          "change_20d_pct": 2.29,
-          "as_of": "2026-12-29"
+          "price": 245.38,
+          "prev_close": 246.99,
+          "change": -1.605,
+          "change_pct": -0.65,
+          "change_5d_pct": -1.31,
+          "change_20d_pct": -7.7,
+          "as_of": "2026-12-30"
         },
         {
           "symbol": "CIEN",
@@ -664,13 +664,13 @@
           "unit": "",
           "decimals": 2,
           "currency": "USD",
-          "price": 264.99,
-          "prev_close": 262.0,
-          "change": 2.99,
-          "change_pct": 1.14,
-          "change_5d_pct": -9.73,
-          "change_20d_pct": -4.13,
-          "as_of": "2026-12-29"
+          "price": 261.38,
+          "prev_close": 263.03,
+          "change": -1.65,
+          "change_pct": -0.63,
+          "change_5d_pct": -3.89,
+          "change_20d_pct": -11.73,
+          "as_of": "2026-12-30"
         },
         {
           "symbol": "LITE",
@@ -680,13 +680,13 @@
           "unit": "",
           "decimals": 2,
           "currency": "USD",
-          "price": 626.93,
-          "prev_close": 625.75,
-          "change": 1.18,
-          "change_pct": 0.19,
-          "change_5d_pct": -8.98,
-          "change_20d_pct": 13.83,
-          "as_of": "2026-12-29"
+          "price": 622.16,
+          "prev_close": 623.0,
+          "change": -0.84,
+          "change_pct": -0.13,
+          "change_5d_pct": -1.69,
+          "change_20d_pct": 7.2,
+          "as_of": "2026-12-30"
         },
         {
           "symbol": "FN",
@@ -696,13 +696,13 @@
           "unit": "",
           "decimals": 2,
           "currency": "USD",
-          "price": 340.45,
-          "prev_close": 346.84,
-          "change": -6.39,
-          "change_pct": -1.84,
-          "change_5d_pct": -9.21,
-          "change_20d_pct": 4.41,
-          "as_of": "2026-12-29"
+          "price": 336.11,
+          "prev_close": 340.1,
+          "change": -3.985,
+          "change_pct": -1.17,
+          "change_5d_pct": -4.22,
+          "change_20d_pct": -7.15,
+          "as_of": "2026-12-30"
         },
         {
           "symbol": "ALAB",
@@ -712,13 +712,13 @@
           "unit": "",
           "decimals": 2,
           "currency": "USD",
-          "price": 197.75,
-          "prev_close": 197.9,
-          "change": -0.146,
-          "change_pct": -0.07,
-          "change_5d_pct": -11.91,
-          "change_20d_pct": -9.81,
-          "as_of": "2026-12-29"
+          "price": 197.04,
+          "prev_close": 197.0,
+          "change": 0.04,
+          "change_pct": 0.02,
+          "change_5d_pct": -5.43,
+          "change_20d_pct": -12.94,
+          "as_of": "2026-12-30"
         },
         {
           "symbol": "AAOI",
@@ -728,13 +728,13 @@
           "unit": "",
           "decimals": 2,
           "currency": "USD",
-          "price": 30.82,
-          "prev_close": 30.98,
-          "change": -0.16,
-          "change_pct": -0.52,
-          "change_5d_pct": -10.41,
-          "change_20d_pct": -26.76,
-          "as_of": "2026-12-29"
+          "price": 29.8,
+          "prev_close": 30.71,
+          "change": -0.915,
+          "change_pct": -2.98,
+          "change_5d_pct": -5.86,
+          "change_20d_pct": -31.97,
+          "as_of": "2026-12-30"
         }
       ],
       "ai_power": [
@@ -746,13 +746,13 @@
           "unit": "",
           "decimals": 2,
           "currency": "USD",
-          "price": 809.29,
-          "prev_close": 807.73,
-          "change": 1.565,
-          "change_pct": 0.19,
-          "change_5d_pct": -1.57,
-          "change_20d_pct": 4.26,
-          "as_of": "2026-12-29"
+          "price": 803.25,
+          "prev_close": 808.09,
+          "change": -4.842,
+          "change_pct": -0.6,
+          "change_5d_pct": 0.51,
+          "change_20d_pct": 0.07,
+          "as_of": "2026-12-30"
         },
         {
           "symbol": "CEG",
@@ -762,13 +762,13 @@
           "unit": "",
           "decimals": 2,
           "currency": "USD",
-          "price": 278.82,
-          "prev_close": 275.06,
-          "change": 3.76,
-          "change_pct": 1.37,
-          "change_5d_pct": -0.68,
-          "change_20d_pct": 16.32,
-          "as_of": "2026-12-29"
+          "price": 269.35,
+          "prev_close": 277.73,
+          "change": -8.38,
+          "change_pct": -3.02,
+          "change_5d_pct": -3.74,
+          "change_20d_pct": 6.28,
+          "as_of": "2026-12-30"
         },
         {
           "symbol": "VRT",
@@ -778,13 +778,13 @@
           "unit": "",
           "decimals": 2,
           "currency": "USD",
-          "price": 183.45,
-          "prev_close": 183.22,
-          "change": 0.23,
-          "change_pct": 0.13,
-          "change_5d_pct": -5.96,
-          "change_20d_pct": -2.29,
-          "as_of": "2026-12-29"
+          "price": 180.22,
+          "prev_close": 183.0,
+          "change": -2.78,
+          "change_pct": -1.52,
+          "change_5d_pct": -0.82,
+          "change_20d_pct": -11.07,
+          "as_of": "2026-12-30"
         },
         {
           "symbol": "VST",
@@ -794,13 +794,13 @@
           "unit": "",
           "decimals": 2,
           "currency": "USD",
-          "price": 146.81,
-          "prev_close": 147.0,
-          "change": -0.19,
-          "change_pct": -0.13,
-          "change_5d_pct": -1.4,
-          "change_20d_pct": 15.72,
-          "as_of": "2026-12-29"
+          "price": 142.23,
+          "prev_close": 146.5,
+          "change": -4.275,
+          "change_pct": -2.92,
+          "change_5d_pct": -4.04,
+          "change_20d_pct": 8.56,
+          "as_of": "2026-12-30"
         },
         {
           "symbol": "HUT",
@@ -810,13 +810,13 @@
           "unit": "",
           "decimals": 2,
           "currency": "USD",
-          "price": 57.48,
-          "prev_close": 57.25,
-          "change": 0.23,
-          "change_pct": 0.4,
-          "change_5d_pct": -5.49,
-          "change_20d_pct": 2.01,
-          "as_of": "2026-12-29"
+          "price": 53.71,
+          "prev_close": 57.33,
+          "change": -3.62,
+          "change_pct": -6.31,
+          "change_5d_pct": -5.87,
+          "change_20d_pct": -17.27,
+          "as_of": "2026-12-30"
         }
       ],
       "bigtech": [
@@ -828,13 +828,13 @@
           "unit": "",
           "decimals": 2,
           "currency": "USD",
-          "price": 343.4,
-          "prev_close": 343.76,
-          "change": -0.36,
-          "change_pct": -0.1,
-          "change_5d_pct": 0.41,
-          "change_20d_pct": -2.99,
-          "as_of": "2026-12-29"
+          "price": 340.0,
+          "prev_close": 343.4,
+          "change": -3.4,
+          "change_pct": -0.99,
+          "change_5d_pct": -0.45,
+          "change_20d_pct": -3.19,
+          "as_of": "2026-12-30"
         },
         {
           "symbol": "MSFT",
@@ -844,13 +844,13 @@
           "unit": "",
           "decimals": 2,
           "currency": "USD",
-          "price": 461.84,
-          "prev_close": 463.73,
-          "change": -1.89,
-          "change_pct": -0.41,
-          "change_5d_pct": 0.67,
-          "change_20d_pct": -5.21,
-          "as_of": "2026-12-29"
+          "price": 462.79,
+          "prev_close": 461.84,
+          "change": 0.95,
+          "change_pct": 0.21,
+          "change_5d_pct": 0.85,
+          "change_20d_pct": -2.66,
+          "as_of": "2026-12-30"
         },
         {
           "symbol": "GOOGL",
@@ -860,13 +860,13 @@
           "unit": "",
           "decimals": 2,
           "currency": "USD",
-          "price": 285.55,
-          "prev_close": 290.16,
-          "change": -4.61,
-          "change_pct": -1.59,
-          "change_5d_pct": -1.59,
-          "change_20d_pct": -3.26,
-          "as_of": "2026-12-29"
+          "price": 281.97,
+          "prev_close": 285.55,
+          "change": -3.58,
+          "change_pct": -1.25,
+          "change_5d_pct": -2.74,
+          "change_20d_pct": -6.0,
+          "as_of": "2026-12-30"
         },
         {
           "symbol": "AMZN",
@@ -876,13 +876,13 @@
           "unit": "",
           "decimals": 2,
           "currency": "USD",
-          "price": 273.99,
-          "prev_close": 274.04,
-          "change": -0.05,
-          "change_pct": -0.02,
-          "change_5d_pct": 1.62,
-          "change_20d_pct": 5.89,
-          "as_of": "2026-12-29"
+          "price": 273.2,
+          "prev_close": 273.99,
+          "change": -0.79,
+          "change_pct": -0.29,
+          "change_5d_pct": 0.14,
+          "change_20d_pct": 4.08,
+          "as_of": "2026-12-30"
         },
         {
           "symbol": "META",
@@ -892,13 +892,13 @@
           "unit": "",
           "decimals": 2,
           "currency": "USD",
-          "price": 722.07,
-          "prev_close": 729.11,
-          "change": -7.04,
-          "change_pct": -0.97,
-          "change_5d_pct": -0.06,
-          "change_20d_pct": 13.99,
-          "as_of": "2026-12-29"
+          "price": 705.77,
+          "prev_close": 722.07,
+          "change": -16.3,
+          "change_pct": -2.26,
+          "change_5d_pct": -3.59,
+          "change_20d_pct": 8.92,
+          "as_of": "2026-12-30"
         },
         {
           "symbol": "TSLA",
@@ -908,13 +908,13 @@
           "unit": "",
           "decimals": 2,
           "currency": "USD",
-          "price": 384.24,
-          "prev_close": 385.83,
-          "change": -1.59,
-          "change_pct": -0.41,
-          "change_5d_pct": -1.86,
-          "change_20d_pct": -7.13,
-          "as_of": "2026-12-29"
+          "price": 384.49,
+          "prev_close": 384.24,
+          "change": 0.25,
+          "change_pct": 0.07,
+          "change_5d_pct": -1.96,
+          "change_20d_pct": -9.42,
+          "as_of": "2026-12-30"
         },
         {
           "symbol": "SPCX",
@@ -924,13 +924,13 @@
           "unit": "",
           "decimals": 2,
           "currency": "USD",
-          "price": 154.5,
-          "prev_close": 154.47,
-          "change": 0.03,
-          "change_pct": 0.02,
-          "change_5d_pct": 1.8,
-          "change_20d_pct": 12.02,
-          "as_of": "2026-12-29"
+          "price": 149.9,
+          "prev_close": 154.5,
+          "change": -4.6,
+          "change_pct": -2.98,
+          "change_5d_pct": -0.3,
+          "change_20d_pct": 9.02,
+          "as_of": "2026-12-30"
         },
         {
           "symbol": "ANT",
@@ -940,13 +940,13 @@
           "unit": "",
           "decimals": 2,
           "currency": "USD",
-          "price": 150.34,
-          "prev_close": 154.16,
-          "change": -3.82,
-          "change_pct": -2.48,
-          "change_5d_pct": 1.24,
-          "change_20d_pct": 41.23,
-          "as_of": "2026-12-29"
+          "price": 152.58,
+          "prev_close": 150.34,
+          "change": 2.236,
+          "change_pct": 1.49,
+          "change_5d_pct": 10.68,
+          "change_20d_pct": 37.75,
+          "as_of": "2026-12-30"
         },
         {
           "symbol": "ORCL",
@@ -956,13 +956,13 @@
           "unit": "",
           "decimals": 2,
           "currency": "USD",
-          "price": 115.26,
-          "prev_close": 117.71,
-          "change": -2.45,
-          "change_pct": -2.08,
-          "change_5d_pct": -4.73,
-          "change_20d_pct": 4.36,
-          "as_of": "2026-12-29"
+          "price": 113.81,
+          "prev_close": 115.26,
+          "change": -1.45,
+          "change_pct": -1.26,
+          "change_5d_pct": -3.6,
+          "change_20d_pct": 4.19,
+          "as_of": "2026-12-30"
         },
         {
           "symbol": "NFLX",
@@ -972,13 +972,13 @@
           "unit": "",
           "decimals": 2,
           "currency": "USD",
-          "price": 63.03,
-          "prev_close": 64.6,
-          "change": -1.57,
-          "change_pct": -2.43,
-          "change_5d_pct": -0.06,
-          "change_20d_pct": 2.35,
-          "as_of": "2026-12-29"
+          "price": 62.72,
+          "prev_close": 63.03,
+          "change": -0.31,
+          "change_pct": -0.49,
+          "change_5d_pct": -0.76,
+          "change_20d_pct": 2.79,
+          "as_of": "2026-12-30"
         },
         {
           "symbol": "PLTR",
@@ -988,13 +988,13 @@
           "unit": "",
           "decimals": 2,
           "currency": "USD",
-          "price": 208.53,
-          "prev_close": 206.82,
-          "change": 1.71,
-          "change_pct": 0.83,
-          "change_5d_pct": 0.72,
-          "change_20d_pct": 23.84,
-          "as_of": "2026-12-29"
+          "price": 212.63,
+          "prev_close": 208.53,
+          "change": 4.1,
+          "change_pct": 1.97,
+          "change_5d_pct": 3.34,
+          "change_20d_pct": 17.77,
+          "as_of": "2026-12-30"
         },
         {
           "symbol": "CRM",
@@ -1004,13 +1004,13 @@
           "unit": "",
           "decimals": 2,
           "currency": "USD",
-          "price": 156.29,
-          "prev_close": 156.03,
-          "change": 0.26,
-          "change_pct": 0.17,
-          "change_5d_pct": 0.61,
-          "change_20d_pct": -19.26,
-          "as_of": "2026-12-29"
+          "price": 154.66,
+          "prev_close": 156.29,
+          "change": -1.63,
+          "change_pct": -1.04,
+          "change_5d_pct": -0.02,
+          "change_20d_pct": -20.48,
+          "as_of": "2026-12-30"
         }
       ],
       "weekly_trend": [
@@ -1022,13 +1022,13 @@
           "unit": "",
           "decimals": 2,
           "currency": "USD",
-          "price": 120.64,
-          "prev_close": 119.03,
-          "change": 1.61,
-          "change_pct": 1.35,
-          "change_5d_pct": 2.24,
-          "change_20d_pct": 19.21,
-          "as_of": "2026-12-29"
+          "price": 125.59,
+          "prev_close": 120.64,
+          "change": 4.95,
+          "change_pct": 4.1,
+          "change_5d_pct": 7.4,
+          "change_20d_pct": 23.97,
+          "as_of": "2026-12-30"
         },
         {
           "symbol": "PANW",
@@ -1038,13 +1038,13 @@
           "unit": "",
           "decimals": 2,
           "currency": "USD",
-          "price": 507.71,
-          "prev_close": 500.11,
-          "change": 7.6,
-          "change_pct": 1.52,
-          "change_5d_pct": 2.93,
-          "change_20d_pct": 25.68,
-          "as_of": "2026-12-29"
+          "price": 530.71,
+          "prev_close": 507.71,
+          "change": 23.0,
+          "change_pct": 4.53,
+          "change_5d_pct": 7.68,
+          "change_20d_pct": 33.49,
+          "as_of": "2026-12-30"
         },
         {
           "symbol": "CRWD",
@@ -1054,13 +1054,13 @@
           "unit": "",
           "decimals": 2,
           "currency": "USD",
-          "price": 263.13,
-          "prev_close": 259.28,
-          "change": 3.85,
-          "change_pct": 1.48,
-          "change_5d_pct": 2.74,
-          "change_20d_pct": 11.86,
-          "as_of": "2026-12-29"
+          "price": 277.45,
+          "prev_close": 263.13,
+          "change": 14.32,
+          "change_pct": 5.44,
+          "change_5d_pct": 9.47,
+          "change_20d_pct": 19.09,
+          "as_of": "2026-12-30"
         },
         {
           "symbol": "FTNT",
@@ -1070,13 +1070,13 @@
           "unit": "",
           "decimals": 2,
           "currency": "USD",
-          "price": 208.01,
-          "prev_close": 202.79,
-          "change": 5.22,
-          "change_pct": 2.57,
-          "change_5d_pct": 6.6,
-          "change_20d_pct": 44.03,
-          "as_of": "2026-12-29"
+          "price": 217.87,
+          "prev_close": 208.01,
+          "change": 9.86,
+          "change_pct": 4.74,
+          "change_5d_pct": 10.75,
+          "change_20d_pct": 49.74,
+          "as_of": "2026-12-30"
         },
         {
           "symbol": "ZS",
@@ -1086,13 +1086,13 @@
           "unit": "",
           "decimals": 2,
           "currency": "USD",
-          "price": 293.71,
-          "prev_close": 289.85,
-          "change": 3.86,
-          "change_pct": 1.33,
-          "change_5d_pct": 2.63,
-          "change_20d_pct": 12.77,
-          "as_of": "2026-12-29"
+          "price": 309.93,
+          "prev_close": 293.71,
+          "change": 16.22,
+          "change_pct": 5.52,
+          "change_5d_pct": 9.62,
+          "change_20d_pct": 20.18,
+          "as_of": "2026-12-30"
         },
         {
           "symbol": "IONQ",
@@ -1102,13 +1102,13 @@
           "unit": "",
           "decimals": 2,
           "currency": "USD",
-          "price": 32.05,
-          "prev_close": 29.57,
-          "change": 2.48,
-          "change_pct": 8.39,
-          "change_5d_pct": -11.54,
-          "change_20d_pct": 22.05,
-          "as_of": "2026-12-29"
+          "price": 33.96,
+          "prev_close": 32.05,
+          "change": 1.91,
+          "change_pct": 5.96,
+          "change_5d_pct": 3.85,
+          "change_20d_pct": 21.76,
+          "as_of": "2026-12-30"
         },
         {
           "symbol": "RGTI",
@@ -1118,13 +1118,13 @@
           "unit": "",
           "decimals": 2,
           "currency": "USD",
-          "price": 10.56,
-          "prev_close": 10.23,
-          "change": 0.33,
-          "change_pct": 3.23,
-          "change_5d_pct": -17.37,
-          "change_20d_pct": 18.52,
-          "as_of": "2026-12-29"
+          "price": 10.53,
+          "prev_close": 10.56,
+          "change": -0.025,
+          "change_pct": -0.24,
+          "change_5d_pct": -7.51,
+          "change_20d_pct": 6.2,
+          "as_of": "2026-12-30"
         },
         {
           "symbol": "QBTS",
@@ -1134,13 +1134,13 @@
           "unit": "",
           "decimals": 2,
           "currency": "USD",
-          "price": 8.99,
-          "prev_close": 8.72,
-          "change": 0.27,
-          "change_pct": 3.1,
-          "change_5d_pct": -14.3,
-          "change_20d_pct": 10.71,
-          "as_of": "2026-12-29"
+          "price": 8.78,
+          "prev_close": 8.99,
+          "change": -0.205,
+          "change_pct": -2.28,
+          "change_5d_pct": -6.34,
+          "change_20d_pct": -0.17,
+          "as_of": "2026-12-30"
         },
         {
           "symbol": "LAES",
@@ -1150,13 +1150,13 @@
           "unit": "",
           "decimals": 2,
           "currency": "USD",
-          "price": 2.07,
-          "prev_close": 2.19,
-          "change": -0.12,
-          "change_pct": -5.48,
-          "change_5d_pct": -29.83,
-          "change_20d_pct": 18.97,
-          "as_of": "2026-12-29"
+          "price": 2.0,
+          "prev_close": 2.07,
+          "change": -0.07,
+          "change_pct": -3.38,
+          "change_5d_pct": -23.66,
+          "change_20d_pct": -9.91,
+          "as_of": "2026-12-30"
         }
       ],
       "us_sectors": [
@@ -1168,13 +1168,13 @@
           "unit": "",
           "decimals": 2,
           "currency": "USD",
-          "price": 166.3,
-          "prev_close": 167.34,
-          "change": -1.04,
-          "change_pct": -0.62,
-          "change_5d_pct": -1.36,
-          "change_20d_pct": 2.75,
-          "as_of": "2026-12-29"
+          "price": 165.91,
+          "prev_close": 166.3,
+          "change": -0.39,
+          "change_pct": -0.23,
+          "change_5d_pct": 0.71,
+          "change_20d_pct": 0.22,
+          "as_of": "2026-12-30"
         },
         {
           "symbol": "XLC",
@@ -1184,13 +1184,13 @@
           "unit": "",
           "decimals": 2,
           "currency": "USD",
-          "price": 116.02,
-          "prev_close": 117.0,
-          "change": -0.98,
-          "change_pct": -0.84,
-          "change_5d_pct": 0.69,
-          "change_20d_pct": 6.19,
-          "as_of": "2026-12-29"
+          "price": 114.73,
+          "prev_close": 116.02,
+          "change": -1.29,
+          "change_pct": -1.11,
+          "change_5d_pct": -1.29,
+          "change_20d_pct": 3.46,
+          "as_of": "2026-12-30"
         },
         {
           "symbol": "XLF",
@@ -1200,13 +1200,13 @@
           "unit": "",
           "decimals": 2,
           "currency": "USD",
-          "price": 55.97,
-          "prev_close": 55.98,
-          "change": -0.01,
-          "change_pct": -0.02,
-          "change_5d_pct": 1.86,
-          "change_20d_pct": -1.58,
-          "as_of": "2026-12-29"
+          "price": 55.57,
+          "prev_close": 55.97,
+          "change": -0.404,
+          "change_pct": -0.72,
+          "change_5d_pct": 0.57,
+          "change_20d_pct": -2.24,
+          "as_of": "2026-12-30"
         },
         {
           "symbol": "XLV",
@@ -1216,13 +1216,13 @@
           "unit": "",
           "decimals": 2,
           "currency": "USD",
-          "price": 181.71,
-          "prev_close": 181.35,
-          "change": 0.36,
-          "change_pct": 0.2,
-          "change_5d_pct": 2.05,
-          "change_20d_pct": -0.87,
-          "as_of": "2026-12-29"
+          "price": 181.08,
+          "prev_close": 181.71,
+          "change": -0.63,
+          "change_pct": -0.35,
+          "change_5d_pct": 1.42,
+          "change_20d_pct": 0.16,
+          "as_of": "2026-12-30"
         },
         {
           "symbol": "XLE",
@@ -1232,13 +1232,13 @@
           "unit": "",
           "decimals": 2,
           "currency": "USD",
-          "price": 63.11,
-          "prev_close": 62.3,
-          "change": 0.81,
-          "change_pct": 1.3,
-          "change_5d_pct": 4.23,
-          "change_20d_pct": 1.43,
-          "as_of": "2026-12-29"
+          "price": 62.69,
+          "prev_close": 63.11,
+          "change": -0.42,
+          "change_pct": -0.67,
+          "change_5d_pct": 2.02,
+          "change_20d_pct": -0.63,
+          "as_of": "2026-12-30"
         },
         {
           "symbol": "XLI",
@@ -1248,13 +1248,13 @@
           "unit": "",
           "decimals": 2,
           "currency": "USD",
-          "price": 169.13,
-          "prev_close": 169.66,
-          "change": -0.53,
-          "change_pct": -0.31,
-          "change_5d_pct": 1.43,
-          "change_20d_pct": 1.31,
-          "as_of": "2026-12-29"
+          "price": 167.91,
+          "prev_close": 169.13,
+          "change": -1.22,
+          "change_pct": -0.72,
+          "change_5d_pct": 0.88,
+          "change_20d_pct": -1.24,
+          "as_of": "2026-12-30"
         },
         {
           "symbol": "XLY",
@@ -1264,13 +1264,13 @@
           "unit": "",
           "decimals": 2,
           "currency": "USD",
-          "price": 118.42,
-          "prev_close": 118.51,
-          "change": -0.09,
-          "change_pct": -0.08,
-          "change_5d_pct": 0.75,
-          "change_20d_pct": -1.55,
-          "as_of": "2026-12-29"
+          "price": 117.78,
+          "prev_close": 118.42,
+          "change": -0.64,
+          "change_pct": -0.54,
+          "change_5d_pct": -0.25,
+          "change_20d_pct": -2.99,
+          "as_of": "2026-12-30"
         },
         {
           "symbol": "XLP",
@@ -1280,13 +1280,13 @@
           "unit": "",
           "decimals": 2,
           "currency": "USD",
-          "price": 89.24,
-          "prev_close": 89.29,
-          "change": -0.05,
-          "change_pct": -0.06,
-          "change_5d_pct": 2.27,
-          "change_20d_pct": -2.16,
-          "as_of": "2026-12-29"
+          "price": 88.39,
+          "prev_close": 89.24,
+          "change": -0.845,
+          "change_pct": -0.95,
+          "change_5d_pct": 0.49,
+          "change_20d_pct": -2.35,
+          "as_of": "2026-12-30"
         },
         {
           "symbol": "XLU",
@@ -1296,13 +1296,13 @@
           "unit": "",
           "decimals": 2,
           "currency": "USD",
-          "price": 43.59,
-          "prev_close": 43.63,
-          "change": -0.04,
-          "change_pct": -0.09,
-          "change_5d_pct": 1.75,
-          "change_20d_pct": 0.07,
-          "as_of": "2026-12-29"
+          "price": 43.07,
+          "prev_close": 43.59,
+          "change": -0.524,
+          "change_pct": -1.2,
+          "change_5d_pct": -0.06,
+          "change_20d_pct": -1.88,
+          "as_of": "2026-12-30"
         },
         {
           "symbol": "XLB",
@@ -1312,13 +1312,13 @@
           "unit": "",
           "decimals": 2,
           "currency": "USD",
-          "price": 49.98,
-          "prev_close": 49.87,
-          "change": 0.11,
-          "change_pct": 0.22,
-          "change_5d_pct": 2.31,
-          "change_20d_pct": -3.59,
-          "as_of": "2026-12-29"
+          "price": 49.37,
+          "prev_close": 49.98,
+          "change": -0.61,
+          "change_pct": -1.22,
+          "change_5d_pct": 0.98,
+          "change_20d_pct": -4.51,
+          "as_of": "2026-12-30"
         },
         {
           "symbol": "XLRE",
@@ -1328,13 +1328,13 @@
           "unit": "",
           "decimals": 2,
           "currency": "USD",
-          "price": 44.87,
-          "prev_close": 45.18,
-          "change": -0.31,
-          "change_pct": -0.69,
-          "change_5d_pct": 2.12,
-          "change_20d_pct": 2.7,
-          "as_of": "2026-12-29"
+          "price": 44.49,
+          "prev_close": 44.87,
+          "change": -0.383,
+          "change_pct": -0.85,
+          "change_5d_pct": 0.56,
+          "change_20d_pct": 2.13,
+          "as_of": "2026-12-30"
         },
         {
           "symbol": "ITA",
@@ -1344,13 +1344,13 @@
           "unit": "",
           "decimals": 2,
           "currency": "USD",
-          "price": 75.04,
-          "prev_close": 75.52,
-          "change": -0.48,
-          "change_pct": -0.64,
-          "change_5d_pct": 0.5,
-          "change_20d_pct": 5.41,
-          "as_of": "2026-12-29"
+          "price": 74.64,
+          "prev_close": 75.04,
+          "change": -0.405,
+          "change_pct": -0.54,
+          "change_5d_pct": 0.41,
+          "change_20d_pct": 3.47,
+          "as_of": "2026-12-30"
         },
         {
           "symbol": "XBI",
@@ -1360,13 +1360,13 @@
           "unit": "",
           "decimals": 2,
           "currency": "USD",
-          "price": 154.72,
-          "prev_close": 155.3,
-          "change": -0.58,
-          "change_pct": -0.37,
-          "change_5d_pct": -2.15,
-          "change_20d_pct": -3.46,
-          "as_of": "2026-12-29"
+          "price": 151.56,
+          "prev_close": 154.72,
+          "change": -3.16,
+          "change_pct": -2.04,
+          "change_5d_pct": -2.53,
+          "change_20d_pct": -5.49,
+          "as_of": "2026-12-30"
         },
         {
           "symbol": "CIBR",
@@ -1376,13 +1376,13 @@
           "unit": "",
           "decimals": 2,
           "currency": "USD",
-          "price": 120.64,
-          "prev_close": 119.03,
-          "change": 1.61,
-          "change_pct": 1.35,
-          "change_5d_pct": 2.24,
-          "change_20d_pct": 19.21,
-          "as_of": "2026-12-29"
+          "price": 125.59,
+          "prev_close": 120.64,
+          "change": 4.95,
+          "change_pct": 4.1,
+          "change_5d_pct": 7.4,
+          "change_20d_pct": 23.97,
+          "as_of": "2026-12-30"
         }
       ],
       "kr_sectors": [
@@ -1582,140 +1582,120 @@
     },
     "hot_feed": [
       {
-        "symbol": "IONQ",
-        "name": "IonQ, Inc.",
-        "price": 32.05,
-        "change_pct": 8.39,
-        "mentions": null,
-        "source_tag": "급등",
-        "currency": "USD",
-        "decimals": 2
-      },
-      {
-        "symbol": "BEP",
-        "name": "Brookfield Renewable",
-        "price": 37.07,
-        "change_pct": 6.92,
-        "mentions": null,
-        "source_tag": "급등",
-        "currency": "USD",
-        "decimals": 2
-      },
-      {
-        "symbol": "MRNA",
-        "name": "Moderna, Inc.",
-        "price": 251.0,
-        "change_pct": 6.89,
-        "mentions": null,
-        "source_tag": "급등",
-        "currency": "USD",
-        "decimals": 2
-      },
-      {
-        "symbol": "INSW",
-        "name": "International Seaway",
-        "price": 118.14,
-        "change_pct": 6.09,
-        "mentions": null,
-        "source_tag": "급등",
-        "currency": "USD",
-        "decimals": 2
-      },
-      {
-        "symbol": "PBF",
-        "name": "PBF Energy Inc.",
-        "price": 64.79,
-        "change_pct": 5.78,
-        "mentions": null,
-        "source_tag": "급등",
-        "currency": "USD",
-        "decimals": 2
-      },
-      {
-        "symbol": "NMM",
-        "name": "Navios Maritime Part",
-        "price": 99.93,
-        "change_pct": 5.3,
-        "mentions": null,
-        "source_tag": "급등",
-        "currency": "USD",
-        "decimals": 2
-      },
-      {
         "symbol": "S",
         "name": "SentinelOne, Inc.",
-        "price": 36.58,
-        "change_pct": 5.02,
+        "price": 41.09,
+        "change_pct": 12.32,
+        "mentions": null,
+        "source_tag": "급등·ST",
+        "currency": "USD",
+        "decimals": 2
+      },
+      {
+        "symbol": "BB",
+        "name": "BlackBerry Limited",
+        "price": 14.54,
+        "change_pct": 12.29,
+        "mentions": null,
+        "source_tag": "급등·ST",
+        "currency": "USD",
+        "decimals": 2
+      },
+      {
+        "symbol": "RGC",
+        "name": "Regencell Bioscience",
+        "price": 5.36,
+        "change_pct": 16.78,
         "mentions": null,
         "source_tag": "급등",
         "currency": "USD",
         "decimals": 2
       },
       {
-        "symbol": "USAR",
-        "name": "USA Rare Earth Inc",
-        "price": 7.24,
-        "change_pct": 5.0,
+        "symbol": "AVPT",
+        "name": "AvePoint, Inc.",
+        "price": 22.05,
+        "change_pct": 13.54,
+        "mentions": null,
+        "source_tag": "급등",
+        "currency": "USD",
+        "decimals": 2
+      },
+      {
+        "symbol": "RBRK",
+        "name": "Rubrik, Inc.",
+        "price": 166.66,
+        "change_pct": 11.54,
+        "mentions": null,
+        "source_tag": "급등",
+        "currency": "USD",
+        "decimals": 2
+      },
+      {
+        "symbol": "SAIL",
+        "name": "SailPoint, Inc.",
+        "price": 30.53,
+        "change_pct": 8.19,
+        "mentions": null,
+        "source_tag": "급등",
+        "currency": "USD",
+        "decimals": 2
+      },
+      {
+        "symbol": "OKTA",
+        "name": "Okta, Inc.",
+        "price": 262.25,
+        "change_pct": 8.14,
+        "mentions": null,
+        "source_tag": "급등",
+        "currency": "USD",
+        "decimals": 2
+      },
+      {
+        "symbol": "SES",
+        "name": "SES AI Corporation -",
+        "price": 6.59,
+        "change_pct": -20.55,
         "mentions": null,
         "source_tag": "ST",
         "currency": "USD",
         "decimals": 2
       },
       {
-        "symbol": "SHAZ",
-        "name": "SharonAI Holdings In",
-        "price": 30.51,
-        "change_pct": -3.36,
+        "symbol": "ASTS",
+        "name": "AST SpaceMobile Inc",
+        "price": 24.53,
+        "change_pct": -7.33,
         "mentions": null,
         "source_tag": "ST",
         "currency": "USD",
         "decimals": 2
       },
       {
-        "symbol": "STRL",
-        "name": "Sterling Constructio",
-        "price": 282.55,
-        "change_pct": -2.68,
+        "symbol": "PANW",
+        "name": "Palo Alto Networks I",
+        "price": 530.93,
+        "change_pct": 4.57,
         "mentions": null,
         "source_tag": "ST",
         "currency": "USD",
         "decimals": 2
       },
       {
-        "symbol": "JLHL",
-        "name": "Julong Holding Ltd. ",
-        "price": 10.8,
-        "change_pct": 1.69,
+        "symbol": "SPCX",
+        "name": "SpaceX",
+        "price": 149.9,
+        "change_pct": -2.98,
         "mentions": null,
         "source_tag": "ST",
         "currency": "USD",
         "decimals": 2
       },
       {
-        "symbol": "NCLH",
-        "name": "Norwegian Cruise Lin",
-        "price": 17.61,
-        "change_pct": -1.62,
-        "mentions": null,
-        "source_tag": "ST",
-        "currency": "USD",
-        "decimals": 2
-      },
-      {
-        "symbol": "RCL",
-        "name": "Royal Caribbean Grou",
-        "price": 303.38,
-        "change_pct": 0.35,
-        "mentions": null,
-        "source_tag": "ST",
-        "currency": "USD",
-        "decimals": 2
-      },
-      {
-        "symbol": "CCL",
-        "name": "Carnival Corp",
-        "price": 29.85,
-        "change_pct": -0.23,
+        "symbol": "PLTR",
+        "name": "Palantir Technologie",
+        "price": 212.68,
+        "change_pct": 1.99,
         "mentions": null,
         "source_tag": "ST",
         "currency": "USD",
@@ -1729,70 +1709,70 @@
             {
               "symbol": "CIBR",
               "name": "사이버보안",
-              "pct": 1.35
+              "pct": 4.1
             },
             {
-              "symbol": "XLE",
-              "name": "에너지",
-              "pct": 1.3
+              "symbol": "XLK",
+              "name": "기술·IT",
+              "pct": -0.23
             },
             {
-              "symbol": "XLB",
-              "name": "소재",
-              "pct": 0.22
-            }
-          ],
-          "laggards": [
-            {
-              "symbol": "XLC",
-              "name": "커뮤니케이션",
-              "pct": -0.84
-            },
-            {
-              "symbol": "XLRE",
-              "name": "부동산",
-              "pct": -0.69
-            },
-            {
-              "symbol": "ITA",
-              "name": "방산·우주",
-              "pct": -0.64
-            }
-          ]
-        },
-        "5d": {
-          "leaders": [
-            {
-              "symbol": "XLE",
-              "name": "에너지",
-              "pct": 4.23
-            },
-            {
-              "symbol": "XLB",
-              "name": "소재",
-              "pct": 2.31
-            },
-            {
-              "symbol": "XLP",
-              "name": "필수소비재",
-              "pct": 2.27
+              "symbol": "XLV",
+              "name": "헬스케어",
+              "pct": -0.35
             }
           ],
           "laggards": [
             {
               "symbol": "XBI",
               "name": "바이오",
-              "pct": -2.15
+              "pct": -2.04
             },
             {
-              "symbol": "XLK",
-              "name": "기술·IT",
-              "pct": -1.36
+              "symbol": "XLB",
+              "name": "소재",
+              "pct": -1.22
             },
             {
-              "symbol": "ITA",
-              "name": "방산·우주",
-              "pct": 0.5
+              "symbol": "XLU",
+              "name": "유틸리티",
+              "pct": -1.2
+            }
+          ]
+        },
+        "5d": {
+          "leaders": [
+            {
+              "symbol": "CIBR",
+              "name": "사이버보안",
+              "pct": 7.4
+            },
+            {
+              "symbol": "XLE",
+              "name": "에너지",
+              "pct": 2.02
+            },
+            {
+              "symbol": "XLV",
+              "name": "헬스케어",
+              "pct": 1.42
+            }
+          ],
+          "laggards": [
+            {
+              "symbol": "XBI",
+              "name": "바이오",
+              "pct": -2.53
+            },
+            {
+              "symbol": "XLC",
+              "name": "커뮤니케이션",
+              "pct": -1.29
+            },
+            {
+              "symbol": "XLY",
+              "name": "임의소비재",
+              "pct": -0.25
             }
           ]
         },
@@ -1801,34 +1781,34 @@
             {
               "symbol": "CIBR",
               "name": "사이버보안",
-              "pct": 19.21
-            },
-            {
-              "symbol": "XLC",
-              "name": "커뮤니케이션",
-              "pct": 6.19
+              "pct": 23.97
             },
             {
               "symbol": "ITA",
               "name": "방산·우주",
-              "pct": 5.41
+              "pct": 3.47
+            },
+            {
+              "symbol": "XLC",
+              "name": "커뮤니케이션",
+              "pct": 3.46
             }
           ],
           "laggards": [
             {
-              "symbol": "XLB",
-              "name": "소재",
-              "pct": -3.59
-            },
-            {
               "symbol": "XBI",
               "name": "바이오",
-              "pct": -3.46
+              "pct": -5.49
             },
             {
-              "symbol": "XLP",
-              "name": "필수소비재",
-              "pct": -2.16
+              "symbol": "XLB",
+              "name": "소재",
+              "pct": -4.51
+            },
+            {
+              "symbol": "XLY",
+              "name": "임의소비재",
+              "pct": -2.99
             }
           ]
         }
@@ -2120,6 +2100,44 @@
         }
       ],
       "generated_at_utc": "2026-12-30T12:32:18Z",
+      "model_used": "agy-scheduled"
+    },
+    "midday": {
+      "date_et": "2026-12-30",
+      "slot_key": "midday",
+      "slot_label": "점심 브리핑",
+      "headline": "미 3대 지수 약세 및 반도체·AI 전력 숨고르기, 사이버보안 독주 지속",
+      "executive_summary": [
+        "**S&P 500**(-0.64%)·**NASDAQ**(-0.70%)·**DOW**(-0.71%) 동반 약세, **VIX** 16.44(+5.72%) 반등 속 **미국채 10년물** 5.056%·**USD/KRW** 1,335.6원 형성",
+        "**SOX**(-1.13%)·**엔비디아(NVDA)**(-1.96%)·**세레브라스(CBRS)**(-3.65%)·**허트 8(HUT)**(-6.31%) 조정, 광통신은 **아리스타 네트웍스(ANET)**(+1.28%) 선방 속 **어플라이드 옵토(AAOI)**(-2.98%) 낙폭 확대",
+        "한국장(12/29 기준) **KOSPI**(-0.91%)·**삼성전자**(-2.38%)·**SK하이닉스**(-2.68%) 약세 vs **KOSDAQ**(+2.74%)·**삼성바이오로직스**(+8.53%) 강세, 미국 **사이버보안(CIBR)** 5일 +7.40% 주도"
+      ],
+      "broadcast_highlights": [
+        {
+          "channel": "위폴",
+          "comment": "이번 점심 체크인 시점 신규 수집 영상 없음(추가 자막 0건), 이번 방송/데이터에서 직접 언급 없음"
+        },
+        {
+          "channel": "알상무",
+          "comment": "이번 점심 체크인 시점 신규 수집 영상 없음(추가 자막 0건), 이번 방송/데이터에서 직접 언급 없음"
+        }
+      ],
+      "sector_radar": {
+        "indices": "한국장(12/29 기준) **KOSPI** 5,177.80(-0.91%, 5일 -2.13%) 하락 vs **KOSDAQ** 779.11(+2.74%, 5일 +2.62%) 급등. 미국장(12/30 점심 기준) **S&P 500** 7,346.41(-0.64%, 5일 +0.39%), **NASDAQ** 24,761.99(-0.70%, 5일 +0.06%), **DOW** 50,095.05(-0.71%, 5일 +0.63%) 동반 하락. **VIX** 16.44(+5.72%)로 단기 변동성 확대, **US 10Y** 5.056%(-0.008%p), **DXY** 106.98(+0.21%), **USD/KRW** 1,335.6원(+0.31%) 기록",
+        "semiconductors": "**SOX** 9,529.12(-1.13%, 5일 -1.38%), **SOXX** 138.40달러(-0.93%, 5일 -1.57%), **SOXL** 35.92달러(-2.87%, 20일 -21.35%) 약세. **엔비디아(NVDA)** 136.98달러(-1.96%, 20일 -12.57%), **ARM(ARM)** 175.73달러(-1.80%, 5일 -6.09%), **마이크론(MU)** 700.25달러(-1.52%, 5일 -9.52%), **세레브라스(CBRS)** 114.07달러(-3.65%, 5일 -10.80%) 낙폭 확대. 반면 **마벨 테크놀로지(MRVL)** 158.79달러(+0.16%, 20일 +3.33%)와 **AMD(AMD)** 476.82달러(+0.15%, 20일 +2.83%) 소폭 상승, **TSMC(TSM)**(-0.27%)·**ASML(ASML)**(-0.35%)·**브로드컴(AVGO)**(-0.46%, 20일 +15.74%) 상대적 방어. AI 전력 인프라는 **허트 8(HUT)** 53.71달러(-6.31%, 20일 -17.27%), **콘스텔레이션(CEG)**(-3.02%), **비스트라(VST)**(-2.92%), **버티브(VRT)**(-1.52%), **GE 버노바(GEV)**(-0.60%) 동반 약세",
+        "optical": "광통신·AI 네트워킹 전반 숨고르기 속 종목별 차별화 심화. **아리스타 네트웍스(ANET)** 235.16달러(+1.28%, 5일 +3.92%, 20일 +20.16%)가 강세 주도, **아스테라 랩스(ALAB)** 197.04달러(+0.02%, 5일 -5.43%) 보합권 마감 시도. **루멘텀(LITE)** 622.16달러(-0.13%, 5일 -1.69%, 20일 +7.20%)는 상대적으로 선방. **코닝(GLW)**(-0.50%), **시에나(CIEN)**(-0.63%), **코히런트(COHR)**(-0.65%), **패브리넷(FN)**(-1.17%) 소폭 하락한 가운데 **어플라이드 옵토(AAOI)** 29.80달러(-2.98%, 5일 -5.86%, 20일 -31.97%) 낙폭 두드러짐",
+        "kr_semi": "한국장(12/29 기준) **삼성전자** 176,100원(-2.38%, 5일 -5.12%, 20일 -8.14%)으로 18만원선 하회, **SK하이닉스** 1,124,000원(-2.68%, 5일 -9.86%, 20일 -9.14%) 및 **한미반도체** 162,000원(-0.55%, 5일 -9.90%) 동반 조정. 전력설비 핵심 **산일전기**는 141,300원(-0.56%, 20일 +23.30%), **HD현대일렉트릭** 575,000원(-0.86%, 20일 +26.93%)으로 단기 숨고르기. 그 외 **삼성바이오로직스**(+8.53%, 5일 +16.56%) 강세 두드러짐. 외국인·기관 세부 수급 금액과 업황 코멘트는 이번 데이터에서 직접 언급 없음",
+        "market_rotation": "최근 5일 기준 미국은 **사이버보안(CIBR)**(+7.40%, 일간 +4.10%, 20일 +23.97%) 독주 속 **에너지(XLE)**(+2.02%), **헬스케어(XLV)**(+1.42%)가 상승 주도, **바이오(XBI)**(-2.53%), **커뮤니케이션(XLC)**(-1.29%), **임의소비재(XLY)**(-0.25%) 부진. 주간 트렌드(AI 보안·양자) 내 **지스케일러(ZS)**(+5.52%), **크라우드스트라이크(CRWD)**(+5.44%), **포티넷(FTNT)**(+4.74%, 20일 +49.74%), **팔로알토(PANW)**(+4.53%), **아이온큐(IONQ)**(+5.96%) 강세와 급등 피드 **센티넬원(S)**(+12.32%)·**루브릭(RBRK)**(+11.54%) 부각. 한국(ETF 12/30 기준) 5일 상승 주도는 **2차전지**(+8.84%), **바이오**(+6.61%), **미디어·엔터**(+5.14%), 부진은 **반도체**(-2.28%), **IT**(-1.26%), **건설**(+1.48%) 순"
+      },
+      "checkpoints": [
+        "미 정규장 마감까지 **미국채 10년물**(5.056%)과 **VIX**(16.44) 상승 압력 진정 여부 및 **S&P 500** 7,340pt선 방어 확인",
+        "**SOXX**(138.40달러)·**마벨 테크놀로지(MRVL)**(+0.16%)·**세레브라스(CBRS)**(-3.65%)·**허트 8(HUT)**(-6.31%) 등 반도체·AI 인프라 핵심 종목의 장 후반 저가 매수세 유입 점검",
+        "**루멘텀(LITE)**(622.16달러) 20일 강세 흐름 유지 및 **어플라이드 옵토(AAOI)**(29.80달러)의 30달러선 회복 여부 모니터링",
+        "**사이버보안(CIBR)**·**포티넷(FTNT)** 등 보안 테마 급등세 지속과 반도체로의 자금 재순환 여부 확인",
+        "익일 한국장 개장 시 **삼성전자**(176,100원) 18만원대 재도전, **SK하이닉스**(1,124,000원)·**산일전기**(141,300원) 수급 반응 및 **USD/KRW**(1,335.6원) 흐름 주시"
+      ],
+      "video_summaries": [],
+      "generated_at_utc": "2026-12-30T17:32:06Z",
       "model_used": "agy-scheduled"
     }
   },
