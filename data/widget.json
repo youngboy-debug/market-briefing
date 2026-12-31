@@ -1,6 +1,6 @@
 {
-  "updated_at_et": "2026-12-31 12:12 EST",
-  "updated_at_kst": "2027-01-01 02:12 KST",
+  "updated_at_et": "2026-12-31 12:32 EST",
+  "updated_at_kst": "2027-01-01 02:32 KST",
   "dashboard_url": "https://youngboy-debug.github.io/market-briefing/",
   "indices": [
     {
@@ -20,74 +20,74 @@
     {
       "symbol": "^GSPC",
       "name": "S&P 500",
-      "price": 7331.44,
-      "change_pct": -0.84,
-      "change_5d_pct": 0.18
+      "price": 7235.24,
+      "change_pct": -1.31,
+      "change_5d_pct": -1.94
     },
     {
       "symbol": "^IXIC",
       "name": "NASDAQ",
-      "price": 24729.82,
-      "change_pct": -0.83,
-      "change_5d_pct": -0.07
+      "price": 24351.46,
+      "change_pct": -1.52,
+      "change_5d_pct": -2.71
     },
     {
       "symbol": "^VIX",
       "name": "VIX",
-      "price": 17.92,
-      "change_pct": 6.6,
-      "change_5d_pct": 14.29
+      "price": 18.77,
+      "change_pct": 11.66,
+      "change_5d_pct": 19.71
     },
     {
       "symbol": "KRW=X",
       "name": "USD/KRW",
-      "price": 1329.1,
-      "change_pct": -0.4,
-      "change_5d_pct": -0.54
+      "price": 1330.0,
+      "change_pct": -0.33,
+      "change_5d_pct": -0.48
     }
   ],
   "watchlist": [
     {
       "symbol": "LITE",
       "name": "루멘텀",
-      "price": 620.41,
-      "change_pct": 0.31,
-      "change_5d_pct": -1.97
+      "price": 607.61,
+      "change_pct": -1.78,
+      "change_5d_pct": -5.65
     },
     {
       "symbol": "AAOI",
       "name": "어플라이드 옵토",
-      "price": 30.1,
-      "change_pct": 0.79,
-      "change_5d_pct": -4.9
+      "price": 29.1,
+      "change_pct": -2.58,
+      "change_5d_pct": -10.02
     },
     {
       "symbol": "MRVL",
       "name": "마벨 테크놀로지",
-      "price": 157.96,
-      "change_pct": 0.5,
-      "change_5d_pct": -2.21
+      "price": 154.63,
+      "change_pct": -1.69,
+      "change_5d_pct": -6.04
     },
     {
       "symbol": "SOXX",
       "name": "SOXX",
-      "price": 137.82,
-      "change_pct": 0.26,
-      "change_5d_pct": -1.98
+      "price": 135.05,
+      "change_pct": -1.82,
+      "change_5d_pct": -5.65
     },
     {
       "symbol": "HUT",
       "name": "허트 8",
-      "price": 53.35,
-      "change_pct": -0.82,
-      "change_5d_pct": -6.5
+      "price": 51.65,
+      "change_pct": -4.01,
+      "change_5d_pct": -11.94
     },
     {
       "symbol": "CBRS",
       "name": "세레브라스",
-      "price": 114.18,
-      "change_pct": 0.76,
-      "change_5d_pct": -10.72
+      "price": 109.89,
+      "change_pct": -3.3,
+      "change_5d_pct": -15.67
     },
     {
       "symbol": "005930.KS",
@@ -117,34 +117,34 @@
         {
           "symbol": "CIBR",
           "name": "사이버보안",
-          "pct": 6.29
+          "pct": 2.85
         },
         {
           "symbol": "XLE",
           "name": "에너지",
-          "pct": 1.99
+          "pct": 1.62
         },
         {
           "symbol": "XLV",
           "name": "헬스케어",
-          "pct": 1.21
+          "pct": -0.31
         }
       ],
       "laggards": [
         {
           "symbol": "XBI",
           "name": "바이오",
-          "pct": -1.85
+          "pct": -3.93
+        },
+        {
+          "symbol": "ITA",
+          "name": "방산·우주",
+          "pct": -3.13
         },
         {
           "symbol": "XLC",
           "name": "커뮤니케이션",
-          "pct": -1.49
-        },
-        {
-          "symbol": "XLY",
-          "name": "임의소비재",
-          "pct": -0.34
+          "pct": -2.96
         }
       ]
     },
@@ -193,60 +193,60 @@
   ],
   "hot_top6": [
     {
-      "symbol": "RBRK",
-      "name": "Rubrik, Inc.",
-      "price": 164.62,
-      "change_pct": 10.17,
+      "symbol": "FCX",
+      "name": "Freeport-McMoRan, In",
+      "price": 56.53,
+      "change_pct": 12.99,
       "mentions": null,
       "source_tag": "급등·ST",
       "currency": "USD",
       "decimals": 2
     },
     {
-      "symbol": "RGC",
-      "name": "Regencell Bioscience",
-      "price": 5.34,
-      "change_pct": 16.34,
+      "symbol": "TGB",
+      "name": "Trekor Metals Limite",
+      "price": 7.23,
+      "change_pct": 24.87,
       "mentions": null,
       "source_tag": "급등",
       "currency": "USD",
       "decimals": 2
     },
     {
-      "symbol": "AVPT",
-      "name": "AvePoint, Inc.",
-      "price": 22.04,
-      "change_pct": 13.49,
+      "symbol": "HBM",
+      "name": "Hudbay Minerals Inc.",
+      "price": 20.39,
+      "change_pct": 12.78,
       "mentions": null,
       "source_tag": "급등",
       "currency": "USD",
       "decimals": 2
     },
     {
-      "symbol": "BB",
-      "name": "BlackBerry Limited",
-      "price": 14.46,
-      "change_pct": 11.66,
+      "symbol": "ERO",
+      "name": "Ero Copper Corp.",
+      "price": 20.34,
+      "change_pct": 5.77,
       "mentions": null,
       "source_tag": "급등",
       "currency": "USD",
       "decimals": 2
     },
     {
-      "symbol": "NTSK",
-      "name": "Netskope, Inc.",
-      "price": 44.88,
-      "change_pct": 8.17,
+      "symbol": "SCCO",
+      "name": "Southern Copper Corp",
+      "price": 147.39,
+      "change_pct": 5.58,
       "mentions": null,
       "source_tag": "급등",
       "currency": "USD",
       "decimals": 2
     },
     {
-      "symbol": "S",
-      "name": "SentinelOne, Inc.",
-      "price": 39.41,
-      "change_pct": 7.74,
+      "symbol": "PSLV",
+      "name": "\"Sprott Physical Sil",
+      "price": 13.62,
+      "change_pct": 5.38,
       "mentions": null,
       "source_tag": "급등",
       "currency": "USD",
