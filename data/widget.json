@@ -1,6 +1,6 @@
 {
-  "updated_at_et": "2026-12-30 19:01 EST",
-  "updated_at_kst": "2026-12-31 09:01 KST",
+  "updated_at_et": "2026-12-31 08:48 EST",
+  "updated_at_kst": "2026-12-31 22:48 KST",
   "dashboard_url": "https://youngboy-debug.github.io/market-briefing/",
   "indices": [
     {
@@ -8,14 +8,14 @@
       "name": "KOSPI",
       "price": 5177.8,
       "change_pct": -0.91,
-      "change_5d_pct": -2.13
+      "change_5d_pct": 0.08
     },
     {
       "symbol": "^KQ11",
       "name": "KOSDAQ",
       "price": 779.11,
       "change_pct": 2.74,
-      "change_5d_pct": 2.62
+      "change_5d_pct": 4.68
     },
     {
       "symbol": "^GSPC",
@@ -41,9 +41,9 @@
     {
       "symbol": "KRW=X",
       "name": "USD/KRW",
-      "price": 1334.4,
-      "change_pct": 0.23,
-      "change_5d_pct": 0.22
+      "price": 1329.0,
+      "change_pct": -0.41,
+      "change_5d_pct": -0.55
     }
   ],
   "watchlist": [
@@ -58,21 +58,21 @@
       "symbol": "AAOI",
       "name": "어플라이드 옵토",
       "price": 30.1,
-      "change_pct": -1.99,
+      "change_pct": 0.79,
       "change_5d_pct": -4.9
     },
     {
       "symbol": "MRVL",
       "name": "마벨 테크놀로지",
       "price": 157.96,
-      "change_pct": -0.36,
+      "change_pct": 0.5,
       "change_5d_pct": -2.21
     },
     {
       "symbol": "SOXX",
       "name": "SOXX",
       "price": 137.82,
-      "change_pct": -1.35,
+      "change_pct": 0.26,
       "change_5d_pct": -1.98
     },
     {
@@ -86,7 +86,7 @@
       "symbol": "CBRS",
       "name": "세레브라스",
       "price": 114.18,
-      "change_pct": -3.56,
+      "change_pct": 0.76,
       "change_5d_pct": -10.72
     },
     {
@@ -193,6 +193,26 @@
   ],
   "hot_top6": [
     {
+      "symbol": "BB",
+      "name": "BlackBerry Limited",
+      "price": 14.46,
+      "change_pct": 11.66,
+      "mentions": null,
+      "source_tag": "급등·ST",
+      "currency": "USD",
+      "decimals": 2
+    },
+    {
+      "symbol": "RBRK",
+      "name": "Rubrik, Inc.",
+      "price": 164.62,
+      "change_pct": 10.17,
+      "mentions": null,
+      "source_tag": "급등·ST",
+      "currency": "USD",
+      "decimals": 2
+    },
+    {
       "symbol": "RGC",
       "name": "Regencell Bioscience",
       "price": 5.34,
@@ -207,26 +227,6 @@
       "name": "AvePoint, Inc.",
       "price": 22.04,
       "change_pct": 13.49,
-      "mentions": null,
-      "source_tag": "급등",
-      "currency": "USD",
-      "decimals": 2
-    },
-    {
-      "symbol": "BB",
-      "name": "BlackBerry Limited",
-      "price": 14.46,
-      "change_pct": 11.66,
-      "mentions": null,
-      "source_tag": "급등",
-      "currency": "USD",
-      "decimals": 2
-    },
-    {
-      "symbol": "RBRK",
-      "name": "Rubrik, Inc.",
-      "price": 164.62,
-      "change_pct": 10.17,
       "mentions": null,
       "source_tag": "급등",
       "currency": "USD",
