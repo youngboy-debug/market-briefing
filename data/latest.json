@@ -1,8 +1,8 @@
 {
-  "active_date_et": "2026-12-31",
-  "updated_at_utc": "2027-01-01T04:01:33Z",
-  "updated_at_et": "2026-12-31 23:01 EST",
-  "updated_at_kst": "2027-01-01 13:01 KST",
+  "active_date_et": "2027-01-01",
+  "updated_at_utc": "2027-01-01T11:57:17Z",
+  "updated_at_et": "2027-01-01 06:57 EST",
+  "updated_at_kst": "2027-01-01 20:57 KST",
   "slots_meta": [
     {
       "key": "morning",
@@ -62,10 +62,10 @@
     ]
   },
   "market": {
-    "captured_at_utc": "2027-01-01T01:27:16Z",
-    "captured_at_et": "2026-12-31 20:27 EST",
-    "captured_at_kst": "2027-01-01 10:27 KST",
-    "slot_key": "evening",
+    "captured_at_utc": "2027-01-01T10:41:08Z",
+    "captured_at_et": "2027-01-01 05:41 EST",
+    "captured_at_kst": "2027-01-01 19:41 KST",
+    "slot_key": "kr_afternoon",
     "weekly_trend_meta": {
       "week": "2026-W52",
       "theme_key": "ai_cyber_quantum",
@@ -132,7 +132,7 @@
           "currency": "USD",
           "price": 24493.17,
           "prev_close": 24727.47,
-          "change": -234.301,
+          "change": -234.299,
           "change_pct": -0.95,
           "change_5d_pct": -2.14,
           "change_20d_pct": -0.79,
@@ -194,12 +194,12 @@
           "unit": "pt",
           "decimals": 2,
           "currency": "USD",
-          "price": 107.45,
+          "price": 107.44,
           "prev_close": 107.0,
-          "change": 0.448,
-          "change_pct": 0.42,
+          "change": 0.441,
+          "change_pct": 0.41,
           "change_5d_pct": 1.01,
-          "change_20d_pct": 2.49,
+          "change_20d_pct": 2.48,
           "as_of": "2026-12-31"
         },
         {
@@ -210,13 +210,13 @@
           "unit": "KRW",
           "decimals": 1,
           "currency": "KRW",
-          "price": 1330.3,
-          "prev_close": 1334.4,
-          "change": -4.12,
-          "change_pct": -0.31,
-          "change_5d_pct": -0.45,
-          "change_20d_pct": 0.21,
-          "as_of": "2026-12-31"
+          "price": 1326.8,
+          "prev_close": 1330.3,
+          "change": -3.51,
+          "change_pct": -0.26,
+          "change_5d_pct": -0.71,
+          "change_20d_pct": 0.09,
+          "as_of": "2027-01-01"
         }
       ],
       "kr_focus": [
@@ -229,9 +229,9 @@
           "decimals": 0,
           "currency": "KRW",
           "price": 176100.0,
-          "prev_close": 180400.0,
-          "change": -4300.0,
-          "change_pct": -2.38,
+          "prev_close": 181100.0,
+          "change": -5000.0,
+          "change_pct": -2.76,
           "change_5d_pct": -1.57,
           "change_20d_pct": -8.85,
           "as_of": "2026-12-30"
@@ -245,9 +245,9 @@
           "decimals": 0,
           "currency": "KRW",
           "price": 1124000.0,
-          "prev_close": 1155000.0,
-          "change": -31000.0,
-          "change_pct": -2.68,
+          "prev_close": 1157000.0,
+          "change": -33000.0,
+          "change_pct": -2.85,
           "change_5d_pct": -4.91,
           "change_20d_pct": -10.79,
           "as_of": "2026-12-30"
@@ -424,7 +424,7 @@
           "currency": "USD",
           "price": 9339.92,
           "prev_close": 9491.1,
-          "change": -151.179,
+          "change": -151.18,
           "change_pct": -1.59,
           "change_5d_pct": -5.0,
           "change_20d_pct": -2.98,
@@ -442,9 +442,9 @@
           "prev_close": 137.55,
           "change": -1.88,
           "change_pct": -1.37,
-          "change_5d_pct": -3.51,
-          "change_20d_pct": -6.34,
-          "as_of": "2026-12-30"
+          "change_5d_pct": -5.21,
+          "change_20d_pct": -3.89,
+          "as_of": "2026-12-31"
         },
         {
           "symbol": "SOXL",
@@ -458,9 +458,9 @@
           "prev_close": 35.22,
           "change": -1.524,
           "change_pct": -4.33,
-          "change_5d_pct": -11.66,
-          "change_20d_pct": -26.21,
-          "as_of": "2026-12-30"
+          "change_5d_pct": -15.86,
+          "change_20d_pct": -19.95,
+          "as_of": "2026-12-31"
         },
         {
           "symbol": "NVDA",
@@ -474,9 +474,9 @@
           "prev_close": 135.98,
           "change": -1.13,
           "change_pct": -0.83,
-          "change_5d_pct": -0.06,
-          "change_20d_pct": -13.93,
-          "as_of": "2026-12-30"
+          "change_5d_pct": -4.23,
+          "change_20d_pct": -11.12,
+          "as_of": "2026-12-31"
         },
         {
           "symbol": "TSM",
@@ -490,9 +490,9 @@
           "prev_close": 341.17,
           "change": -2.082,
           "change_pct": -0.61,
-          "change_5d_pct": -2.3,
-          "change_20d_pct": -10.37,
-          "as_of": "2026-12-30"
+          "change_5d_pct": -3.08,
+          "change_20d_pct": -8.5,
+          "as_of": "2026-12-31"
         },
         {
           "symbol": "AVGO",
@@ -506,9 +506,9 @@
           "prev_close": 393.2,
           "change": -6.35,
           "change_pct": -1.61,
-          "change_5d_pct": -0.54,
-          "change_20d_pct": 13.16,
-          "as_of": "2026-12-30"
+          "change_5d_pct": -3.2,
+          "change_20d_pct": 13.66,
+          "as_of": "2026-12-31"
         },
         {
           "symbol": "ASML",
@@ -522,9 +522,9 @@
           "prev_close": 1366.25,
           "change": -11.958,
           "change_pct": -0.88,
-          "change_5d_pct": 0.32,
-          "change_20d_pct": 1.64,
-          "as_of": "2026-12-30"
+          "change_5d_pct": -0.79,
+          "change_20d_pct": 3.27,
+          "as_of": "2026-12-31"
         },
         {
           "symbol": "AMD",
@@ -538,9 +538,9 @@
           "prev_close": 471.06,
           "change": -4.687,
           "change_pct": -0.99,
-          "change_5d_pct": -1.95,
-          "change_20d_pct": 0.58,
-          "as_of": "2026-12-30"
+          "change_5d_pct": -4.36,
+          "change_20d_pct": 1.88,
+          "as_of": "2026-12-31"
         },
         {
           "symbol": "ARM",
@@ -554,9 +554,9 @@
           "prev_close": 175.41,
           "change": -3.85,
           "change_pct": -2.19,
-          "change_5d_pct": -8.32,
-          "change_20d_pct": -4.41,
-          "as_of": "2026-12-30"
+          "change_5d_pct": -8.55,
+          "change_20d_pct": -1.3,
+          "as_of": "2026-12-31"
         },
         {
           "symbol": "MU",
@@ -570,9 +570,9 @@
           "prev_close": 696.11,
           "change": -16.08,
           "change_pct": -2.31,
-          "change_5d_pct": -12.13,
-          "change_20d_pct": -7.05,
-          "as_of": "2026-12-30"
+          "change_5d_pct": -11.8,
+          "change_20d_pct": -5.49,
+          "as_of": "2026-12-31"
         },
         {
           "symbol": "MRVL",
@@ -586,9 +586,9 @@
           "prev_close": 157.3,
           "change": -1.76,
           "change_pct": -1.12,
-          "change_5d_pct": -3.71,
-          "change_20d_pct": 1.22,
-          "as_of": "2026-12-30"
+          "change_5d_pct": -5.49,
+          "change_20d_pct": 1.05,
+          "as_of": "2026-12-31"
         },
         {
           "symbol": "CBRS",
@@ -602,9 +602,9 @@
           "prev_close": 113.63,
           "change": -2.47,
           "change_pct": -2.17,
-          "change_5d_pct": -13.08,
-          "change_20d_pct": -4.8,
-          "as_of": "2026-12-30"
+          "change_5d_pct": -14.69,
+          "change_20d_pct": -9.1,
+          "as_of": "2026-12-31"
         }
       ],
       "optical": [
@@ -620,9 +620,9 @@
           "prev_close": 233.24,
           "change": -5.22,
           "change_pct": -2.24,
-          "change_5d_pct": 0.76,
-          "change_20d_pct": 16.51,
-          "as_of": "2026-12-30"
+          "change_5d_pct": -1.64,
+          "change_20d_pct": 14.65,
+          "as_of": "2026-12-31"
         },
         {
           "symbol": "GLW",
@@ -636,9 +636,9 @@
           "prev_close": 103.99,
           "change": -1.55,
           "change_pct": -1.49,
-          "change_5d_pct": -4.25,
-          "change_20d_pct": -13.31,
-          "as_of": "2026-12-30"
+          "change_5d_pct": -6.1,
+          "change_20d_pct": -11.48,
+          "as_of": "2026-12-31"
         },
         {
           "symbol": "COHR",
@@ -652,9 +652,9 @@
           "prev_close": 243.39,
           "change": -3.93,
           "change_pct": -1.61,
-          "change_5d_pct": -3.69,
-          "change_20d_pct": -9.93,
-          "as_of": "2026-12-30"
+          "change_5d_pct": -8.51,
+          "change_20d_pct": -8.13,
+          "as_of": "2026-12-31"
         },
         {
           "symbol": "CIEN",
@@ -668,9 +668,9 @@
           "prev_close": 260.5,
           "change": -6.1,
           "change_pct": -2.34,
-          "change_5d_pct": -6.46,
-          "change_20d_pct": -14.09,
-          "as_of": "2026-12-30"
+          "change_5d_pct": -7.28,
+          "change_20d_pct": -12.68,
+          "as_of": "2026-12-31"
         },
         {
           "symbol": "LITE",
@@ -684,9 +684,9 @@
           "prev_close": 618.62,
           "change": -13.185,
           "change_pct": -2.13,
-          "change_5d_pct": -4.33,
-          "change_20d_pct": 4.32,
-          "as_of": "2026-12-30"
+          "change_5d_pct": -5.99,
+          "change_20d_pct": 3.09,
+          "as_of": "2026-12-31"
         },
         {
           "symbol": "FN",
@@ -700,9 +700,9 @@
           "prev_close": 335.39,
           "change": -4.67,
           "change_pct": -1.39,
-          "change_5d_pct": -5.76,
-          "change_20d_pct": -8.64,
-          "as_of": "2026-12-30"
+          "change_5d_pct": -6.62,
+          "change_20d_pct": -5.92,
+          "as_of": "2026-12-31"
         },
         {
           "symbol": "ALAB",
@@ -714,11 +714,11 @@
           "currency": "USD",
           "price": 193.04,
           "prev_close": 194.21,
-          "change": -1.174,
+          "change": -1.175,
           "change_pct": -0.6,
-          "change_5d_pct": -7.35,
-          "change_20d_pct": -14.71,
-          "as_of": "2026-12-30"
+          "change_5d_pct": -8.93,
+          "change_20d_pct": -6.99,
+          "as_of": "2026-12-31"
         },
         {
           "symbol": "AAOI",
@@ -732,9 +732,9 @@
           "prev_close": 29.87,
           "change": -0.74,
           "change_pct": -2.48,
-          "change_5d_pct": -7.96,
-          "change_20d_pct": -33.49,
-          "as_of": "2026-12-30"
+          "change_5d_pct": -9.93,
+          "change_20d_pct": -32.26,
+          "as_of": "2026-12-31"
         }
       ],
       "ai_power": [
@@ -750,9 +750,9 @@
           "prev_close": 802.34,
           "change": -5.66,
           "change_pct": -0.71,
-          "change_5d_pct": -0.32,
-          "change_20d_pct": -0.75,
-          "as_of": "2026-12-30"
+          "change_5d_pct": -2.22,
+          "change_20d_pct": -2.76,
+          "as_of": "2026-12-31"
         },
         {
           "symbol": "CEG",
@@ -766,9 +766,9 @@
           "prev_close": 270.99,
           "change": -3.79,
           "change_pct": -1.4,
-          "change_5d_pct": -4.51,
-          "change_20d_pct": 5.43,
-          "as_of": "2026-12-30"
+          "change_5d_pct": -5.13,
+          "change_20d_pct": 2.32,
+          "as_of": "2026-12-31"
         },
         {
           "symbol": "VRT",
@@ -782,9 +782,9 @@
           "prev_close": 180.0,
           "change": -3.87,
           "change_pct": -2.15,
-          "change_5d_pct": -3.07,
-          "change_20d_pct": -13.09,
-          "as_of": "2026-12-30"
+          "change_5d_pct": -5.8,
+          "change_20d_pct": -13.22,
+          "as_of": "2026-12-31"
         },
         {
           "symbol": "VST",
@@ -798,9 +798,9 @@
           "prev_close": 142.23,
           "change": -3.55,
           "change_pct": -2.5,
-          "change_5d_pct": -6.44,
-          "change_20d_pct": 5.85,
-          "as_of": "2026-12-30"
+          "change_5d_pct": -6.25,
+          "change_20d_pct": 3.38,
+          "as_of": "2026-12-31"
         },
         {
           "symbol": "HUT",
@@ -814,9 +814,9 @@
           "prev_close": 53.8,
           "change": -1.913,
           "change_pct": -3.56,
-          "change_5d_pct": -9.06,
-          "change_20d_pct": -20.07,
-          "as_of": "2026-12-30"
+          "change_5d_pct": -11.53,
+          "change_20d_pct": -23.68,
+          "as_of": "2026-12-31"
         }
       ],
       "bigtech": [
@@ -828,13 +828,13 @@
           "unit": "",
           "decimals": 2,
           "currency": "USD",
-          "price": 339.98,
-          "prev_close": 343.4,
-          "change": -3.42,
-          "change_pct": -1.0,
-          "change_5d_pct": -0.46,
-          "change_20d_pct": -3.19,
-          "as_of": "2026-12-30"
+          "price": 337.33,
+          "prev_close": 339.98,
+          "change": -2.65,
+          "change_pct": -0.78,
+          "change_5d_pct": -1.49,
+          "change_20d_pct": -3.88,
+          "as_of": "2026-12-31"
         },
         {
           "symbol": "MSFT",
@@ -844,13 +844,13 @@
           "unit": "",
           "decimals": 2,
           "currency": "USD",
-          "price": 462.17,
-          "prev_close": 461.84,
-          "change": 0.33,
-          "change_pct": 0.07,
-          "change_5d_pct": 0.71,
-          "change_20d_pct": -2.8,
-          "as_of": "2026-12-30"
+          "price": 457.31,
+          "prev_close": 462.17,
+          "change": -4.86,
+          "change_pct": -1.05,
+          "change_5d_pct": -0.63,
+          "change_20d_pct": -4.04,
+          "as_of": "2026-12-31"
         },
         {
           "symbol": "GOOGL",
@@ -860,13 +860,13 @@
           "unit": "",
           "decimals": 2,
           "currency": "USD",
-          "price": 282.05,
-          "prev_close": 285.55,
-          "change": -3.5,
-          "change_pct": -1.23,
-          "change_5d_pct": -2.71,
-          "change_20d_pct": -5.98,
-          "as_of": "2026-12-30"
+          "price": 281.25,
+          "prev_close": 282.05,
+          "change": -0.8,
+          "change_pct": -0.28,
+          "change_5d_pct": -2.82,
+          "change_20d_pct": -3.56,
+          "as_of": "2026-12-31"
         },
         {
           "symbol": "AMZN",
@@ -876,13 +876,13 @@
           "unit": "",
           "decimals": 2,
           "currency": "USD",
-          "price": 271.84,
-          "prev_close": 273.99,
-          "change": -2.15,
-          "change_pct": -0.78,
-          "change_5d_pct": -0.36,
-          "change_20d_pct": 3.57,
-          "as_of": "2026-12-30"
+          "price": 270.02,
+          "prev_close": 271.84,
+          "change": -1.82,
+          "change_pct": -0.67,
+          "change_5d_pct": -1.18,
+          "change_20d_pct": 2.88,
+          "as_of": "2026-12-31"
         },
         {
           "symbol": "META",
@@ -892,13 +892,13 @@
           "unit": "",
           "decimals": 2,
           "currency": "USD",
-          "price": 705.19,
-          "prev_close": 722.07,
-          "change": -16.88,
-          "change_pct": -2.34,
-          "change_5d_pct": -3.67,
-          "change_20d_pct": 8.83,
-          "as_of": "2026-12-30"
+          "price": 703.13,
+          "prev_close": 705.19,
+          "change": -2.06,
+          "change_pct": -0.29,
+          "change_5d_pct": -3.71,
+          "change_20d_pct": 8.79,
+          "as_of": "2026-12-31"
         },
         {
           "symbol": "TSLA",
@@ -908,13 +908,13 @@
           "unit": "",
           "decimals": 2,
           "currency": "USD",
-          "price": 387.54,
-          "prev_close": 384.24,
-          "change": 3.3,
-          "change_pct": 0.86,
-          "change_5d_pct": -1.18,
-          "change_20d_pct": -8.7,
-          "as_of": "2026-12-30"
+          "price": 389.99,
+          "prev_close": 387.54,
+          "change": 2.45,
+          "change_pct": 0.63,
+          "change_5d_pct": -1.02,
+          "change_20d_pct": -8.15,
+          "as_of": "2026-12-31"
         },
         {
           "symbol": "SPCX",
@@ -924,13 +924,13 @@
           "unit": "",
           "decimals": 2,
           "currency": "USD",
-          "price": 151.0,
-          "prev_close": 154.5,
-          "change": -3.5,
-          "change_pct": -2.27,
-          "change_5d_pct": 0.43,
-          "change_20d_pct": 9.82,
-          "as_of": "2026-12-30"
+          "price": 152.34,
+          "prev_close": 151.0,
+          "change": 1.34,
+          "change_pct": 0.89,
+          "change_5d_pct": -1.66,
+          "change_20d_pct": 8.92,
+          "as_of": "2026-12-31"
         },
         {
           "symbol": "ANT",
@@ -940,13 +940,13 @@
           "unit": "",
           "decimals": 2,
           "currency": "USD",
-          "price": 153.37,
-          "prev_close": 150.34,
-          "change": 3.03,
-          "change_pct": 2.02,
-          "change_5d_pct": 11.26,
-          "change_20d_pct": 38.47,
-          "as_of": "2026-12-30"
+          "price": 144.7,
+          "prev_close": 153.37,
+          "change": -8.67,
+          "change_pct": -5.65,
+          "change_5d_pct": -5.37,
+          "change_20d_pct": 29.45,
+          "as_of": "2026-12-31"
         },
         {
           "symbol": "ORCL",
@@ -956,13 +956,13 @@
           "unit": "",
           "decimals": 2,
           "currency": "USD",
-          "price": 113.42,
-          "prev_close": 115.26,
-          "change": -1.84,
-          "change_pct": -1.6,
-          "change_5d_pct": -3.93,
-          "change_20d_pct": 3.84,
-          "as_of": "2026-12-30"
+          "price": 111.04,
+          "prev_close": 113.42,
+          "change": -2.38,
+          "change_pct": -2.1,
+          "change_5d_pct": -5.75,
+          "change_20d_pct": 3.59,
+          "as_of": "2026-12-31"
         },
         {
           "symbol": "NFLX",
@@ -972,13 +972,13 @@
           "unit": "",
           "decimals": 2,
           "currency": "USD",
-          "price": 62.28,
-          "prev_close": 63.03,
-          "change": -0.75,
-          "change_pct": -1.19,
-          "change_5d_pct": -1.46,
-          "change_20d_pct": 2.06,
-          "as_of": "2026-12-30"
+          "price": 62.34,
+          "prev_close": 62.28,
+          "change": 0.06,
+          "change_pct": 0.1,
+          "change_5d_pct": -3.72,
+          "change_20d_pct": 3.55,
+          "as_of": "2026-12-31"
         },
         {
           "symbol": "PLTR",
@@ -988,13 +988,13 @@
           "unit": "",
           "decimals": 2,
           "currency": "USD",
-          "price": 212.92,
-          "prev_close": 208.53,
-          "change": 4.39,
-          "change_pct": 2.11,
-          "change_5d_pct": 3.48,
-          "change_20d_pct": 17.93,
-          "as_of": "2026-12-30"
+          "price": 210.54,
+          "prev_close": 212.92,
+          "change": -2.38,
+          "change_pct": -1.12,
+          "change_5d_pct": 1.3,
+          "change_20d_pct": 14.52,
+          "as_of": "2026-12-31"
         },
         {
           "symbol": "CRM",
@@ -1004,13 +1004,13 @@
           "unit": "",
           "decimals": 2,
           "currency": "USD",
-          "price": 152.95,
-          "prev_close": 156.29,
-          "change": -3.34,
-          "change_pct": -2.14,
-          "change_5d_pct": -1.12,
-          "change_20d_pct": -21.36,
-          "as_of": "2026-12-30"
+          "price": 152.53,
+          "prev_close": 152.95,
+          "change": -0.42,
+          "change_pct": -0.27,
+          "change_5d_pct": -0.83,
+          "change_20d_pct": -20.71,
+          "as_of": "2026-12-31"
         }
       ],
       "weekly_trend": [
@@ -1022,13 +1022,13 @@
           "unit": "",
           "decimals": 2,
           "currency": "USD",
-          "price": 124.3,
-          "prev_close": 120.64,
-          "change": 3.66,
-          "change_pct": 3.03,
-          "change_5d_pct": 6.29,
-          "change_20d_pct": 22.69,
-          "as_of": "2026-12-30"
+          "price": 122.77,
+          "prev_close": 124.3,
+          "change": -1.53,
+          "change_pct": -1.23,
+          "change_5d_pct": 3.86,
+          "change_20d_pct": 20.1,
+          "as_of": "2026-12-31"
         },
         {
           "symbol": "PANW",
@@ -1038,13 +1038,13 @@
           "unit": "",
           "decimals": 2,
           "currency": "USD",
-          "price": 522.92,
-          "prev_close": 507.71,
-          "change": 15.21,
-          "change_pct": 3.0,
-          "change_5d_pct": 6.09,
-          "change_20d_pct": 31.53,
-          "as_of": "2026-12-30"
+          "price": 514.17,
+          "prev_close": 522.92,
+          "change": -8.75,
+          "change_pct": -1.67,
+          "change_5d_pct": 3.54,
+          "change_20d_pct": 27.09,
+          "as_of": "2026-12-31"
         },
         {
           "symbol": "CRWD",
@@ -1054,13 +1054,13 @@
           "unit": "",
           "decimals": 2,
           "currency": "USD",
-          "price": 272.1,
-          "prev_close": 263.13,
-          "change": 8.97,
-          "change_pct": 3.41,
-          "change_5d_pct": 7.35,
-          "change_20d_pct": 16.8,
-          "as_of": "2026-12-30"
+          "price": 269.57,
+          "prev_close": 272.1,
+          "change": -2.53,
+          "change_pct": -0.93,
+          "change_5d_pct": 4.86,
+          "change_20d_pct": 12.67,
+          "as_of": "2026-12-31"
         },
         {
           "symbol": "FTNT",
@@ -1070,13 +1070,13 @@
           "unit": "",
           "decimals": 2,
           "currency": "USD",
-          "price": 214.82,
-          "prev_close": 208.01,
-          "change": 6.81,
-          "change_pct": 3.27,
-          "change_5d_pct": 9.2,
-          "change_20d_pct": 47.64,
-          "as_of": "2026-12-30"
+          "price": 213.67,
+          "prev_close": 214.82,
+          "change": -1.15,
+          "change_pct": -0.54,
+          "change_5d_pct": 7.15,
+          "change_20d_pct": 44.53,
+          "as_of": "2026-12-31"
         },
         {
           "symbol": "ZS",
@@ -1086,13 +1086,13 @@
           "unit": "",
           "decimals": 2,
           "currency": "USD",
-          "price": 304.39,
-          "prev_close": 293.71,
-          "change": 10.68,
-          "change_pct": 3.64,
-          "change_5d_pct": 7.66,
-          "change_20d_pct": 18.03,
-          "as_of": "2026-12-30"
+          "price": 301.12,
+          "prev_close": 304.39,
+          "change": -3.27,
+          "change_pct": -1.07,
+          "change_5d_pct": 4.83,
+          "change_20d_pct": 13.66,
+          "as_of": "2026-12-31"
         },
         {
           "symbol": "IONQ",
@@ -1102,13 +1102,13 @@
           "unit": "",
           "decimals": 2,
           "currency": "USD",
-          "price": 33.92,
-          "prev_close": 32.05,
-          "change": 1.87,
-          "change_pct": 5.83,
-          "change_5d_pct": 3.73,
-          "change_20d_pct": 21.62,
-          "as_of": "2026-12-30"
+          "price": 32.49,
+          "prev_close": 33.92,
+          "change": -1.43,
+          "change_pct": -4.22,
+          "change_5d_pct": 4.1,
+          "change_20d_pct": 12.85,
+          "as_of": "2026-12-31"
         },
         {
           "symbol": "RGTI",
@@ -1118,13 +1118,13 @@
           "unit": "",
           "decimals": 2,
           "currency": "USD",
-          "price": 10.47,
-          "prev_close": 10.56,
-          "change": -0.09,
-          "change_pct": -0.85,
-          "change_5d_pct": -8.08,
-          "change_20d_pct": 5.54,
-          "as_of": "2026-12-30"
+          "price": 9.9,
+          "prev_close": 10.47,
+          "change": -0.57,
+          "change_pct": -5.44,
+          "change_5d_pct": -7.13,
+          "change_20d_pct": -4.44,
+          "as_of": "2026-12-31"
         },
         {
           "symbol": "QBTS",
@@ -1134,13 +1134,13 @@
           "unit": "",
           "decimals": 2,
           "currency": "USD",
-          "price": 8.81,
-          "prev_close": 8.99,
-          "change": -0.18,
-          "change_pct": -2.0,
-          "change_5d_pct": -6.08,
-          "change_20d_pct": 0.11,
-          "as_of": "2026-12-30"
+          "price": 8.45,
+          "prev_close": 8.81,
+          "change": -0.36,
+          "change_pct": -4.09,
+          "change_5d_pct": -5.74,
+          "change_20d_pct": -9.91,
+          "as_of": "2026-12-31"
         },
         {
           "symbol": "LAES",
@@ -1150,13 +1150,13 @@
           "unit": "",
           "decimals": 2,
           "currency": "USD",
-          "price": 1.93,
-          "prev_close": 2.07,
-          "change": -0.14,
-          "change_pct": -6.76,
-          "change_5d_pct": -26.34,
-          "change_20d_pct": -13.06,
-          "as_of": "2026-12-30"
+          "price": 2.0,
+          "prev_close": 1.93,
+          "change": 0.07,
+          "change_pct": 3.63,
+          "change_5d_pct": -17.7,
+          "change_20d_pct": -33.55,
+          "as_of": "2026-12-31"
         }
       ],
       "us_sectors": [
@@ -1168,13 +1168,13 @@
           "unit": "",
           "decimals": 2,
           "currency": "USD",
-          "price": 165.25,
-          "prev_close": 166.3,
-          "change": -1.05,
-          "change_pct": -0.63,
-          "change_5d_pct": 0.31,
-          "change_20d_pct": -0.18,
-          "as_of": "2026-12-30"
+          "price": 162.99,
+          "prev_close": 165.25,
+          "change": -2.26,
+          "change_pct": -1.37,
+          "change_5d_pct": -2.29,
+          "change_20d_pct": -0.66,
+          "as_of": "2026-12-31"
         },
         {
           "symbol": "XLC",
@@ -1184,13 +1184,13 @@
           "unit": "",
           "decimals": 2,
           "currency": "USD",
-          "price": 114.5,
-          "prev_close": 116.02,
-          "change": -1.52,
-          "change_pct": -1.31,
-          "change_5d_pct": -1.49,
-          "change_20d_pct": 3.26,
-          "as_of": "2026-12-30"
+          "price": 113.92,
+          "prev_close": 114.5,
+          "change": -0.58,
+          "change_pct": -0.51,
+          "change_5d_pct": -2.32,
+          "change_20d_pct": 3.03,
+          "as_of": "2026-12-31"
         },
         {
           "symbol": "XLF",
@@ -1200,13 +1200,13 @@
           "unit": "",
           "decimals": 2,
           "currency": "USD",
-          "price": 55.43,
-          "prev_close": 55.97,
-          "change": -0.54,
+          "price": 54.9,
+          "prev_close": 55.43,
+          "change": -0.53,
           "change_pct": -0.96,
-          "change_5d_pct": 0.33,
-          "change_20d_pct": -2.48,
-          "as_of": "2026-12-30"
+          "change_5d_pct": -1.12,
+          "change_20d_pct": -4.04,
+          "as_of": "2026-12-31"
         },
         {
           "symbol": "XLV",
@@ -1216,13 +1216,13 @@
           "unit": "",
           "decimals": 2,
           "currency": "USD",
-          "price": 180.7,
-          "prev_close": 181.71,
-          "change": -1.01,
-          "change_pct": -0.56,
-          "change_5d_pct": 1.21,
-          "change_20d_pct": -0.05,
-          "as_of": "2026-12-30"
+          "price": 179.66,
+          "prev_close": 180.7,
+          "change": -1.04,
+          "change_pct": -0.58,
+          "change_5d_pct": -0.06,
+          "change_20d_pct": -2.27,
+          "as_of": "2026-12-31"
         },
         {
           "symbol": "XLE",
@@ -1232,13 +1232,13 @@
           "unit": "",
           "decimals": 2,
           "currency": "USD",
-          "price": 62.67,
-          "prev_close": 63.11,
-          "change": -0.44,
-          "change_pct": -0.7,
-          "change_5d_pct": 1.99,
-          "change_20d_pct": -0.67,
-          "as_of": "2026-12-30"
+          "price": 62.74,
+          "prev_close": 62.67,
+          "change": 0.07,
+          "change_pct": 0.11,
+          "change_5d_pct": 1.95,
+          "change_20d_pct": -1.41,
+          "as_of": "2026-12-31"
         },
         {
           "symbol": "XLI",
@@ -1248,13 +1248,13 @@
           "unit": "",
           "decimals": 2,
           "currency": "USD",
-          "price": 167.89,
-          "prev_close": 169.13,
-          "change": -1.24,
-          "change_pct": -0.73,
-          "change_5d_pct": 0.87,
-          "change_20d_pct": -1.25,
-          "as_of": "2026-12-30"
+          "price": 165.39,
+          "prev_close": 167.89,
+          "change": -2.5,
+          "change_pct": -1.49,
+          "change_5d_pct": -1.89,
+          "change_20d_pct": -3.21,
+          "as_of": "2026-12-31"
         },
         {
           "symbol": "XLY",
@@ -1264,13 +1264,13 @@
           "unit": "",
           "decimals": 2,
           "currency": "USD",
-          "price": 117.68,
-          "prev_close": 118.42,
-          "change": -0.74,
-          "change_pct": -0.62,
-          "change_5d_pct": -0.34,
-          "change_20d_pct": -3.07,
-          "as_of": "2026-12-30"
+          "price": 116.83,
+          "prev_close": 117.68,
+          "change": -0.85,
+          "change_pct": -0.72,
+          "change_5d_pct": -1.32,
+          "change_20d_pct": -3.73,
+          "as_of": "2026-12-31"
         },
         {
           "symbol": "XLP",
@@ -1280,13 +1280,13 @@
           "unit": "",
           "decimals": 2,
           "currency": "USD",
-          "price": 88.1,
-          "prev_close": 89.24,
-          "change": -1.14,
-          "change_pct": -1.28,
-          "change_5d_pct": 0.16,
-          "change_20d_pct": -2.67,
-          "as_of": "2026-12-30"
+          "price": 87.88,
+          "prev_close": 88.1,
+          "change": -0.22,
+          "change_pct": -0.25,
+          "change_5d_pct": -0.55,
+          "change_20d_pct": -4.13,
+          "as_of": "2026-12-31"
         },
         {
           "symbol": "XLU",
@@ -1296,13 +1296,13 @@
           "unit": "",
           "decimals": 2,
           "currency": "USD",
-          "price": 43.0,
-          "prev_close": 43.59,
-          "change": -0.59,
-          "change_pct": -1.35,
-          "change_5d_pct": -0.21,
-          "change_20d_pct": -2.03,
-          "as_of": "2026-12-30"
+          "price": 42.62,
+          "prev_close": 43.0,
+          "change": -0.38,
+          "change_pct": -0.88,
+          "change_5d_pct": -1.68,
+          "change_20d_pct": -4.22,
+          "as_of": "2026-12-31"
         },
         {
           "symbol": "XLB",
@@ -1312,13 +1312,13 @@
           "unit": "",
           "decimals": 2,
           "currency": "USD",
-          "price": 49.13,
-          "prev_close": 49.98,
-          "change": -0.85,
-          "change_pct": -1.7,
-          "change_5d_pct": 0.49,
-          "change_20d_pct": -4.97,
-          "as_of": "2026-12-30"
+          "price": 48.92,
+          "prev_close": 49.13,
+          "change": -0.21,
+          "change_pct": -0.43,
+          "change_5d_pct": -0.79,
+          "change_20d_pct": -5.12,
+          "as_of": "2026-12-31"
         },
         {
           "symbol": "XLRE",
@@ -1328,13 +1328,13 @@
           "unit": "",
           "decimals": 2,
           "currency": "USD",
-          "price": 44.29,
-          "prev_close": 44.87,
-          "change": -0.58,
-          "change_pct": -1.29,
-          "change_5d_pct": 0.11,
-          "change_20d_pct": 1.68,
-          "as_of": "2026-12-30"
+          "price": 43.7,
+          "prev_close": 44.29,
+          "change": -0.59,
+          "change_pct": -1.33,
+          "change_5d_pct": -2.11,
+          "change_20d_pct": -0.21,
+          "as_of": "2026-12-31"
         },
         {
           "symbol": "ITA",
@@ -1344,13 +1344,13 @@
           "unit": "",
           "decimals": 2,
           "currency": "USD",
-          "price": 74.83,
-          "prev_close": 75.04,
-          "change": -0.21,
-          "change_pct": -0.28,
-          "change_5d_pct": 0.67,
-          "change_20d_pct": 3.74,
-          "as_of": "2026-12-30"
+          "price": 73.43,
+          "prev_close": 74.83,
+          "change": -1.4,
+          "change_pct": -1.87,
+          "change_5d_pct": -2.5,
+          "change_20d_pct": 0.99,
+          "as_of": "2026-12-31"
         },
         {
           "symbol": "XBI",
@@ -1360,13 +1360,13 @@
           "unit": "",
           "decimals": 2,
           "currency": "USD",
-          "price": 152.63,
-          "prev_close": 154.72,
-          "change": -2.09,
-          "change_pct": -1.35,
-          "change_5d_pct": -1.85,
-          "change_20d_pct": -4.82,
-          "as_of": "2026-12-30"
+          "price": 152.01,
+          "prev_close": 152.63,
+          "change": -0.62,
+          "change_pct": -0.41,
+          "change_5d_pct": -3.26,
+          "change_20d_pct": -7.47,
+          "as_of": "2026-12-31"
         },
         {
           "symbol": "CIBR",
@@ -1376,13 +1376,13 @@
           "unit": "",
           "decimals": 2,
           "currency": "USD",
-          "price": 124.3,
-          "prev_close": 120.64,
-          "change": 3.66,
-          "change_pct": 3.03,
-          "change_5d_pct": 6.29,
-          "change_20d_pct": 22.69,
-          "as_of": "2026-12-30"
+          "price": 122.77,
+          "prev_close": 124.3,
+          "change": -1.53,
+          "change_pct": -1.23,
+          "change_5d_pct": 3.86,
+          "change_20d_pct": 20.1,
+          "as_of": "2026-12-31"
         }
       ],
       "kr_sectors": [
@@ -1652,70 +1652,70 @@
         "decimals": 2
       },
       {
-        "symbol": "FCEL",
-        "name": "Fuelcell Energy Inc",
-        "price": 5.72,
-        "change_pct": -6.08,
+        "symbol": "MRNA",
+        "name": "Moderna Inc",
+        "price": 255.01,
+        "change_pct": -1.87,
         "mentions": null,
         "source_tag": "ST",
         "currency": "USD",
         "decimals": 2
       },
       {
-        "symbol": "ANGX",
-        "name": "Angel Studios, Inc.",
-        "price": 5.26,
-        "change_pct": -2.95,
+        "symbol": "BA",
+        "name": "Boeing Co",
+        "price": 158.98,
+        "change_pct": -1.0,
         "mentions": null,
         "source_tag": "ST",
         "currency": "USD",
         "decimals": 2
       },
       {
-        "symbol": "USO",
-        "name": "United States Oil Fu",
-        "price": 130.31,
-        "change_pct": -2.12,
+        "symbol": "SMMT",
+        "name": "Summit Therapeutics ",
+        "price": 21.43,
+        "change_pct": 0.85,
         "mentions": null,
         "source_tag": "ST",
         "currency": "USD",
         "decimals": 2
       },
       {
-        "symbol": "ALM",
-        "name": "Almonty Industries I",
-        "price": 9.49,
-        "change_pct": -0.94,
+        "symbol": "CVNA",
+        "name": "Carvana Co.",
+        "price": 77.39,
+        "change_pct": -0.81,
         "mentions": null,
         "source_tag": "ST",
         "currency": "USD",
         "decimals": 2
       },
       {
-        "symbol": "OMER",
-        "name": "Omeros Corp",
-        "price": 15.52,
-        "change_pct": -0.89,
+        "symbol": "GILD",
+        "name": "Gilead Sciences, Inc",
+        "price": 163.84,
+        "change_pct": -0.46,
         "mentions": null,
         "source_tag": "ST",
         "currency": "USD",
         "decimals": 2
       },
       {
-        "symbol": "WEN",
-        "name": "Wendy's Co",
-        "price": 9.9,
-        "change_pct": 0.81,
+        "symbol": "MRK",
+        "name": "Merck & Co Inc",
+        "price": 137.39,
+        "change_pct": 0.14,
         "mentions": null,
         "source_tag": "ST",
         "currency": "USD",
         "decimals": 2
       },
       {
-        "symbol": "HUBS",
-        "name": "HubSpot Inc",
-        "price": 158.84,
-        "change_pct": -0.3,
+        "symbol": "XLE",
+        "name": "Energy Select Sector",
+        "price": 62.74,
+        "change_pct": 0.11,
         "mentions": null,
         "source_tag": "ST",
         "currency": "USD",
@@ -1727,36 +1727,36 @@
         "1d": {
           "leaders": [
             {
-              "symbol": "CIBR",
-              "name": "사이버보안",
-              "pct": 3.03
+              "symbol": "XLE",
+              "name": "에너지",
+              "pct": 0.11
             },
             {
-              "symbol": "ITA",
-              "name": "방산·우주",
-              "pct": -0.28
-            },
-            {
-              "symbol": "XLV",
-              "name": "헬스케어",
-              "pct": -0.56
-            }
-          ],
-          "laggards": [
-            {
-              "symbol": "XLB",
-              "name": "소재",
-              "pct": -1.7
-            },
-            {
-              "symbol": "XLU",
-              "name": "유틸리티",
-              "pct": -1.35
+              "symbol": "XLP",
+              "name": "필수소비재",
+              "pct": -0.25
             },
             {
               "symbol": "XBI",
               "name": "바이오",
-              "pct": -1.35
+              "pct": -0.41
+            }
+          ],
+          "laggards": [
+            {
+              "symbol": "ITA",
+              "name": "방산·우주",
+              "pct": -1.87
+            },
+            {
+              "symbol": "XLI",
+              "name": "산업재",
+              "pct": -1.49
+            },
+            {
+              "symbol": "XLK",
+              "name": "기술·IT",
+              "pct": -1.37
             }
           ]
         },
@@ -1765,34 +1765,34 @@
             {
               "symbol": "CIBR",
               "name": "사이버보안",
-              "pct": 6.29
+              "pct": 3.86
             },
             {
               "symbol": "XLE",
               "name": "에너지",
-              "pct": 1.99
+              "pct": 1.95
             },
             {
               "symbol": "XLV",
               "name": "헬스케어",
-              "pct": 1.21
+              "pct": -0.06
             }
           ],
           "laggards": [
             {
               "symbol": "XBI",
               "name": "바이오",
-              "pct": -1.85
+              "pct": -3.26
+            },
+            {
+              "symbol": "ITA",
+              "name": "방산·우주",
+              "pct": -2.5
             },
             {
               "symbol": "XLC",
               "name": "커뮤니케이션",
-              "pct": -1.49
-            },
-            {
-              "symbol": "XLY",
-              "name": "임의소비재",
-              "pct": -0.34
+              "pct": -2.32
             }
           ]
         },
@@ -1801,34 +1801,34 @@
             {
               "symbol": "CIBR",
               "name": "사이버보안",
-              "pct": 22.69
-            },
-            {
-              "symbol": "ITA",
-              "name": "방산·우주",
-              "pct": 3.74
+              "pct": 20.1
             },
             {
               "symbol": "XLC",
               "name": "커뮤니케이션",
-              "pct": 3.26
+              "pct": 3.03
+            },
+            {
+              "symbol": "ITA",
+              "name": "방산·우주",
+              "pct": 0.99
             }
           ],
           "laggards": [
             {
-              "symbol": "XLB",
-              "name": "소재",
-              "pct": -4.97
-            },
-            {
               "symbol": "XBI",
               "name": "바이오",
-              "pct": -4.82
+              "pct": -7.47
             },
             {
-              "symbol": "XLY",
-              "name": "임의소비재",
-              "pct": -3.07
+              "symbol": "XLB",
+              "name": "소재",
+              "pct": -5.12
+            },
+            {
+              "symbol": "XLU",
+              "name": "유틸리티",
+              "pct": -4.22
             }
           ]
         }
@@ -1947,216 +1947,15 @@
   },
   "briefings": {
     "kr_afternoon": {
-      "date_et": "2026-12-31",
+      "date_et": "2027-01-01",
       "slot_key": "kr_afternoon",
       "slot_label": "한국장 14시 심화",
-      "headline": "연말 휴장 속 **삼성전자**·**SK하이닉스** 약세 마감, 미국 **AI 보안** 독주와 **구글 검색광고** 재점검",
+      "headline": "신정 휴장 속 **KOSPI**·**KOSDAQ** 연말 차별화, 미 **US 10Y** 5.200% 부담과 **반도체**·**광통신** 동반 조정 점검",
       "executive_summary": [
-        "31일 한국장 휴장으로 12월 30일 종가 기준 **KOSPI** 5,177.80pt(-0.91%), **KOSDAQ** 779.11pt(+2.74%) 엇갈린 흐름, **US 10Y** 5.152%(+1.90%)·**VIX** 17.92(+6.60%) 동반 상승",
-        "**삼성전자** 176,100원(-2.38%)으로 18만원선 하회, **SK하이닉스** 1,124,000원(-2.68%) 조정, **삼성바이오로직스**(+8.53%) 강세로 바이오·2차전지 순환매 부각",
-        "미국 **SOX**(-1.52%) 약세 속 **루멘텀(LITE)**(+0.31%)·**어플라이드 옵토(AAOI)**(+0.79%)·**마벨 테크놀로지(MRVL)**(+0.50%)는 5일 하락분 만회 시도, **AI 보안(CIBR)**(+3.03%, 5D +6.29%) 독주",
-        "**알상무** 방송에서 **알파벳(GOOGL)** 검색광고 둔화와 AI 요약 클릭 감소 진단, **머니코믹스** 방송에서 **구리 15% 관세** 이슈 언급"
-      ],
-      "broadcast_highlights": [
-        {
-          "channel": "위폴",
-          "comment": "이번 수집 주기 신규 방송 없음, 시황 코멘트 직접 언급 없음"
-        },
-        {
-          "channel": "알상무",
-          "comment": "**알파벳(GOOGL)** 검색광고 성장률 둔화(1Q 19%에서 3Q 12%)와 AI 요약 노출 시 클릭 40% 이상 감소 연구 언급, 클라우드 매출이 일부 상쇄 중이나 AI 검색 독점력 약화 여부와 **앤트로픽(ANT)** 밸류에이션 과열 우려 지적"
-        },
-        {
-          "channel": "머니코믹스",
-          "comment": "31일 한국장 휴장 안내, 1월 1일 **구리 15% 관세** 부과 발표 언급과 구리 17% 급등 코멘트, **삼성전자**·**SK하이닉스** 연말 배당 및 다음 주 CES 라스베가스 출장 일정 공유"
-        }
-      ],
-      "sector_radar": {
-        "indices": "12월 30일 종가 기준 **KOSPI** 5,177.80pt(-0.91%, 5D +0.08%, 20D -2.02%), **KOSDAQ** 779.11pt(+2.74%, 5D +4.68%, 20D +6.48%) 혼조, **S&P 500** 7,331.44pt(-0.84%), **NASDAQ** 24,729.82pt(-0.83%), **DOW** 49,962.51pt(-0.97%) 일제 하락, 31일 기준 **VIX** 17.92(+6.60%, 5D +14.29%), **US 10Y** 5.152%(+0.096%p, 5D +2.47%), **DXY** 107.17(+0.16%), **USD/KRW** 1,329.1원(-0.40%)",
-        "semiconductors": "**SOX** 9,491.35pt(-1.52%, 5D -1.77%, 20D -3.96%) 하락, 반면 **SOXX** 137.82달러(+0.26%, 5D -1.98%), **SOXL** 35.42달러(+0.65%, 5D -7.16%) 소폭 반등, 개별주 기준 **엔비디아(NVDA)** 136.67달러(+0.53%, 20D -12.77%), **TSMC(TSM)** 341.38달러(+0.10%), **브로드컴(AVGO)** 393.69달러(+0.33%, 20D +15.16%), **ASML(ASML)** 1,367.67달러(+0.05%), **AMD(AMD)** 473.05달러(+0.44%), **마이크론(MU)** 698.22달러(+0.38%, 5D -9.78%), **마벨 테크놀로지(MRVL)** 157.96달러(+0.50%, 5D -2.21%), **세레브라스(CBRS)** 114.18달러(+0.76%, 5D -10.72%), 이번 신규 방송에서 반도체 업황 직접 언급 없음",
-        "optical": "**루멘텀(LITE)** 620.41달러(+0.31%, 5D -1.97%, 20D +6.90%), **코히런트(COHR)** 244.52달러(+0.50%, 5D -1.65%, 20D -8.03%), **어플라이드 옵토(AAOI)** 30.10달러(+0.79%, 5D -4.90%, 20D -31.28%), **패브리넷(FN)** 335.39달러(+0.42%, 5D -4.43%), **시에나(CIEN)** 261.11달러(+0.24%, 5D -3.99%), **코닝(GLW)** 104.44달러(+0.57%, 20D -11.62%), **아스테라 랩스(ALAB)** 195.03달러(+0.35%, 5D -6.40%) 소폭 반등, **아리스타 네트웍스(ANET)** 233.24달러(-0.29%, 5D +3.07%, 20D +19.18%) 숨고르기, **허트 8(HUT)** 53.35달러(-0.82%, 20D -17.82%) 약세, 이번 신규 방송에서 광통신 섹터 직접 언급 없음",
-        "kr_semi": "31일 휴장으로 12월 30일 종가 기준 **삼성전자** 176,100원(-4,300원, -2.38%, 5D -1.57%, 20D -8.85%) 18만원선 이탈, **SK하이닉스** 1,124,000원(-31,000원, -2.68%, 5D -4.91%, 20D -10.79%) 낙폭 확대, **한미반도체** 162,000원(-0.55%, 5D -3.63%), 전력 인프라 **산일전기** 141,300원(-0.56%, 5D +2.17%, 20D +9.79%), **HD현대일렉트릭** 575,000원(-0.86%, 20D +19.79%) 강보합 조정, 머니코믹스 방송에서 **삼성전자**·**SK하이닉스** 배당 외 수급·업황 직접 언급 없음",
-        "market_rotation": "최근 5일 기준 미국은 **CIBR**(+6.29%, 20D +22.69%), **XLE**(+1.99%), **XLV**(+1.21%) 주도, **포티넷(FTNT)**(+3.27%, 20D +47.64%)·**팔로알토(PANW)**(+3.00%)·**크라우드스트라이크(CRWD)**(+3.41%)·**지스케일러(ZS)**(+3.64%)·**아이온큐(IONQ)**(+5.83%) 등 **AI 보안·양자** 테마 강세, 반면 **XBI**(-1.85%)·**XLC**(-1.49%)·**XLY**(-0.34%) 및 **실SQ(LAES)**(-26.34%) 부진, 한국은 **KODEX 2차전지**(+8.84%, 1D +4.08%), **KODEX 바이오**(+6.61%, 1D +3.80%), **KODEX 미디어·엔터**(+5.14%, 1D +2.34%) 주도, **KODEX 반도체**(-2.28%), **TIGER IT**(-1.26%) 상대 부진"
-      },
-      "checkpoints": [
-        "**US 10Y** 5.152%와 **VIX** 17.92 급등세의 새해 첫 거래일 미국장 기술주·반도체 밸류에이션 압박 여부 점검",
-        "**구리 15% 관세** 이슈(방송 언급)의 실제 발효 여부 및 전력설비(**산일전기**, **HD현대일렉트릭**)·인플레이션 기대 심리 영향 확인",
-        "한국장 개장 후 **삼성전자** 18만원선 재회복 및 **SK하이닉스** 110만원대 지지력, 바이오·2차전지 순환매 지속성 확인",
-        "**루멘텀(LITE)**·**어플라이드 옵토(AAOI)**·**마벨 테크놀로지(MRVL)**·**SOXX**·**허트 8(HUT)**·**세레브라스(CBRS)**의 5일 조정 후 반등 안착 여부 및 **CES** 관련 모멘텀 추적",
-        "**AI 보안(CIBR)** 급등세의 차익실현 여부와 **알파벳(GOOGL)** 등 빅테크 검색광고·AI 수익화 우려 확산 점검"
-      ],
-      "video_summaries": [
-        {
-          "video_id": "QAU1-Y65rmQ",
-          "channel_key": "rsangmoo",
-          "channel_name": "알상무",
-          "title": "인공지능과 검색광고. 구글은 어디로? - 막수다방",
-          "url": "https://www.youtube.com/watch?v=QAU1-Y65rmQ",
-          "published_at": "2026-12-31T08:00:00Z",
-          "takeaways": [
-            "**알파벳(GOOGL)** 3분기 검색광고 성장률 1Q 19%, 2Q 17%에서 3Q 12%로 둔화, 검색량 증가에 따른 비용 부담과 AI 잠식 우려로 실적 발표 익일 12~13% 급락 언급",
-            "미국 구글 검색 100회 중 68회(2024년 60회) 무클릭 종료, AI 요약 노출 시 클릭 40% 이상 감소 연구 및 언론사 직접 유입 감소 폭 연간 40% 이상 확대 인용",
-            "클라우드 등 AI 매출 증가가 검색광고 둔화를 일부 상쇄 중이나 **아마존(AMZN)**·**알파벳(GOOGL)** 등 인프라 보유 기업의 AI 광고 시장 독점 유지 여부가 핵심, **앤트로픽(ANT)** 기업가치 과열 우려 및 AI 진영의 광고 수익화 압박 제기"
-          ],
-          "mentioned_tickers": [
-            "알파벳(GOOGL)",
-            "아마존(AMZN)",
-            "앤트로픽(ANT)"
-          ],
-          "sector_relevance": "AI 요약 확산에 따른 빅테크 검색광고 모델 재편과 AI 인프라·클라우드 매출 상쇄 구조 점검(반도체·광통신 직접 언급 없음)"
-        },
-        {
-          "video_id": "HASUpqox4kk",
-          "channel_key": "moneycomics",
-          "channel_name": "머니코믹스",
-          "title": "🔴 LIVE [슈카의 시황방송] 12월31일",
-          "url": "https://www.youtube.com/watch?v=HASUpqox4kk",
-          "published_at": "2026-12-31T05:09:20Z",
-          "takeaways": [
-            "12월 31일 한국 증시 휴장에 따른 연말 결산 및 시청자 경품 이벤트 중심 라이브 진행",
-            "트럼프 대통령의 1월 1일 **구리 15% 관세** 부과 발표를 당일 최대 거시 이슈로 언급, 구리 가격 17% 상승 코멘트",
-            "**삼성전자** 배당 기대와 **SK하이닉스** 최근 배당금 지급 간략 언급, 다음 주 라스베가스 **CES** 현장 출장 및 방송 개편 일정 안내"
-          ],
-          "mentioned_tickers": [
-            "삼성전자",
-            "SK하이닉스"
-          ],
-          "sector_relevance": "구리 관세발 원자재·인플레이션 변수 및 차주 CES 일정 확인(반도체·광통신 업황 상세 분석 없음)"
-        }
-      ],
-      "generated_at_utc": "2026-12-31T13:49:05Z",
-      "model_used": "agy-scheduled"
-    },
-    "morning": {
-      "date_et": "2026-12-31",
-      "slot_key": "morning",
-      "slot_label": "아침 브리핑",
-      "headline": "미·한 대형 지수 조정 속 **사이버보안**·**코스닥** 독주, **구리 15% 관세**·**AI 검색광고** 재편 부각",
-      "executive_summary": [
-        "**KOSPI** 5,177.80(-0.91%) 및 **S&P 500** 7,331.44(-0.84%), **NASDAQ** 24,729.82(-0.83%) 동반 약세, 반면 **KOSDAQ** 779.11(+2.74%) 강세",
-        "**미국채 10년물** 5.152%(+0.096%p) 및 **VIX** 17.92(+6.60%) 상승으로 매크로 경계감 확대, **USD/KRW** 1,329.1원(-0.40%)",
-        "**SOX**(-1.52%) 하락 속 **SOXX**(+0.26%)·**엔비디아(NVDA)**(+0.53%)·**루멘텀(LITE)**(+0.31%) 소폭 반등, 5일·20일 조정 압력 지속",
-        "**삼성전자** 176,100원(-2.38%)으로 18만원선 하회, **SK하이닉스** 1,124,000원(-2.68%) 조정, **삼성바이오로직스**(+8.53%) 급등",
-        "**사이버보안 ETF(CIBR)**(+3.03%, 5일 +6.29%) 독주 및 **1월 1일 구리 15% 관세** 발표에 따른 구리 17% 급등 이슈 부각"
-      ],
-      "broadcast_highlights": [
-        {
-          "channel": "위폴",
-          "comment": "이번 수집 구간 내 신규 방송 및 자막 데이터 없음(직접 언급 없음)"
-        },
-        {
-          "channel": "알상무",
-          "comment": "**알파벳(GOOGL)** 검색광고 성장률 둔화(1분기 19%, 2분기 17%, 3분기 12%)를 계기로 **AI 요약**에 따른 클릭 40% 이상 감소 및 에이전트 통합 결제 전환 우려 진단, **클라우드·AI** 매출 확대와 **컴패니언형 AI** 수익화 가능성 제시"
-        },
-        {
-          "channel": "머니코믹스",
-          "comment": "한국장 연말 휴장 안내와 함께 **트럼프 대통령의 1월 1일 구리 15% 관세 부과 발표** 및 구리 가격 17% 급등을 당일 최대 변수로 지목, **삼성전자** 내년 배당 기대 및 **SK하이닉스** 배당금 입금(평가손실 대비 제한적) 언급과 차주 **CES** 현장 방문 예고"
-        }
-      ],
-      "sector_radar": {
-        "indices": "**KOSPI** 5,177.80(-0.91%, 5일 +0.08%, 20일 -2.02%) 약세 및 **KOSDAQ** 779.11(+2.74%, 5일 +4.68%, 20일 +6.48%) 강세, 미국장(12/30 마감)은 **S&P 500** 7,331.44(-0.84%), **NASDAQ** 24,729.82(-0.83%), **DOW** 49,962.51(-0.97%) 동반 하락. **VIX** 17.92(+6.60%, 5일 +14.29%)와 **미국채 10년물** 5.152%(+0.096%p, 5일 +2.47%), **DXY** 107.17(+0.16%) 상승이 위험선호 제약, **USD/KRW**는 1,329.1원(-0.40%, 5일 -0.54%)으로 소폭 안정. 한국장은 12/31 연말 휴장(기준일 12/30).",
-        "semiconductors": "**PHLX 반도체(SOX)** 9,491.35(-1.52%, 5일 -1.77%) 하락에도 개별·ETF는 소폭 반등 마감. **SOXX** 137.82달러(+0.26%, 5일 -1.98%, 20일 -4.86%), **SOXL** 35.42달러(+0.65%, 5일 -7.16%, 20일 -22.44%), **엔비디아(NVDA)** 136.67달러(+0.53%, 20일 -12.77%), **TSMC(TSM)** 341.38달러(+0.10%), **브로드컴(AVGO)** 393.69달러(+0.33%, 20일 +15.16%), **ASML(ASML)** 1,367.67달러(+0.05%), **AMD(AMD)** 473.05달러(+0.44%), **ARM(ARM)** 175.40달러(+0.10%). 핵심 추적 종목인 **마벨 테크놀로지(MRVL)** 157.96달러(+0.50%, 5일 -2.21%, 20일 +2.79%), **세레브라스(CBRS)** 114.18달러(+0.76%, 5일 -10.72%), **마이크론(MU)** 698.22달러(+0.38%, 5일 -9.78%)는 단기 낙폭 과대 속 기술적 반등 시도(단, 핫피드 내 **마이크론(MU)**은 -1.98%로 표기되어 시간외·장외 변동성 유의). 이번 방송에서 반도체 개별 종목 직접 언급 없음.",
-        "optical": "광통신·AI 네트워킹 섹터는 **아리스타 네트웍스(ANET)** 233.24달러(-0.29%, 5일 +3.07%, 20일 +19.18%)만 약보합, 나머지는 소폭 반등했으나 5일·20일 조정 부담 여전. 핵심 추적 종목 **루멘텀(LITE)** 620.41달러(+0.31%, 5일 -1.97%, 20일 +6.90%)는 상대적 견조, **어플라이드 옵토(AAOI)** 30.10달러(+0.79%, 5일 -4.90%, 20일 -31.28%)는 낙폭 심화 구간에서 저가 반등 모색. **코히런트(COHR)** 244.52달러(+0.50%, 20일 -8.03%), **패브리넷(FN)** 335.39달러(+0.42%, 20일 -7.35%), **시에나(CIEN)** 261.11달러(+0.24%, 20일 -11.82%), **코닝(GLW)** 104.44달러(+0.57%, 20일 -11.62%), **아스테라 랩스(ALAB)** 195.03달러(+0.35%, 20일 -13.83%). AI 전력 인프라에서는 **허트 8(HUT)** 53.35달러(-0.82%, 5일 -6.50%, 20일 -17.82%) 약세, **GE 버노바(GEV)**(+0.59%), **콘스텔레이션(CEG)**(+0.35%), **버티브(VRT)**(+0.23%), **비스트라(VST)**(+0.21%) 소폭 강세. 이번 방송에서 광통신 섹터 직접 언급 없음.",
-        "kr_semi": "12/30 마감 기준 **삼성전자** 176,100원(-2.38%, 5일 -1.57%, 20일 -8.85%)으로 전일(180,400원) 대비 18만원선 이탈, **SK하이닉스** 1,124,000원(-2.68%, 5일 -4.91%, 20일 -10.79%), **한미반도체** 162,000원(-0.55%, 5일 -3.63%, 20일 -6.57%) 등 메모리·HBM 밸류체인 약세 지속. 전력 인프라 핵심 추적 종목 **산일전기** 141,300원(-0.56%, 5일 +2.17%, 20일 +9.79%) 및 **HD현대일렉트릭** 575,000원(-0.86%, 5일 +3.79%, 20일 +19.79%), **두산에너빌리티** 55,800원(-0.18%, 5일 +7.51%, 20일 +15.05%)는 당일 숨고르기에도 중기 상승 추세 유지. 방송에서는 머니코믹스가 **삼성전자** 내년 배당 기대 및 **SK하이닉스** 최근 배당 입금을 언급(외국인 수급 수치는 입력 데이터 내 직접 언급 없음).",
-        "market_rotation": "최근 5일 기준 미국 주도 섹터는 **사이버보안 ETF(CIBR)**(+6.29%, 20일 +22.69%), **에너지 ETF(XLE)**(+1.99%), **헬스케어 ETF(XLV)**(+1.21%), 부진 섹터는 **바이오 ETF(XBI)**(-1.85%), **커뮤니케이션 ETF(XLC)**(-1.49%), **임의소비재 ETF(XLY)**(-0.34%). 주간 트렌드(**AI 보안·양자**) 내 **포티넷(FTNT)**(+3.27%, 20일 +47.64%), **지스케일러(ZS)**(+3.64%), **크라우드스트라이크(CRWD)**(+3.41%), **팔로알토(PANW)**(+3.00%), **아이온큐(IONQ)**(+5.83%)와 핫피드 급등주 **루브릭(RBRK)**(+10.17%), **에이브포인트(AVPT)**(+13.49%), **블랙베리(BB)**(+11.66%), **넷스코프(NTSK)**(+8.17%), **센티넬원(S)**(+7.74%) 강세, 반면 양자 일부(**실SQ(LAES)** -6.76%, **디웨이브(QBTS)** -2.00%) 차익실현. 한국 최근 5일 주도 섹터는 **2차전지(305720.KS)**(+8.84%), **바이오(244580.KS)**(+6.61%), **미디어·엔터(266360.KS)**(+5.14%)이며 부진 섹터는 **반도체(091160.KS)**(-2.28%), **IT(139260.KS)**(-1.26%) 순(20일 기준 **자동차(091180.KS)** +16.67%, **AI전력설비(487240.KS)** +13.74% 주도)."
-      },
-      "checkpoints": [
-        "**미국채 10년물** 5.152% 돌파 및 **VIX** 17.92(+6.60%) 상승 흐름 속 연말·연초 미국장 금리 민감 성장주 및 **SOXX**·**SOXL** 변동성 점검",
-        "1월 1일 발효 언급된 **구리 15% 관세** 이슈가 **코닝(GLW)**, **프리포트맥모란(FCX)** 등 원자재·케이블·AI 전력 인프라 원가에 미치는 파급 효과 확인",
-        "핵심 추적 종목 **루멘텀(LITE)**(20일 +6.90% 지지력), **어플라이드 옵토(AAOI)**(20일 -31.28% 낙폭 과대 바닥 다지기), **마벨 테크놀로지(MRVL)**·**세레브라스(CBRS)**·**허트 8(HUT)**의 반등 촉매 및 거래량 확인",
-        "연초 한국장 재개 시 **삼성전자** 18만원선 재탈환 여부와 **SK하이닉스** 낙폭 진정, **산일전기**·**HD현대일렉트릭** 등 전력설비 수급 연속성 체크",
-        "**AI 보안·양자** 강세(**사이버보안 ETF(CIBR)**, **루브릭(RBRK)** 등) 지속 여부 및 차주 **CES** 모멘텀(**LG전자**, **현대차**, AI 하드웨어 전반) 점검"
-      ],
-      "video_summaries": [
-        {
-          "video_id": "QAU1-Y65rmQ",
-          "channel_key": "rsangmoo",
-          "channel_name": "알상무",
-          "title": "인공지능과 검색광고. 구글은 어디로? - 막수다방",
-          "url": "https://www.youtube.com/watch?v=QAU1-Y65rmQ",
-          "published_at": "2026-12-31T08:00:00Z",
-          "takeaways": [
-            "**알파벳(GOOGL)** 3분기 실적(방송 내 10/31 발표 언급)에서 검색량 증가에도 검색광고 성장률이 1분기 19%, 2분기 17%, 3분기 12%로 둔화되며 AI 잠식 우려 부각(익일 12~13% 급락 언급)",
-            "미국 구글 검색 100건 중 68건 클릭 없이 종료(2024년 60건 대비 증가), 1,000명 이상 브라우저 실험에서 **AI 요약** 노출 시 클릭 40% 이상 감소, 언론사 유입 감소 폭 40% 이상 확대 인용",
-            "기존 포털·퍼블리셔·쇼핑몰 다단계 광고 경로가 AI 에이전트 내 검색·결제 통합 경로로 축소되며 전통 검색광고 둔화, **클라우드·AI** 매출 성장으로 상쇄 진행 중",
-            "개인 구독 저항으로 AI 진영 역시 광고 모델 또는 **친밀감·컴패니언형 AI**와 **피지컬 AI** 수익화 모색 전망, 출연진은 **앤트로픽(ANT)** 기업가치(방송 내 2조 달러 언급)에 고평가 시각 제시"
-          ],
-          "mentioned_tickers": [
-            "알파벳(GOOGL)",
-            "아마존(AMZN)",
-            "앤트로픽(ANT)"
-          ],
-          "sector_relevance": "반도체·광통신 직접 언급 없음, 빅테크(**알파벳(GOOGL)**·**커뮤니케이션 ETF(XLC)**) 수익모델 전환 및 AI 에이전트·광고 생태계 재편 시사점 제공"
-        },
-        {
-          "video_id": "HASUpqox4kk",
-          "channel_key": "moneycomics",
-          "channel_name": "머니코믹스",
-          "title": "🔴 LIVE [슈카의 시황방송] 12월31일",
-          "url": "https://www.youtube.com/watch?v=HASUpqox4kk",
-          "published_at": "2026-12-31T05:09:20Z",
-          "takeaways": [
-            "한국 주식시장 연말 휴장 안내와 함께 **트럼프 대통령의 1월 1일 구리 15% 관세 부과 발표**를 당일 최대 이슈로 지목, 구리 가격 17% 급등 강조",
-            "**삼성전자** 내년 배당 기대 및 **SK하이닉스** 최근 배당금 입금 언급(주가 평가손실 대비 배당 규모는 제한적이라는 코멘트)",
-            "연말 시청자 배당 경품 이벤트·자영업 체감 경기 부진 토크, 차주 라스베이거스 **CES** 현장 방문 계획 및 내년 라이브 방송 개편 예고"
-          ],
-          "mentioned_tickers": [
-            "삼성전자",
-            "SK하이닉스"
-          ],
-          "sector_relevance": "광통신 직접 언급 없음, **구리 15% 관세**에 따른 인플레이션·전력 인프라 원가 변수와 **삼성전자**·**SK하이닉스** 배당 이슈 및 차주 **CES** 일정 시사"
-        }
-      ],
-      "generated_at_utc": "2026-12-31T13:49:22Z",
-      "model_used": "agy-scheduled"
-    },
-    "midday": {
-      "date_et": "2026-12-31",
-      "slot_key": "midday",
-      "slot_label": "점심 브리핑",
-      "headline": "금리·변동성 급등 속 미 증시 동반 하락, 반도체·광통신 전방위 조정",
-      "executive_summary": [
-        "**S&P 500**(-1.31%)·**NASDAQ**(-1.52%)·**DOW**(-1.25%) 동반 하락, **미국채 10년물** 5.187%(+0.131%p)·**VIX** 18.77(+11.66%) 급등으로 위험회피 심리 확대",
-        "**SOX**(-2.00%)·**SOXL**(-5.67%)·**세레브라스(CBRS)**(-3.30%)·**허트 8(HUT)**(-4.01%) 약세, 광통신 8개 전 종목 1%대~2%대 동반 하락 속 **어플라이드 옵토(AAOI)** 29.10달러(-2.58%, 20일 -32.33%)",
-        "한국장(12/30 기준) **KOSPI**(-0.91%)·**삼성전자**(-2.38%)·**SK하이닉스**(-2.68%) 조정 vs **KOSDAQ**(+2.74%)·**삼성바이오로직스**(+8.53%) 급등, 미국 **사이버보안(CIBR)** 5일 +2.85% 및 구리 광산주 급등 부각"
-      ],
-      "broadcast_highlights": [
-        {
-          "channel": "위폴",
-          "comment": "이번 점심 체크인 시점 신규 수집 영상 없음(추가 자막 0건), 이번 방송/데이터에서 직접 언급 없음"
-        },
-        {
-          "channel": "알상무",
-          "comment": "이번 점심 체크인 시점 신규 수집 영상 없음(추가 자막 0건), 이번 방송/데이터에서 직접 언급 없음"
-        }
-      ],
-      "sector_radar": {
-        "indices": "한국장(12/30 기준) **KOSPI** 5,177.80(-0.91%, 5일 +0.08%, 20일 -2.02%) 약세 vs **KOSDAQ** 779.11(+2.74%, 5일 +4.68%, 20일 +6.48%) 강세. 미국장(12/31 12:30 ET 기준) **S&P 500** 7,235.24(-1.31%, 5일 -1.94%), **NASDAQ** 24,351.46(-1.52%, 5일 -2.71%), **DOW** 49,340.85(-1.25%, 5일 -1.53%) 일제히 하락. **VIX** 18.77(+11.66%, 5일 +19.71%) 급등, **미국채 10년물** 5.187%(+0.131%p, 5일 +3.16%) 및 **DXY** 107.39(+0.37%) 상승 압력 심화, **USD/KRW** 1,330.0원(-0.33%, 5일 -0.48%) 기록",
-        "semiconductors": "**SOX** 9,301.46(-2.00%, 5일 -5.39%), **SOXX** 135.05달러(-1.82%, 5일 -5.65%), **SOXL** 33.22달러(-5.67%, 5일 -17.04%, 20일 -21.08%) 급락. 추적 종목 전원 하락한 가운데 **세레브라스(CBRS)** 109.89달러(-3.30%, 5일 -15.67%, 20일 -10.14%), **ARM(ARM)** 170.72달러(-2.67%, 5일 -9.00%), **마이크론(MU)** 681.12달러(-2.15%, 5일 -11.66%) 낙폭 두드러짐. **AMD(AMD)** 461.68달러(-1.99%), **마벨 테크놀로지(MRVL)** 154.63달러(-1.69%, 5일 -6.04%), **브로드컴(AVGO)** 386.71달러(-1.65%, 20일 +13.62%), **ASML(ASML)** 1,348.03달러(-1.33%), **엔비디아(NVDA)** 134.45달러(-1.13%, 20일 -11.38%), **TSMC(TSM)** 338.05달러(-0.92%) 순. AI 전력 인프라도 **허트 8(HUT)** 51.65달러(-4.01%, 5일 -11.94%, 20일 -24.04%), **버티브(VRT)** 175.12달러(-2.71%, 20일 -13.72%), **비스트라(VST)**(-2.03%), **GE 버노바(GEV)**(-1.59%), **콘스텔레이션(CEG)**(-1.44%) 동반 하락. 빅테크에서는 **앤트로픽(ANT)** 142.55달러(-7.05%)가 급락한 반면 **테슬라(TSLA)** 388.35달러(+0.21%)만 유일하게 상승",
-        "optical": "광통신 및 AI 네트워킹 8개 종목 전원 하락하며 매물 출회 지속. **시에나(CIEN)** 253.35달러(-2.75%, 20일 -13.04%), **패브리넷(FN)** 326.75달러(-2.58%, 5일 -7.74%), **어플라이드 옵토(AAOI)** 29.10달러(-2.58%, 5일 -10.02%, 20일 -32.33%), **아리스타 네트웍스(ANET)** 227.52달러(-2.45%, 20일 +14.40%) 하락 폭 상위. **코닝(GLW)** 101.78달러(-2.13%, 20일 -12.05%), **루멘텀(LITE)** 607.61달러(-1.78%, 5일 -5.65%, 20일 +3.45%), **코히런트(COHR)** 239.13달러(-1.75%, 5일 -8.63%), **아스테라 랩스(ALAB)** 191.38달러(-1.46%, 5일 -9.71%) 동반 조정",
-        "kr_semi": "한국장(12/30 기준) **삼성전자** 176,100원(-2.38%, 5일 -1.57%, 20일 -8.85%)으로 18만원선 하회, **SK하이닉스** 1,124,000원(-2.68%, 5일 -4.91%, 20일 -10.79%) 및 **한미반도체** 162,000원(-0.55%, 5일 -3.63%, 20일 -6.57%) 동반 약세. 전력설비 **산일전기** 141,300원(-0.56%, 5일 +2.17%, 20일 +9.79%)과 **HD현대일렉트릭** 575,000원(-0.86%, 5일 +3.79%, 20일 +19.79%)은 소폭 숨고르기. 반면 **삼성바이오로직스** 1,591,000원(+8.53%, 5일 +13.24%, 20일 +22.38%)이 지수 하방을 방어. 외국인·기관 세부 수급 금액과 업황 코멘트는 이번 데이터에서 직접 언급 없음",
-        "market_rotation": "최근 5일 기준 미국은 **사이버보안(CIBR)**(+2.85%, 20일 +18.94%)과 **에너지(XLE)**(+1.62%)가 상승 주도, **헬스케어(XLV)**(-0.31%)가 상대적 방어, **바이오(XBI)**(-3.93%), **방산·우주(ITA)**(-3.13%), **커뮤니케이션(XLC)**(-2.96%) 부진. 일간 기준으로는 미국 전 섹터 하락 속에 급등 피드에서 **프리포트-맥모란(FCX)**(+12.99%), **허드베이 미네랄스(HBM)**(+12.78%), **에로 코퍼(ERO)**(+5.77%), **서던 코퍼(SCCO)**(+5.58%), **텍 리소스(TECK)**(+4.91%) 등 구리·광산주 강세 두드러짐. 주간 테마(AI 보안·양자)는 당일 차익실현에도 5일 기준 **포티넷(FTNT)**(+6.03%, 20일 +43.02%), **아이온큐(IONQ)**(+4.55%), **크라우드스트라이크(CRWD)**(+4.06%), **지스케일러(ZS)**(+3.96%), **팔로알토(PANW)**(+2.69%) 강세 유지, **실SQ(LAES)**는 일간 +2.27% 반등에도 5일 -18.77%. 한국(12/30 기준) 5일 상승 주도는 **2차전지**(+8.84%), **바이오**(+6.61%), **미디어·엔터**(+5.14%), 부진 상위는 **반도체**(-2.28%), **IT**(-1.26%), **건설**(+1.48%)"
-      },
-      "checkpoints": [
-        "미 정규장 마감까지 **미국채 10년물**(5.187%) 추가 급등 여부 및 **VIX**(18.77) 20pt 돌파 여부, **S&P 500** 7,200pt선 방어 확인",
-        "**SOXX**(135.05달러)·**마벨 테크놀로지(MRVL)**(154.63달러)·**세레브라스(CBRS)**(109.89달러)·**허트 8(HUT)**(51.65달러)의 장 후반 낙폭 축소 및 저점 지지 여부 점검",
-        "**루멘텀(LITE)**(607.61달러) 600달러선 방어와 **어플라이드 옵토(AAOI)**(29.10달러)의 30달러선 재회복 흐름 모니터링",
-        "**사이버보안(CIBR)**·**포티넷(FTNT)** 단기 숨고르기 이후 매수세 재유입 여부 및 **프리포트-맥모란(FCX)** 등 원자재·구리주 급등 지속성 확인",
-        "다음 한국장 개장 시 미국 금리·반도체 급락 영향 반영 여부, **삼성전자**(176,100원)·**SK하이닉스**(1,124,000원)·**산일전기**(141,300원) 및 **USD/KRW**(1,330.0원) 변동성 점검"
-      ],
-      "video_summaries": [],
-      "generated_at_utc": "2026-12-31T17:31:58Z",
-      "model_used": "agy-scheduled"
-    },
-    "evening": {
-      "date_et": "2026-12-31",
-      "slot_key": "evening",
-      "slot_label": "저녁 브리핑",
-      "headline": "미 국채 10년물 5.20% 급등에 미 3대 지수·SOX 동반 조정, 한국 2차전지·바이오와 미국 AI 보안으로 순환매 지속",
-      "executive_summary": [
-        "**US 10Y** **5.200%**(+14.4bp, +2.85%) 급등 및 **VIX** **17.69**(+5.23%) 상승 부담 속 **S&P 500**(-0.90%), **NASDAQ**(-0.95%), **SOX**(-1.59%) 동반 하락 마감",
-        "**반도체**·**광통신** 단기 조정 심화(12/30 종가 기준 **SOXL** -4.33%, **마이크론(MU)** -2.31%, **어플라이드 옵토(AAOI)** -2.48%), 반면 **AI 보안**(**CIBR** +3.03%, **포티넷(FTNT)** 5일 +9.20%) 강세 차별화",
-        "한국장(12/30 기준)은 **KOSPI**(-0.91%) 약세 속 **삼성전자** 176,100원(-2.38%), **SK하이닉스** 1,124,000원(-2.68%) 하락, **KOSDAQ**(+2.74%)·**삼성바이오로직스**(+8.53%) 강세 대비"
+        "1월 1일 휴장으로 최신 **한국장(2026-12-30 종가)**은 **KOSPI** 5,177.80pt(-0.91%), **KOSDAQ** 779.11pt(+2.74%) 엇갈린 마감, 1일 **USD/KRW** 1,326.8원(-0.26%) 안정세 유지",
+        "**삼성전자** 176,100원(-2.76%, 5D -1.57%)으로 18만원선 하회, **SK하이닉스** 1,124,000원(-2.85%, 5D -4.91%) 동반 조정, **삼성바이오로직스**(+8.53%) 강세로 바이오·2차전지 순환매 부각",
+        "연말 **미국장(2026-12-31 종가)**은 **US 10Y** 5.200%(+2.85%, +0.144%p)·**VIX** 17.69pt(+5.23%) 상승 속 **S&P 500**(-0.90%), **NASDAQ**(-0.95%), **SOX**(-1.59%) 동반 하락, **반도체**·**광통신** 전 종목 약세",
+        "이번 수집 주기 신규 유튜브 방송(0건) 없음, **위폴**·**알상무**·**머니코믹스** 추가 시황 발언은 이번 방송/데이터에서 직접 언급 없음"
       ],
       "broadcast_highlights": [
         {
@@ -2166,24 +1965,28 @@
         {
           "channel": "알상무",
           "comment": "이번 방송/데이터에서 직접 언급 없음 (신규 수집 영상 없음)"
+        },
+        {
+          "channel": "머니코믹스",
+          "comment": "이번 방송/데이터에서 직접 언급 없음 (신규 수집 영상 없음)"
         }
       ],
       "sector_radar": {
-        "indices": "**미국(12/31 기준)** **S&P 500** 7,265.61(-0.90%, 5일 -1.53%), **NASDAQ** 24,493.17(-0.95%, 5일 -2.14%), **DOW** 49,520.78(-0.88%, 5일 -1.17%) 일제 하락, **US 10Y** 5.200%(+2.85%, +0.144%p, 5일 +3.42%), **DXY** 107.45(+0.42%), **VIX** 17.69(+5.23%, 5일 +12.82%) 상승 압력 확대, **USD/KRW** 1,330.3원(-0.31%, -4.1원) 하락. **한국(12/30 기준)** **KOSPI** 5,177.80(-0.91%, 5일 +0.08%) 약세, **KOSDAQ** 779.11(+2.74%, 5일 +4.68%) 상대 강세",
-        "semiconductors": "**SOX**(12/31 기준) 9,339.92(-1.59%, 5일 -5.00%, 20일 -2.98%) 조정 지속. 개별 종목(12/30 기준)은 **SOXX** 135.67달러(-1.37%, 5일 -3.51%), **SOXL** 33.70달러(-4.33%, 5일 -11.66%) 하락, 메모리·추론 중심 낙폭 확대(**마이크론(MU)** 680.03달러, -2.31%, 5일 -12.13%, **세레브라스(CBRS)** 111.16달러, -2.17%, 5일 -13.08%, **ARM(ARM)** 171.56달러, -2.19%, 5일 -8.32%). 대형주는 **엔비디아(NVDA)** 134.85달러(-0.83%), **TSMC(TSM)** 339.09달러(-0.61%), **ASML(ASML)** 1,354.29달러(-0.88%), **AMD(AMD)** 466.37달러(-0.99%), **브로드컴(AVGO)** 386.85달러(-1.61%, 20일 +13.16%), **마벨 테크놀로지(MRVL)** 155.54달러(-1.12%, 20일 +1.22%) 동반 약세",
-        "optical": "광통신·AI 네트워킹(12/30 기준) 전 종목 하락 마감. **어플라이드 옵토(AAOI)** 29.13달러(-2.48%, 5일 -7.96%, 20일 -33.49%)와 **시에나(CIEN)** 254.40달러(-2.34%, 5일 -6.46%) 낙폭 두드러짐. **루멘텀(LITE)** 605.44달러(-2.13%, 5일 -4.33%, 20일 +4.32%), **코히런트(COHR)** 239.46달러(-1.61%, 5일 -3.69%), **코닝(GLW)** 102.44달러(-1.49%, 5일 -4.25%), **패브리넷(FN)** 330.72달러(-1.39%, 5일 -5.76%), **아스테라 랩스(ALAB)** 193.04달러(-0.60%, 5일 -7.35%), **아리스타 네트웍스(ANET)** 228.02달러(-2.24%, 5일 +0.76%, 20일 +16.51%) 조정 구간 전개. 인접 AI 전력 테마도 **허트 8(HUT)** 51.89달러(-3.56%, 5일 -9.06%, 20일 -20.07%), **버티브(VRT)** 176.13달러(-2.15%) 등 동반 숨고르기",
-        "kr_semi": "한국장(12/30 기준) 반도체 대형주 차익 실현 압력 지속. **삼성전자** 176,100원(-2.38%, -4,300원, 5일 -1.57%, 20일 -8.85%)으로 18만원대 이탈, **SK하이닉스** 1,124,000원(-2.68%, -31,000원, 5일 -4.91%, 20일 -10.79%) 및 **한미반도체** 162,000원(-0.55%, 5일 -3.63%) 약세. AI 전력 인프라 **산일전기** 141,300원(-0.56%, 5일 +2.17%, 20일 +9.79%)과 **HD현대일렉트릭** 575,000원(-0.86%, 5일 +3.79%, 20일 +19.79%)은 단기 조정에도 중기 상승 추세 유지. 수급별 외국인·기관 매매 세부 데이터는 이번 입력 데이터에서 직접 언급 없음",
-        "market_rotation": "**미국 5일 주도 섹터**는 **사이버보안(CIBR)**(+6.29%, 20일 +22.69%), **에너지(XLE)**(+1.99%), **헬스케어(XLV)**(+1.21%) 순, **부진 섹터**는 **바이오(XBI)**(-1.85%), **커뮤니케이션(XLC)**(-1.49%), **임의소비재(XLY)**(-0.34%) 순. 주간 테마인 **AI 보안·양자** 내 **지스케일러(ZS)**(+3.64%, 5일 +7.66%), **크라우드스트라이크(CRWD)**(+3.41%, 5일 +7.35%), **포티넷(FTNT)**(+3.27%, 5일 +9.20%, 20일 +47.64%), **팔로알토(PANW)**(+3.00%, 5일 +6.09%), **아이온큐(IONQ)**(+5.83%) 강세 vs **실SQ(LAES)**(-6.76%, 5일 -26.34%) 급락. **한국 5일 주도 섹터**는 **2차전지(305720.KS)**(+8.84%), **바이오(244580.KS)**(+6.61%), **미디어·엔터(266360.KS)**(+5.14%) 순, **부진 섹터**는 **반도체(091160.KS)**(-2.28%), **IT(139260.KS)**(-1.26%), **건설(117700.KS)**(+1.48%) 순"
+        "indices": "**한국(2026-12-30 종가, 신정 휴장)** **KOSPI** 5,177.80pt(-47.45pt, -0.91%, 5D +0.08%, 20D -2.02%) 약세, **KOSDAQ** 779.11pt(+20.80pt, +2.74%, 5D +4.68%, 20D +6.48%) 상대 강세. **미국(2026-12-31 종가)** **S&P 500** 7,265.61pt(-0.90%, 5D -1.53%, 20D -1.83%), **NASDAQ** 24,493.17pt(-0.95%, 5D -2.14%, 20D -0.79%), **DOW** 49,520.78pt(-0.88%, 5D -1.17%, 20D -3.39%) 일제 하락. 금리·변동성·환율은 **US 10Y** 5.200%(+0.144%p, +2.85%, 5D +3.42%), **VIX** 17.69pt(+5.23%, 5D +12.82%), **DXY** 107.44pt(+0.41%, 5D +1.01%), **USD/KRW**(2027-01-01) 1,326.8원(-3.51원, -0.26%, 5D -0.71%)",
+        "semiconductors": "**미국(2026-12-31 종가)** **SOX** 9,339.92(-1.59%, 5D -5.00%, 20D -2.98%), **SOXX** 135.67달러(-1.37%, 5D -5.21%, 20D -3.89%), **SOXL** 33.70달러(-4.33%, 5D -15.86%, 20D -19.95%) 동반 하락. 메모리·추론 중심 낙폭 확대로 **마이크론(MU)** 680.03달러(-2.31%, 5D -11.80%), **ARM(ARM)** 171.56달러(-2.19%, 5D -8.55%), **세레브라스(CBRS)** 111.16달러(-2.17%, 5D -14.69%, 20D -9.10%) 약세. 대형주는 **엔비디아(NVDA)** 134.85달러(-0.83%, 20D -11.12%), **TSMC(TSM)** 339.09달러(-0.61%), **브로드컴(AVGO)** 386.85달러(-1.61%, 20D +13.66%), **ASML(ASML)** 1,354.29달러(-0.88%, 20D +3.27%), **AMD(AMD)** 466.37달러(-0.99%, 20D +1.88%), **마벨 테크놀로지(MRVL)** 155.54달러(-1.12%, 5D -5.49%, 20D +1.05%) 일제 조정. 이번 방송/데이터에서 반도체 업황 추가 코멘트 직접 언급 없음",
+        "optical": "**광통신·AI 네트워킹(2026-12-31 종가)** 전 종목 하락 마감. 핵심 추적주 **어플라이드 옵토(AAOI)** 29.13달러(-2.48%, 5D -9.93%, 20D -32.26%)와 **루멘텀(LITE)** 605.44달러(-2.13%, 5D -5.99%, 20D +3.09%) 동반 조정. **시에나(CIEN)** 254.40달러(-2.34%, 5D -7.28%, 20D -12.68%), **아리스타 네트웍스(ANET)** 228.02달러(-2.24%, 20D +14.65%), **코히런트(COHR)** 239.46달러(-1.61%, 5D -8.51%, 20D -8.13%), **코닝(GLW)** 102.44달러(-1.49%, 5D -6.10%, 20D -11.48%), **패브리넷(FN)** 330.72달러(-1.39%, 5D -6.62%), **아스테라 랩스(ALAB)** 193.04달러(-0.60%, 5D -8.93%) 약세. 인접 AI 전력도 **허트 8(HUT)** 51.89달러(-3.56%, 5D -11.53%, 20D -23.68%), **비스트라(VST)** 138.68달러(-2.50%), **버티브(VRT)** 176.13달러(-2.15%, 20D -13.22%), **콘스텔레이션(CEG)** 267.20달러(-1.40%), **GE 버노바(GEV)** 796.68달러(-0.71%) 하락. 이번 방송/데이터에서 광통신 수주·실적 관련 발언 직접 언급 없음",
+        "kr_semi": "**한국장(2026-12-30 종가 기준, 실시간 오후장 휴장)** **삼성전자** 176,100원(-5,000원, -2.76%, 5D -1.57%, 20D -8.85%)으로 전일 181,100원 대비 18만원선 이탈, **SK하이닉스** 1,124,000원(-33,000원, -2.85%, 5D -4.91%, 20D -10.79%)으로 낙폭 확대, **한미반도체** 162,000원(-900원, -0.55%, 5D -3.63%, 20D -6.57%) 약세. 전력 인프라 **산일전기** 141,300원(-800원, -0.56%, 5D +2.17%, 20D +9.79%), **HD현대일렉트릭** 575,000원(-5,000원, -0.86%, 5D +3.79%, 20D +19.79%)은 단기 숨고르기에도 중기 상승세 유지. 외국인·기관 수급 세부 수치 및 업황 코멘트는 이번 방송/데이터에서 직접 언급 없음",
+        "market_rotation": "**미국 최근 5일 기준** 상승 주도는 **사이버보안(CIBR)**(+3.86%, 20D +20.10%), **에너지(XLE)**(+1.95%, 1D +0.11%), **헬스케어(XLV)**(-0.06%) 순, 부진은 **바이오(XBI)**(-3.26%), **방산·우주(ITA)**(-2.50%, 1D -1.87%), **커뮤니케이션(XLC)**(-2.32%) 순. 주간 테마 **AI 보안·양자**는 31일 일간 조정에도 5일 기준 **포티넷(FTNT)**(+7.15%, 20D +44.53%), **크라우드스트라이크(CRWD)**(+4.86%), **지스케일러(ZS)**(+4.83%), **아이온큐(IONQ)**(+4.10%), **팔로알토(PANW)**(+3.54%, 20D +27.09%) 강세, **실SQ(LAES)**(1D +3.63%, 5D -17.70%)·**리게티(RGTI)**(5D -7.13%)·**디웨이브(QBTS)**(5D -5.74%) 부진. **한국 최근 5일 기준** 상승 주도는 **2차전지(305720.KS)**(+8.84%, 1D +4.08%), **바이오(244580.KS)**(+6.61%, 1D +3.80%), **미디어·엔터(266360.KS)**(+5.14%, 1D +2.34%) 순, 부진은 **반도체(091160.KS)**(-2.28%, 20D -7.39%), **IT(139260.KS)**(-1.26%, 20D -5.66%), **건설(117700.KS)**(+1.48%, 1D -2.44%) 순. 한국 20일 기준은 **자동차(091180.KS)**(+16.67%), **AI전력설비(487240.KS)**(+13.74%), **건설(117700.KS)**(+11.43%) 주도"
       },
       "checkpoints": [
-        "새해 첫 거래 세션 **US 10Y**(5.200%)·**DXY**(107.45)·**VIX**(17.69) 추가 상승 여부와 성장주·반도체 밸류에이션 압박 완화 확인",
-        "미장 **SOX**(9,339.92, -1.59%) 및 **SOXX**·**마이크론(MU)** 하락 여파의 국장 개장 직후 **삼성전자**(176,100원)·**SK하이닉스**(1,124,000원) 하방 지지력 및 외국인 수급 연동 점검",
-        "중기 낙폭이 큰 핵심 추적주 **어플라이드 옵토(AAOI)**(20일 -33.49%), **허트 8(HUT)**(20일 -20.07%), **세레브라스(CBRS)**(5일 -13.08%)와 상대 견조한 **루멘텀(LITE)**(20일 +4.32%), **마벨 테크놀로지(MRVL)**(20일 +1.22%)의 반등 촉매·지지 구간 확인",
-        "한국장 **2차전지**·**바이오**(**삼성바이오로직스** +8.53%) 및 **AI 전력**(**산일전기** 5일 +2.17%, **HD현대일렉트릭** 20일 +19.79%) 순환매 지속 여부, 미국 **AI 보안**(**CIBR**, **포티넷(FTNT)**) 추세 유지 여부 관찰",
-        "다음 수집에서 **위폴**·**알상무** 신규 아침방송 자막 유입 시 **반도체**·**광통신** 코멘트 반영 및 12/30 기준 개별 종목 종가의 최신 거래일 갱신 확인"
+        "새해 첫 거래일 **미국장**에서 **US 10Y**(5.200%)와 **VIX**(17.69pt), **DXY**(107.44pt) 상승세 진정 여부 및 기술주·반도체 밸류에이션 압박 완화 점검",
+        "**한국장** 개장 후 **SOX**(-1.59%, 5D -5.00%)·**SOXL**(-4.33%)·**마이크론(MU)**(-2.31%) 조정 여파를 반영한 **삼성전자**(176,100원)·**SK하이닉스**(1,124,000원) 지지력 및 **18만원선** 재회복 시도 확인",
+        "미국 핵심 추적주 **루멘텀(LITE)**(20D +3.09%)·**마벨 테크놀로지(MRVL)**(20D +1.05%)의 상대 견조세 유지 여부와 낙폭 과대 **어플라이드 옵토(AAOI)**(20D -32.26%)·**허트 8(HUT)**(20D -23.68%)·**세레브라스(CBRS)**(5D -14.69%)의 반등 촉매·지지 구간 확인",
+        "한국장 **2차전지(305720.KS)**·**바이오(244580.KS)**(**삼성바이오로직스** +8.53%, **알테오젠** +0.79%) 및 AI 전력(**산일전기** 20D +9.79%, **HD현대일렉트릭** 20D +19.79%) 순환매 지속성 점검",
+        "주간 테마 **AI 보안(CIBR)**(20D +20.10%)의 단기 숨고르기(1D -1.23%) 후 추세 복귀 여부 및 다음 수집 주기 **위폴**·**알상무** 신규 방송 자막 유입 확인"
       ],
       "video_summaries": [],
-      "generated_at_utc": "2027-01-01T01:29:05Z",
+      "generated_at_utc": "2027-01-01T11:57:13Z",
       "model_used": "agy-scheduled"
     }
   },
