@@ -1,8 +1,8 @@
 {
   "active_date_et": "2027-01-01",
-  "updated_at_utc": "2027-01-01T12:01:23Z",
-  "updated_at_et": "2027-01-01 07:01 EST",
-  "updated_at_kst": "2027-01-01 21:01 KST",
+  "updated_at_utc": "2027-01-01T19:16:35Z",
+  "updated_at_et": "2027-01-01 14:16 EST",
+  "updated_at_kst": "2027-01-02 04:16 KST",
   "slots_meta": [
     {
       "key": "morning",
@@ -62,10 +62,10 @@
     ]
   },
   "market": {
-    "captured_at_utc": "2027-01-01T10:41:08Z",
-    "captured_at_et": "2027-01-01 05:41 EST",
-    "captured_at_kst": "2027-01-01 19:41 KST",
-    "slot_key": "kr_afternoon",
+    "captured_at_utc": "2027-01-01T19:15:51Z",
+    "captured_at_et": "2027-01-01 14:15 EST",
+    "captured_at_kst": "2027-01-02 04:15 KST",
+    "slot_key": "midday",
     "weekly_trend_meta": {
       "week": "2026-W52",
       "theme_key": "ai_cyber_quantum",
@@ -229,9 +229,9 @@
           "decimals": 0,
           "currency": "KRW",
           "price": 176100.0,
-          "prev_close": 181100.0,
-          "change": -5000.0,
-          "change_pct": -2.76,
+          "prev_close": 180400.0,
+          "change": -4300.0,
+          "change_pct": -2.38,
           "change_5d_pct": -1.57,
           "change_20d_pct": -8.85,
           "as_of": "2026-12-30"
@@ -245,9 +245,9 @@
           "decimals": 0,
           "currency": "KRW",
           "price": 1124000.0,
-          "prev_close": 1157000.0,
-          "change": -33000.0,
-          "change_pct": -2.85,
+          "prev_close": 1155000.0,
+          "change": -31000.0,
+          "change_pct": -2.68,
           "change_5d_pct": -4.91,
           "change_20d_pct": -10.79,
           "as_of": "2026-12-30"
@@ -1652,70 +1652,70 @@
         "decimals": 2
       },
       {
-        "symbol": "MRNA",
-        "name": "Moderna Inc",
-        "price": 255.01,
-        "change_pct": -1.87,
+        "symbol": "AMAT",
+        "name": "Applied Materials In",
+        "price": 286.24,
+        "change_pct": -1.68,
         "mentions": null,
         "source_tag": "ST",
         "currency": "USD",
         "decimals": 2
       },
       {
-        "symbol": "BA",
-        "name": "Boeing Co",
-        "price": 158.98,
-        "change_pct": -1.0,
+        "symbol": "BYDDY",
+        "name": "BYD Co Ltd/ADR",
+        "price": 7.49,
+        "change_pct": 1.49,
         "mentions": null,
         "source_tag": "ST",
         "currency": "USD",
         "decimals": 2
       },
       {
-        "symbol": "SMMT",
-        "name": "Summit Therapeutics ",
-        "price": 21.43,
-        "change_pct": 0.85,
+        "symbol": "SNPS",
+        "name": "Synopsys Inc",
+        "price": 405.27,
+        "change_pct": -1.49,
         "mentions": null,
         "source_tag": "ST",
         "currency": "USD",
         "decimals": 2
       },
       {
-        "symbol": "CVNA",
-        "name": "Carvana Co.",
-        "price": 77.39,
-        "change_pct": -0.81,
+        "symbol": "HD",
+        "name": "Home Depot, Inc.",
+        "price": 319.86,
+        "change_pct": -1.43,
         "mentions": null,
         "source_tag": "ST",
         "currency": "USD",
         "decimals": 2
       },
       {
-        "symbol": "GILD",
-        "name": "Gilead Sciences, Inc",
-        "price": 163.84,
-        "change_pct": -0.46,
+        "symbol": "GS",
+        "name": "Goldman Sachs Group,",
+        "price": 797.02,
+        "change_pct": -0.77,
         "mentions": null,
         "source_tag": "ST",
         "currency": "USD",
         "decimals": 2
       },
       {
-        "symbol": "MRK",
-        "name": "Merck & Co Inc",
-        "price": 137.39,
-        "change_pct": 0.14,
+        "symbol": "WFC",
+        "name": "Wells Fargo & Co.",
+        "price": 78.06,
+        "change_pct": -0.54,
         "mentions": null,
         "source_tag": "ST",
         "currency": "USD",
         "decimals": 2
       },
       {
-        "symbol": "XLE",
-        "name": "Energy Select Sector",
-        "price": 62.74,
-        "change_pct": 0.11,
+        "symbol": "DKNG",
+        "name": "DraftKings Inc",
+        "price": 17.42,
+        "change_pct": 0.4,
         "mentions": null,
         "source_tag": "ST",
         "currency": "USD",
@@ -2351,6 +2351,55 @@
     }
   ],
   "telegram_digests": [
+    {
+      "date_et": "2027-01-01",
+      "window_label": "14:00 ET",
+      "headline": "외부 채널 속보 한산, 어플라이드 옵토(AAOI)·세레브라스(CBRS) 단기 지지선 하회 점검 및 마이크론(MU) 메모",
+      "executive_summary": [
+        "외부 텔레그램 채널 신규 본문 속보 부재, **꾹쥐** 채널에 **메모리**·**마이크론(MU)** 해시태그 메모만 게시",
+        "14:15 ET 시세 기준 **어플라이드 옵토(AAOI)** 29.12달러 기록, 20일 저점(30.06달러) 하회로 단기 지지선 이탈 점검",
+        "14:15 ET 시세 기준 **세레브라스(CBRS)** 111.18달러 기록, 20일선(116.3달러) 하회로 단기 추세선 방어 여부 점검"
+      ],
+      "sector_radar": {
+        "semiconductors": "외부 채널(**꾹쥐**)에 언유주얼웨일즈 기반 **메모리**·**마이크론(MU)** 해시태그 메모만 게시, 세부 본문 미포함. 14:15 ET 기준 **세레브라스(CBRS)** 111.18달러로 20일선(116.3달러) 하회 구간, 단기 추세선 방어 여부 주목",
+        "optical": "외부 채널 신규 본문 속보 부재. 14:15 ET 기준 **어플라이드 옵토(AAOI)** 29.12달러로 20일 저점(30.06달러) 하회 구간 진입, 단기 지지선 이탈 점검 필요",
+        "kr_semi": "특이사항 없음 (최근 4시간 내 **삼성전자**·**SK하이닉스** 직접 언급 속보 부재)"
+      },
+      "items": [
+        {
+          "category": "반도체",
+          "importance": "low",
+          "title": "꾹쥐 채널, 언유주얼웨일즈 메모리·마이크론(MU) 해시태그 메모 게시",
+          "summary": "**꾹쥐** 채널에 **메모리** 및 **마이크론(MU)** 관련 언유주얼웨일즈 해시태그 메모 1건 게시. 세부 본문 및 구체 수치는 미포함.",
+          "sources": [
+            "꾹쥐"
+          ],
+          "url": "https://t.me/kkukgee/1704"
+        },
+        {
+          "category": "광통신",
+          "importance": "medium",
+          "title": "어플라이드 옵토(AAOI), 20일 저점 하회 및 단기 지지선 이탈 점검",
+          "summary": "14:15 ET 기준 **어플라이드 옵토(AAOI)** 29.12달러 기록. 20일 저점(30.06달러) 하회 구간 진입으로 단기 지지선 이탈 여부 점검 필요.",
+          "sources": [
+            "MktBriefGoni_bot"
+          ],
+          "url": null
+        },
+        {
+          "category": "반도체",
+          "importance": "medium",
+          "title": "세레브라스(CBRS), 20일선 하회 경계 및 추세선 방어 점검",
+          "summary": "14:15 ET 기준 **세레브라스(CBRS)** 111.18달러 기록. 20일선(116.3달러) 하회 경계 구간으로 단기 추세선 방어 여부 점검 필요.",
+          "sources": [
+            "MktBriefGoni_bot"
+          ],
+          "url": null
+        }
+      ],
+      "generated_at_utc": "2027-01-01T19:16:30Z",
+      "model_used": "agy-scheduled"
+    },
     {
       "date_et": "2027-01-01",
       "window_label": "07:00 ET",
@@ -3440,129 +3489,6 @@
         }
       ],
       "generated_at_utc": "2026-12-30T04:01:30Z",
-      "model_used": "agy-scheduled"
-    },
-    {
-      "date_et": "2026-12-29",
-      "window_label": "21:00 ET",
-      "headline": "**메타(META)** 구글 **TPU** 대규모 임차 합의 속 **미 국채 10년물 5.064%** 급등과 **반도체·광통신** 동반 조정",
-      "executive_summary": [
-        "로이터 보도 기준 **메타(META)**, **알파벳(GOOGL)**·**블랙스톤(BX)** 지원 합작사 크럭스 AI의 구글 **TPU** 2027년 용량 대부분 임차 합의, 구글 내년 TSMC 등 위탁 생산량 **엔비디아(NVDA)** 근접 전망",
-        "**미국채 10년물 5.064%(+4.1bp)** 상승 및 7년물 입찰 부진, **DRAM 상승 폭 둔화·NAND 하락 전망** 겹치며 **S&P 500(-0.34%)**, **NASDAQ(-0.62%)**, **SOX(-1.92%)** 하락 마감",
-        "저녁 브리핑 기준 **광통신 8개 추적 종목 전원 하락** 및 **세레브라스(CBRS) -4.75%**, **아스테라 랩스(ALAB) -5.16%**, **어플라이드 옵토(AAOI) -3.51%** 조정 지속",
-        "국내 12/29 종가 기준 **삼성전자(005930.KS) +0.95%**, **SK하이닉스(000660.KS) +2.12%**, **산일전기(062040.KS) +7.39%** 반등했으나 야간 **SK하이닉스 ADR(SKHY) -3.42%**로 12/30 개장 경계감 부각",
-        "중국 **무어스레드(688795.CH)** 차세대 AI GPU **MTT S6000** 공개, **알파벳(GOOGL)** Gemini 4 코드 도난 공시, **USD/KRW 1,332.0원(-7.5원)** 하락 마감"
-      ],
-      "sector_radar": {
-        "semiconductors": "**DRAM 상승 폭 둔화·NAND 하락 전망** 및 **대중 수출 규제·금리 상승** 부담으로 한화투자증권 기준 **마이크론(MU) -4.54%**, **샌디스크(SNDK) -1.35%** 하락. 저녁 브리핑 기준 **SOX -1.92%**, **SOXX -1.93%**, **SOXL -6.06%**, **엔비디아(NVDA) -1.27%**, **TSMC(TSM) -1.55%**, **브로드컴(AVGO) -1.53%**, **마벨 테크놀로지(MRVL) -1.21%**, **ARM(ARM) -3.97%**, **세레브라스(CBRS) -4.75%** 약세, 한편 **메타(META)**의 구글 **TPU** 대규모 임차 및 중국 **무어스레드(688795.CH)** 신제품 공개로 자체 칩 경쟁 구도 부각",
-        "optical": "저녁 브리핑 기준 광통신 및 AI 네트워킹 **8개 추적 종목 전원 하락**. **아스테라 랩스(ALAB) -5.16%**, **어플라이드 옵토(AAOI) -3.51%(20일 -26.76%)**, **패브리넷(FN) -1.84%**, **코히런트(COHR) -1.70%**, **루멘텀(LITE) -0.96%(20일 +13.83%)**, **코닝(GLW) -0.88%**, **아리스타 네트웍스(ANET) -0.84%**, **시에나(CIEN) -0.36%** 동반 조정",
-        "kr_semi": "12/29 국내장 종가 기준 **삼성전자(005930.KS) +0.95%**, **SK하이닉스(000660.KS) +2.12%** 반등 마감 및 전력설비 **산일전기(062040.KS) +7.39%**, **HD현대일렉트릭(267260.KS) +7.43%** 강세. 다만 야간 **SK하이닉스 ADR(SKHY) -3.42%** 하락과 미국 메모리 업종 급락 영향으로 12/30 국내 반도체 개장 변동성 경계"
-      },
-      "items": [
-        {
-          "category": "반도체",
-          "importance": "high",
-          "title": "**메타(META)**, 구글 **TPU** 2027년 물량 대규모 임차 합의 및 탈엔비디아 가속",
-          "summary": "로이터 소식통 기준 **메타(META)**가 **알파벳(GOOGL)**과 **블랙스톤(BX)** 지원 합작사 크럭스 AI의 구글 **TPU** 2027년 용량 대부분 임차에 최근 합의. **알파벳(GOOGL)**은 TSMC 등 위탁 생산 물량이 내년 **엔비디아(NVDA)**와 유사한 수준에 도달할 것으로 예상",
-          "sources": [
-            "에테르의 일본&미국 리서치"
-          ],
-          "url": "https://t.me/aethersemiconductor/28002"
-        },
-        {
-          "category": "거시·금리",
-          "importance": "high",
-          "title": "**미국채 10년물 5.064%(+4.1bp)** 상승 및 7년물 입찰 수요 부진",
-          "summary": "미국의 쿠바 공습 이슈와 연초 유로존 발행 물량 우려로 유럽 금리가 오르며 미 국채 약세 연동. 2년·5년물에 이은 **7년물 입찰 부진**으로 공급 부담이 가중되며 **미 국채 2년물 4.862%(+1.7bp)** 기록",
-          "sources": [
-            "한화투자증권 리서치센터 투자전략팀"
-          ],
-          "url": "https://t.me/hanwhastrategy/29557"
-        },
-        {
-          "category": "미국장",
-          "importance": "high",
-          "title": "뉴욕증시 하락 마감 및 메모리·AI 빅테크 동반 약세",
-          "summary": "**S&P 500 7,393.40(-0.34%)**, **NASDAQ 24,936.33(-0.62%)**, 다우 50,455.94(-0.05%) 마감. **DRAM 상승 폭 둔화·NAND 가격 하락 전망**에 **마이크론(MU) -4.54%**, **샌디스크(SNDK) -1.35%**, 코드 유출 이슈로 **알파벳(GOOGL) -1.59%** 하락, 희토류 관련주는 반등",
-          "sources": [
-            "한화투자증권 리서치센터 투자전략팀"
-          ],
-          "url": "https://t.me/hanwhastrategy/29558"
-        },
-        {
-          "category": "반도체",
-          "importance": "high",
-          "title": "미국 **반도체(SOXX -1.93%)**·**광통신** 전 종목 동반 조정",
-          "summary": "저녁 브리핑 기준 **SOX 9,634.80(-1.92%)**, **SOXL -6.06%** 하락 속 **세레브라스(CBRS) -4.75%**, **마이크론(MU) -4.29%**, **ARM(ARM) -3.97%**, **마벨 테크놀로지(MRVL) -1.21%** 약세. 광통신 8개 종목도 **아스테라 랩스(ALAB) -5.16%**, **어플라이드 옵토(AAOI) -3.51%**, **루멘텀(LITE) -0.96%** 등 전원 하락",
-          "sources": [
-            "MktBriefGoni_bot"
-          ],
-          "url": "https://t.me/MktBriefGoni_bot/6817"
-        },
-        {
-          "category": "한국장",
-          "importance": "high",
-          "title": "**삼성전자(005930.KS)·SK하이닉스(000660.KS)** 반등 대비 야간 **SK하이닉스 ADR(SKHY) -3.42%** 약세",
-          "summary": "12/29 종가 기준 **삼성전자(005930.KS) +0.95%**, **SK하이닉스(000660.KS) +2.12%** 및 전력기기 **산일전기(062040.KS) +7.39%**, **HD현대일렉트릭(267260.KS) +7.43%** 강세. 야간 **SK하이닉스 ADR(SKHY) -3.42%** 하락으로 12/30 개장 경계감 확대",
-          "sources": [
-            "MktBriefGoni_bot"
-          ],
-          "url": "https://t.me/MktBriefGoni_bot/6817"
-        },
-        {
-          "category": "거시·금리",
-          "importance": "medium",
-          "title": "**USD/KRW 1,332.0원(-7.5원)** 하락 마감 및 달러 강세 병존",
-          "summary": "쿠바 공습 이슈에도 연말 수출업체 네고 물량과 외국인 달러선물 순매도 우세로 환율 하락 마감, 달러인덱스는 **106.78pt(+0.38pt)** 상승. 일부 한은 금통위원은 외화예금 초과지급준비금 이자 지급 제도의 조기 종료 필요성 제기",
-          "sources": [
-            "한화투자증권 리서치센터 투자전략팀"
-          ],
-          "url": "https://t.me/hanwhastrategy/29559"
-        },
-        {
-          "category": "종목·리포트",
-          "importance": "medium",
-          "title": "글로벌 빅테크 AI 보안·청문회·**쇼피파이(SHOP)** 사상 최고치",
-          "summary": "**알파벳(GOOGL)** 시험 환경 내 Gemini 4 일부 코드 도난 공시(데이터 접근 징후 미확인), 미 하원 내년 2월 9일 주요 AI 기업 CEO 안전 청문회 확정. **쇼피파이(SHOP)**는 AI 경로 주문 **6.6배** 급증 기대 속 최고치 경신, 이탈리아는 수요 우려로 EU 지원 AI 데이터센터 유치 철회",
-          "sources": [
-            "하나증권 미국주식 강재구",
-            "[하나증권 ETF] 박승진"
-          ],
-          "url": "https://t.me/hana_us_stock/11486"
-        },
-        {
-          "category": "반도체",
-          "importance": "medium",
-          "title": "중국 **무어스레드(688795.CH)** 차세대 AI GPU 공개 및 피지컬 AI 투자 확대",
-          "summary": "**무어스레드(688795.CH)**가 전작 대비 연산 3배 향상 **MTT S6000** 및 256 GPU 슈퍼노드 공개, **차이나모바일(0941.HK)** 베이징 AI 데이터센터 가동 첫 달 최대 부하 도달. 중국 2027년 신에너지차 보조금 신규 구매 확대, **텐센트(0700.HK)** 로봇 제어 모델 공개 및 로비앤트 **8.96억 달러** 조달",
-          "sources": [
-            "[하나증권 ETF] 박승진"
-          ],
-          "url": "https://t.me/globaletfi/23374"
-        },
-        {
-          "category": "종목·리포트",
-          "importance": "low",
-          "title": "**메타(META)** CAIO 발언 논란 해명 및 ETF 섹터 자금 흐름",
-          "summary": "**메타(META)** 알렉산더 왕 CAIO의 AI 노동 대체 및 라마4 비판 비공개 발언 보도 이후 가상 시나리오 맥락 왜곡 해명. 12/29 ETF 기준 **사이버보안(CIBR) +1.35%**, **에너지(XLE) +1.30%**, **클라우드(SKYY) +0.36%** 선방, **QQQ -0.58%**, **SPY -0.31%** 및 Morningstar 소득형 채권 ETF(MINT, BND, AGG 등) 점검",
-          "sources": [
-            "하나증권 미국주식 강재구",
-            "[하나증권 ETF] 박승진"
-          ],
-          "url": "https://t.me/globaletfi/23376"
-        },
-        {
-          "category": "한국장",
-          "importance": "low",
-          "title": "두나무·**네이버(035420.KS)** 결합 금지 단신 포착",
-          "summary": "수집 채널 내 두나무(비상장)·**네이버(035420.KS)** 결합 금지 1줄 단신 포착. 구체적 결정 기관·사유·공식 문건은 본 수집 건에 미포함 상태로 후속 사실 확인 필요",
-          "sources": [
-            "Rafiki research"
-          ],
-          "url": "https://t.me/rafikiresearch/28064"
-        }
-      ],
-      "generated_at_utc": "2026-12-30T02:34:58Z",
       "model_used": "agy-scheduled"
     }
   ]

@@ -1,6 +1,6 @@
 {
-  "updated_at_et": "2027-01-01 07:01 EST",
-  "updated_at_kst": "2027-01-01 21:01 KST",
+  "updated_at_et": "2027-01-01 14:16 EST",
+  "updated_at_kst": "2027-01-02 04:16 KST",
   "dashboard_url": "https://youngboy-debug.github.io/market-briefing/",
   "indices": [
     {
@@ -93,14 +93,14 @@
       "symbol": "005930.KS",
       "name": "삼성전자",
       "price": 176100.0,
-      "change_pct": -2.76,
+      "change_pct": -2.38,
       "change_5d_pct": -1.57
     },
     {
       "symbol": "000660.KS",
       "name": "SK하이닉스",
       "price": 1124000.0,
-      "change_pct": -2.85,
+      "change_pct": -2.68,
       "change_5d_pct": -4.91
     },
     {
