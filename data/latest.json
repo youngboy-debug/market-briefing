@@ -1,8 +1,8 @@
 {
   "active_date_et": "2027-01-01",
-  "updated_at_utc": "2027-01-01T19:17:37Z",
-  "updated_at_et": "2027-01-01 14:17 EST",
-  "updated_at_kst": "2027-01-02 04:17 KST",
+  "updated_at_utc": "2027-01-02T00:00:18Z",
+  "updated_at_et": "2027-01-01 19:00 EST",
+  "updated_at_kst": "2027-01-02 09:00 KST",
   "slots_meta": [
     {
       "key": "morning",
@@ -62,10 +62,10 @@
     ]
   },
   "market": {
-    "captured_at_utc": "2027-01-01T19:15:51Z",
-    "captured_at_et": "2027-01-01 14:15 EST",
-    "captured_at_kst": "2027-01-02 04:15 KST",
-    "slot_key": "midday",
+    "captured_at_utc": "2027-01-01T23:59:38Z",
+    "captured_at_et": "2027-01-01 18:59 EST",
+    "captured_at_kst": "2027-01-02 08:59 KST",
+    "slot_key": "evening",
     "weekly_trend_meta": {
       "week": "2026-W52",
       "theme_key": "ai_cyber_quantum",
@@ -1652,9 +1652,19 @@
         "decimals": 2
       },
       {
-        "symbol": "AMAT",
-        "name": "Applied Materials In",
-        "price": 286.24,
+        "symbol": "USO",
+        "name": "United States Oil Fu",
+        "price": 136.25,
+        "change_pct": 4.56,
+        "mentions": null,
+        "source_tag": "ST",
+        "currency": "USD",
+        "decimals": 2
+      },
+      {
+        "symbol": "BROS",
+        "name": "Dutch Bros Inc",
+        "price": 31.58,
         "change_pct": -1.68,
         "mentions": null,
         "source_tag": "ST",
@@ -1662,60 +1672,50 @@
         "decimals": 2
       },
       {
-        "symbol": "BYDDY",
-        "name": "BYD Co Ltd/ADR",
-        "price": 7.49,
-        "change_pct": 1.49,
+        "symbol": "CVX",
+        "name": "Chevron Corp.",
+        "price": 215.87,
+        "change_pct": 1.29,
         "mentions": null,
         "source_tag": "ST",
         "currency": "USD",
         "decimals": 2
       },
       {
-        "symbol": "SNPS",
-        "name": "Synopsys Inc",
-        "price": 405.27,
-        "change_pct": -1.49,
+        "symbol": "XOM",
+        "name": "Exxon Mobil Corp",
+        "price": 163.73,
+        "change_pct": 1.19,
         "mentions": null,
         "source_tag": "ST",
         "currency": "USD",
         "decimals": 2
       },
       {
-        "symbol": "HD",
-        "name": "Home Depot, Inc.",
-        "price": 319.86,
-        "change_pct": -1.43,
+        "symbol": "RTX",
+        "name": "Raytheon Technologie",
+        "price": 207.66,
+        "change_pct": -0.78,
         "mentions": null,
         "source_tag": "ST",
         "currency": "USD",
         "decimals": 2
       },
       {
-        "symbol": "GS",
-        "name": "Goldman Sachs Group,",
-        "price": 797.02,
-        "change_pct": -0.77,
+        "symbol": "XLE",
+        "name": "Energy Select Sector",
+        "price": 62.74,
+        "change_pct": 0.11,
         "mentions": null,
         "source_tag": "ST",
         "currency": "USD",
         "decimals": 2
       },
       {
-        "symbol": "WFC",
-        "name": "Wells Fargo & Co.",
-        "price": 78.06,
-        "change_pct": -0.54,
-        "mentions": null,
-        "source_tag": "ST",
-        "currency": "USD",
-        "decimals": 2
-      },
-      {
-        "symbol": "DKNG",
-        "name": "DraftKings Inc",
-        "price": 17.42,
-        "change_pct": 0.4,
+        "symbol": "VG",
+        "name": "Venture Global Inc",
+        "price": 11.54,
+        "change_pct": 0.09,
         "mentions": null,
         "source_tag": "ST",
         "currency": "USD",
@@ -2427,6 +2427,46 @@
     }
   ],
   "telegram_digests": [
+    {
+      "date_et": "2027-01-01",
+      "window_label": "18:00 ET",
+      "headline": "미국 대이란 **대규모 군사 공격** 발표 및 **구글(GOOGL)** AI발 **메모리 공급 부족** 속 픽셀 11 가격 인상",
+      "executive_summary": [
+        "트럼프 대통령, 트루스소셜 통해 **이란 대규모 군사 공격** 단행 발표 및 역내 에너지 시설 피격 시 **이란 인프라 파괴** 경고",
+        "**구글(GOOGL)**, 픽셀 11 시리즈 9개 모델 가격 80~350달러 인상(**픽셀 11 프로 1TB** 기준 24.2% 상승), 배경으로 **AI발 메모리·저장장치 공급 부족** 지목",
+        "이 외 **광통신** 및 **삼성전자(005930)**, **SK하이닉스(000660)** 직접 속보 부재, **지정학 리스크**와 **메모리 수급 긴장** 동시 부각"
+      ],
+      "sector_radar": {
+        "semiconductors": "**구글(GOOGL)** 픽셀 11 시리즈 가격 인상(80~350달러) 보도 속 **AI 인프라 수요** 증가에 따른 **메모리·저장장치 공급 부족**이 완제품 가격 상승 배경으로 지목",
+        "optical": "특이사항 없음",
+        "kr_semi": "특이사항 없음"
+      },
+      "items": [
+        {
+          "category": "거시·금리",
+          "importance": "high",
+          "title": "트럼프 대통령, 이란 대규모 군사 공격 발표 및 에너지 시설 파괴 경고",
+          "summary": "트럼프 대통령이 트루스소셜 성명을 통해 대이란 대규모 군사 공격 단행을 발표, 47년간의 적대 행위와 **핵·화학무기 개발** 재추진, **호르무즈 해협 봉쇄** 및 암살 모의, 시위대 7만 5,000명 사망 주장을 배경으로 제시. 이란이 역내 **에너지 시설**을 공격할 경우 이란 에너지 인프라와 경제 기반을 파괴하겠다고 경고.",
+          "sources": [
+            "하나증권 미국주식 강재구",
+            "꾹쥐"
+          ],
+          "url": "https://t.me/hana_us_stock/11505"
+        },
+        {
+          "category": "반도체",
+          "importance": "medium",
+          "title": "구글(GOOGL) 픽셀 11 시리즈 가격 최대 350달러 인상, AI발 메모리 공급 부족 부각",
+          "summary": "**구글(GOOGL)**이 픽셀 11 시리즈 9개 모델 가격을 80~350달러 인상, 픽셀 11 프로 256GB는 1,099달러에서 1,199달러(+9.1%), 1TB는 1,449달러에서 1,799달러(+24.2%)로 상향. 더버지는 **AI 인프라 수요** 확대에 따른 **메모리 및 저장장치 공급 부족**을 인상 배경으로 지목, 회사 측 공식 입장은 미공개 상태.",
+          "sources": [
+            "하나증권 미국주식 강재구"
+          ],
+          "url": "https://t.me/hana_us_stock/11504"
+        }
+      ],
+      "generated_at_utc": "2027-01-02T00:00:14Z",
+      "model_used": "agy-scheduled"
+    },
     {
       "date_et": "2027-01-01",
       "window_label": "14:00 ET",
@@ -3484,87 +3524,6 @@
         }
       ],
       "generated_at_utc": "2026-12-30T12:01:27Z",
-      "model_used": "agy-scheduled"
-    },
-    {
-      "date_et": "2026-12-29",
-      "window_label": "23:00 ET",
-      "headline": "헤지펀드 **반도체** 비중 10년 내 최대 축소, **삼성전자(005930.KS)** 하만의 ZF ADAS 인수 및 두나무·**네이버(035420.KS)** 결합 금지 속보",
-      "executive_summary": [
-        "**Morgan Stanley** 연말 헤지펀드 점검, 글로벌 평균 수익률 연초 대비 **+2.2%**로 2022년 이후 최저 및 **반도체·하드웨어** 순매수 비중 연초 약 **18%**에서 최소 10년 내 최대 규모 축소",
-        "**UBS** 2027 자동차 채권 전망, 전 세계 경차량 생산 **1~3%** 추가 감소 예상 속 ZF 운전자보조시스템 사업부의 **삼성전자(005930.KS)** 산하 하만 대상 **€15억** 매각 계획 부각",
-        "**Rafiki research** 단문 속보로 두나무 및 **네이버(035420.KS)** 결합 금지 소식 전달(원문 추가 설명 없음)",
-        "**Goldman Sachs** 리포트, 2026년 중국 무역흑자 **$1.2조** 상회 전망 및 쿠바 사태에 따른 크루즈주 **1~4%** 하락의 이익 영향 제한적 평가",
-        "21:00 ET 기존 브리핑 재수신 기준 **미국채 10년물 5.064%** 급등과 **DRAM** 둔화 우려 속 **SOX -1.92%**, 광통신 8개 종목 전원 하락, 야간 **SK하이닉스 ADR(SKHY) -3.42%** 마감"
-      ],
-      "sector_radar": {
-        "semiconductors": "**Morgan Stanley** 기준 글로벌 헤지펀드 **반도체·하드웨어** 순매수 비중이 연초 약 **18%**에서 최소 10년 내 최대 폭으로 축소(원문 수치 일부 생략). 21:00 ET 기존 브리핑 기준 **메타(META)**의 구글 TPU 대규모 임차 합의와 **DRAM** 상승 폭 둔화, 금리 상승 부담으로 **SOX -1.92%**, **SOXX -1.93%**, **SOXL -6.06%**, **마이크론(MU) -4.54%**, **세레브라스(CBRS) -4.75%**, **ARM(ARM) -3.97%**, **TSMC(TSM) -1.55%**, **브로드컴(AVGO) -1.53%**, **엔비디아(NVDA) -1.27%**, **마벨 테크놀로지(MRVL) -1.21%** 하락",
-        "optical": "신규 개별 IB 코멘트 부재. 21:00 ET 기존 브리핑 재수신 기준 광통신 및 AI 네트워킹 8개 추적 종목 전원 하락(**아스테라 랩스(ALAB) -5.16%**, **어플라이드 옵토(AAOI) -3.51%**, **패브리넷(FN) -1.84%**, **코히런트(COHR) -1.70%**, **루멘텀(LITE) -0.96%**, **코닝(GLW) -0.88%**, **아리스타 네트웍스(ANET) -0.84%**, **시에나(CIEN) -0.36%**)",
-        "kr_semi": "**UBS** 리포트에서 부품사 ZF가 운전자보조시스템(ADAS) 사업을 **삼성전자(005930.KS)** 산하 하만에 **€15억**(기업가치 기준)에 매각해 레버리지를 축소할 계획임이 언급. 21:00 ET 기존 브리핑 기준 12/29 국내장 종가는 **삼성전자(005930.KS) +0.95%**, **SK하이닉스(000660.KS) +2.12%**, **산일전기(062040.KS) +7.39%**, **HD현대일렉트릭(267260.KS) +7.43%** 반등 마감했으나 야간 **SK하이닉스 ADR(SKHY) -3.42%**로 개장 경계감 유지"
-      },
-      "items": [
-        {
-          "category": "반도체",
-          "importance": "high",
-          "title": "글로벌 헤지펀드 **반도체·하드웨어** 포지션 10년 내 최대 축소",
-          "summary": "**Morgan Stanley** 세일즈 데스크 연말 점검 기준 글로벌 헤지펀드 평균 수익률은 연초 대비 **+2.2%**(12/11 기준)로 2022년 이후 최저치, 주식 롱숏 격차는 6월 **16.1%p**에서 12월 **4.5%p**로 축소. 순매수 중 **반도체·하드웨어** 비중은 연초 약 **18%**에서 AI 쏠림 해소와 함께 최소 10년 내 최대 규모로 축소(원문 후단 수치 생략)",
-          "sources": [
-            "한화 글로벌영업팀 해외주식"
-          ],
-          "url": null
-        },
-        {
-          "category": "한국장",
-          "importance": "high",
-          "title": "두나무 및 **네이버(035420.KS)** 결합 금지 단문 속보",
-          "summary": "텔레그램 채널 단문으로 두나무와 **네이버(035420.KS)**의 결합 금지 소식 전달. 원문 내 결정 주체, 근거, 후속 일정 등 세부 내용은 미기재로 추가 공시 및 공식 발표 확인 필요",
-          "sources": [
-            "Rafiki research"
-          ],
-          "url": "https://t.me/rafikiresearch/28064"
-        },
-        {
-          "category": "종목·리포트",
-          "importance": "high",
-          "title": "**UBS** 2027 자동차 전망, ZF의 **삼성전자(005930.KS)** 하만향 ADAS 매각 언급",
-          "summary": "S&P의 2027년 글로벌 경차량 생산 **1~3%** 감소 전망 속 **제너럴 모터스(GM)** 신용 전망을 '개선'으로 상향해 최선호 제시, **포드(F)**·**도요타(TM)**·르노 RCI를 선호 발행사로 분류. 부품사 ZF는 ADAS 사업을 **삼성전자(005930.KS)** 산하 하만에 **€15억**(기업가치 기준)에 매각해 레버리지 축소 추진",
-          "sources": [
-            "한화 글로벌영업팀 해외주식"
-          ],
-          "url": null
-        },
-        {
-          "category": "거시·금리",
-          "importance": "medium",
-          "title": "**Goldman Sachs** 중국 무역흑자 **$1.2조** 상회 전망 및 유가 완충 분석",
-          "summary": "2026년 3~6월 중국 원유 수입량이 약 **45%** 감소한 뒤 점진 회복하며 유가 상승 충격을 상쇄, 최근 달러 기준 수출 전년 대비 **30% 이상**, 수입 **40% 이상** 증가분의 상당 부분이 가격 효과로 분석. 무역흑자는 전년 최대치 **$1.2조**를 상회할 전망이며 위안화는 2026년 최강 통화 중 하나로 평가(원문 후단 절단)",
-          "sources": [
-            "한화 글로벌영업팀 해외주식"
-          ],
-          "url": null
-        },
-        {
-          "category": "미국장",
-          "importance": "low",
-          "title": "**Goldman Sachs** 쿠바 사태 크루즈 영향 제한적 평가",
-          "summary": "12/28 크루즈주 **1~4%** 하락은 이익 훼손보다 단기 심리 위축 성격이며 우회 연료비 증가에 따른 EPS 영향은 **1%** 미만으로 추정. 2027년 1분기 플로리다 해협 항로 비중은 **노르웨이지안 크루즈(NCLH)** **23%**, **로열캐리비안(RCL)** **12%**, **카니발(CCL)** **10%**이며 매수 의견은 **카니발(CCL)**·**로열캐리비안(RCL)**·**바이킹(VIK)**",
-          "sources": [
-            "한화 글로벌영업팀 해외주식"
-          ],
-          "url": null
-        },
-        {
-          "category": "광통신",
-          "importance": "medium",
-          "title": "[21:00 ET 브리핑 재확인] 금리 급등 속 **반도체**·광통신 조정 및 **SK하이닉스 ADR(SKHY)** 약세",
-          "summary": "21:00 ET 자체 브리핑 재수신 기준으로 **미국채 10년물 5.064%(+4.1bp)** 상승과 **DRAM** 둔화 우려 속 **SOX -1.92%**, 광통신 8개 추적 종목 전원 하락(**아스테라 랩스(ALAB) -5.16%**, **어플라이드 옵토(AAOI) -3.51%**, **루멘텀(LITE) -0.96%**). 국내 **삼성전자(005930.KS) +0.95%**, **SK하이닉스(000660.KS) +2.12%**, **산일전기(062040.KS) +7.39%** 반등에도 야간 **SK하이닉스 ADR(SKHY) -3.42%** 마감",
-          "sources": [
-            "MktBriefGoni_bot"
-          ],
-          "url": "https://t.me/MktBriefGoni_bot/6818"
-        }
-      ],
-      "generated_at_utc": "2026-12-30T04:01:30Z",
       "model_used": "agy-scheduled"
     }
   ]
